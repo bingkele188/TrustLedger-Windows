@@ -1,0 +1,82 @@
+{
+  "genesis": "0x1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2",
+  "group": "group0",
+  "chain": "chain0",
+  "OrganizationRegistry": "0x6849f21d1e455e9f0712b1e99fa4fcd23758e8f1",
+  "SoftwareIdentityRegistry": "0x4721d1a77e0e76851d460073e64ea06d9c104194",
+  "ScanEvidenceRegistry": "0xc8ead4b26b2c6ac14c9fd90d9684c9bc2cc40085",
+  "SoftwareReleaseRegistry": "0xd24180cc0fef2f3e545de4f9aafc09345cd08903",
+  "engine": "Fabric 3.1.5 + FISCO BCOS 3.16.4",
+  "transport": "JDK HTTPS mTLS + pinned node certificates",
+  "height": 554,
+  "sealers": 5,
+  "connected": true,
+  "nodes": [
+    {
+      "reachable": true,
+      "port": 21200,
+      "name": "node0"
+    },
+    {
+      "reachable": true,
+      "port": 21201,
+      "name": "node1"
+    },
+    {
+      "reachable": true,
+      "port": 21202,
+      "name": "node2"
+    },
+    {
+      "reachable": true,
+      "port": 21203,
+      "name": "node3"
+    },
+    {
+      "reachable": true,
+      "port": 21204,
+      "name": "node4"
+    }
+  ],
+  "topology": "Fabric：5个排序节点、2个组织各1个记账节点；FISCO：5个PBFT共识节点。均在本机。",
+  "fabric": {
+    "chaincode": "trustledgeridentity",
+    "channel": "identity",
+    "configuredOrderers": 5,
+    "connected": true,
+    "genesis": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+    "height": 54,
+    "version": "3.1.5",
+    "orderers": [
+      {
+        "reachable": true,
+        "port": 27050,
+        "name": "orderer0"
+      },
+      {
+        "reachable": true,
+        "port": 27051,
+        "name": "orderer1"
+      },
+      {
+        "reachable": true,
+        "port": 27052,
+        "name": "orderer2"
+      },
+      {
+        "reachable": true,
+        "port": 27053,
+        "name": "orderer3"
+      },
+      {
+        "reachable": true,
+        "port": 27054,
+        "name": "orderer4"
+      }
+    ],
+    "role": "软件身份权威账本",
+    "consensus": "Raft",
+    "endorsement": "Org1 AND Org2"
+  },
+  "fiscoConnected": true
+}

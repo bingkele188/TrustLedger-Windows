@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "numTotalTestSuites": 5,
+  "numPassedTestSuites": 5,
+  "numFailedTestSuites": 0,
+  "numTotalTests": 336,
+  "numPassedTests": 336,
+  "numFailedTests": 0,
+  "numPendingTests": 0,
+  "checkedAt": "2026-11-23T12:36:54.063953+00:00",
+  "repository": "https://github.com/w3c/did-test-suite.git",
+  "commit": "939b31d07d5b1699340ac0702ec0fa46ffcdef0a",
+  "fixtureSha256": "3dfb95ecbeeb453dac3b356b0a06e78759f57f81c839731e999d28d0383080a7",
+  "scope": "Unmodified upstream identifier, core-properties, JSON production/consumption and resolution assertions using captured live responses. Not W3C certification; not a public Universal Resolver deployment.",
+  "excluded": "No JSON-LD HTTP representation, service dereferencing, versionTime, or remote cross-organization federation. Unsupported representation errors tested in project unit and live HTTP tests, not in the old upstream harness.",
+  "suites": [
+    {
+      "name": "did-resolution",
+      "status": "passed",
+      "tests": 175
+    },
+    {
+      "name": "did-core-properties",
+      "status": "passed",
+      "tests": 58
+    },
+    {
+      "name": "did-production",
+      "status": "passed",
+      "tests": 54
+    },
+    {
+      "name": "did-consumption",
+      "status": "passed",
+      "tests": 46
+    },
+    {
+      "name": "did-identifier",
+      "status": "passed",
+      "tests": 3
+    }
+  ],
+  "failures": []
+}

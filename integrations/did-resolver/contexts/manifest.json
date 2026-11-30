@@ -1,0 +1,12 @@
+[
+  {
+    "url": "https://www.w3.org/ns/did/v1",
+    "file": "did-v1.json",
+    "sha256": "4f3eae5568c9c5f036a082088f9e192019ee06faa78973c87ff91d5421b88dad"
+  },
+  {
+    "url": "https://w3id.org/security/suites/jws-2020/v1",
+    "file": "jws-2020-v1.json",
+    "sha256": "d648e05ddc6577827ca2bfd5e931f53e9ebc6e52a57a8da81df4ec8c46ffcd1e"
+  }
+]

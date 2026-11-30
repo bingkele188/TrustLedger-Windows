@@ -1,0 +1,44 @@
+[
+  {
+    "ecosystem": "Node.js",
+    "nominalInputCount": 5,
+    "file": "node-5.zip",
+    "sha256": "81cec18ef01be387da0fa3c433d9080270c05c6b8f947fb40a24aa81faf9317d",
+    "meaning": "Fixed controlled inventory or JAR collection. Not a complete production application. Nominal input count differs from recognized component count."
+  },
+  {
+    "ecosystem": "Node.js",
+    "nominalInputCount": 25,
+    "file": "node-25.zip",
+    "sha256": "3999488919b8734fd291e34c6c370c05807e56b6701bf38a93faedd3f619ef60",
+    "meaning": "Fixed controlled inventory or JAR collection. Not a complete production application. Nominal input count differs from recognized component count."
+  },
+  {
+    "ecosystem": "Node.js",
+    "nominalInputCount": 100,
+    "file": "node-100.zip",
+    "sha256": "636f60f4862afaccb0e84b1025334ec8909ad3afd47bce20cfc6be892a782212",
+    "meaning": "Fixed controlled inventory or JAR collection. Not a complete production application. Nominal input count differs from recognized component count."
+  },
+  {
+    "ecosystem": "Java",
+    "nominalInputCount": 1,
+    "file": "java-1.zip",
+    "sha256": "d1a40a613893155925df05cbe969f7fd3c2255efc048da9c7022a19653b41b16",
+    "meaning": "Fixed controlled inventory or JAR collection. Not a complete production application. Nominal input count differs from recognized component count."
+  },
+  {
+    "ecosystem": "Java",
+    "nominalInputCount": 5,
+    "file": "java-5.zip",
+    "sha256": "48498d4feac20556acd5ff8ade0efb31e09c884560b9c16e37d9c0eb4c97ff6c",
+    "meaning": "Fixed controlled inventory or JAR collection. Not a complete production application. Nominal input count differs from recognized component count."
+  },
+  {
+    "ecosystem": "Java",
+    "nominalInputCount": 20,
+    "file": "java-20.zip",
+    "sha256": "e236a86e006fa030bad1687bc95c2593dd87d535f1e01a93c9ea497fb7cd7e2b",
+    "meaning": "Fixed controlled inventory or JAR collection. Not a complete production application. Nominal input count differs from recognized component count."
+  }
+]

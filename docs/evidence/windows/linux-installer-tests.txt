@@ -1,0 +1,17 @@
+test_clean_install_preserves_content_and_modes (test_windows_install.InstallerTests.test_clean_install_preserves_content_and_modes) ... 已安装到：/tmp/tmpqouuxujf/linux-home/app
+ok
+test_corrupt_source_rejected_before_install (test_windows_install.InstallerTests.test_corrupt_source_rejected_before_install) ... ok
+test_different_version_cannot_overwrite (test_windows_install.InstallerTests.test_different_version_cannot_overwrite) ... 已安装到：/tmp/tmp6zhy6157/linux-home/app
+ok
+test_runtime_and_wrong_platform_rejected (test_windows_install.InstallerTests.test_runtime_and_wrong_platform_rejected) ... ok
+test_same_package_keeps_runtime_and_local_edits (test_windows_install.InstallerTests.test_same_package_keeps_runtime_and_local_edits) ... 已安装到：/tmp/tmpoeuzah69/linux-home/app
+已安装相同版本，保留现有源码、账号和账本。
+ok
+test_source_symlink_rejected (test_windows_install.InstallerTests.test_source_symlink_rejected) ... ok
+test_traversal_rejected (test_windows_install.InstallerTests.test_traversal_rejected) ... ok
+test_unrelated_existing_directory_preserved (test_windows_install.InstallerTests.test_unrelated_existing_directory_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.539s
+
+OK

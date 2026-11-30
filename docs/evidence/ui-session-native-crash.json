@@ -1,0 +1,14 @@
+{
+  "observedAt": "2026-11-23T18:46:13+08:00",
+  "processUptimeSeconds": 194.529043,
+  "kind": "native SDK crash",
+  "library": "libbcos-sdk-jni-aarch64.dylib",
+  "frame": "BIO_write+0x5c",
+  "signal": "SIGSEGV",
+  "sameKnownNativeFrame": true,
+  "resolved": false,
+  "action": "Restarted existing local stack without resetting data; no backend source change or speculative SDK patch",
+  "restoredAt": "2026-11-23T10:47:57.100619+00:00",
+  "bothChainsConnectedAfterRestart": true,
+  "jarSha256": "53db9ba97c89c77503cfff32fb593dfd9ea290316744a8fedd30890f2b9ec96b"
+}

@@ -1,0 +1,100 @@
+{
+  "vulnerability": {
+    "active": null,
+    "snapshots": [],
+    "updating": true,
+    "policy": "每天检查更新；扫描固定使用创建任务时的快照。目录展示等级仅用于排序，不能代替组件扫描结论。"
+  },
+  "chain": {
+    "genesis": "0x05b08db1cb5876a2536dbe5fc6ed665a0102b3a19385f7efe9e749959a3d299c",
+    "group": "group0",
+    "chain": "chain0",
+    "OrganizationRegistry": "0x4721d1a77e0e76851d460073e64ea06d9c104194",
+    "SoftwareIdentityRegistry": "0xc8ead4b26b2c6ac14c9fd90d9684c9bc2cc40085",
+    "ScanEvidenceRegistry": "0xd24180cc0fef2f3e545de4f9aafc09345cd08903",
+    "SoftwareReleaseRegistry": "0x37a44585bf1e9618fdb4c62c4c96189a07dd4b48",
+    "engine": "Fabric 3.1.5 + FISCO BCOS 3.16.4",
+    "transport": "JDK HTTPS mTLS + pinned node certificates",
+    "height": 7,
+    "sealers": 5,
+    "connected": true,
+    "nodes": [
+      {
+        "reachable": true,
+        "port": 21200,
+        "name": "node0"
+      },
+      {
+        "reachable": true,
+        "port": 21201,
+        "name": "node1"
+      },
+      {
+        "reachable": true,
+        "port": 21202,
+        "name": "node2"
+      },
+      {
+        "reachable": true,
+        "port": 21203,
+        "name": "node3"
+      },
+      {
+        "reachable": true,
+        "port": 21204,
+        "name": "node4"
+      }
+    ],
+    "topology": "Fabric：5个排序节点、2个组织各1个记账节点；FISCO：5个PBFT共识节点。均在本机。",
+    "fabric": {
+      "chaincode": "trustledgeridentity",
+      "channel": "identity",
+      "configuredOrderers": 5,
+      "connected": true,
+      "genesis": "95f5aa0d0aaaef99d830e8eae5dfc4719a7c674a80619a7a441c9fca4ebaf2eb",
+      "height": 5,
+      "version": "3.1.5",
+      "orderers": [
+        {
+          "reachable": true,
+          "port": 27050,
+          "name": "orderer0"
+        },
+        {
+          "reachable": true,
+          "port": 27051,
+          "name": "orderer1"
+        },
+        {
+          "reachable": true,
+          "port": 27052,
+          "name": "orderer2"
+        },
+        {
+          "reachable": true,
+          "port": 27053,
+          "name": "orderer3"
+        },
+        {
+          "reachable": true,
+          "port": 27054,
+          "name": "orderer4"
+        }
+      ],
+      "role": "软件身份权威账本",
+      "consensus": "Raft",
+      "endorsement": "Org1 AND Org2"
+    },
+    "fiscoConnected": true
+  },
+  "activity": [],
+  "counts": {
+    "analyses": 0,
+    "identities": 0,
+    "software": 0,
+    "reviews": 0,
+    "publications": 0
+  },
+  "ecosystems": [],
+  "severity": []
+}

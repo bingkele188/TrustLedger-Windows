@@ -1,0 +1,199 @@
+{
+  "checkedAt": "2026-11-22T23:32:32+0800",
+  "passed": 25,
+  "cases": [
+    {
+      "case": "unauthenticated data request rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "setup cannot be repeated",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "invalid CSRF rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "login rotates CSRF",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "logout invalidates session",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "reader cannot mutate or administer",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "cross organization data and downloads isolated",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "reviewer cannot publish",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "DID document update preserves history",
+      "result": "PASS",
+      "detail": 6.437
+    },
+    {
+      "case": "stale identity revision rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "key rotation and historical document retained",
+      "result": "PASS",
+      "detail": 1.61
+    },
+    {
+      "case": "release signed before rotation still verifies",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "DID resolver checks chain revision and digest",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "portable evidence export contains six public documents",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "Java ZIP produces real SPDX CycloneDX and vulnerabilities",
+      "result": "PASS",
+      "detail": {
+        "components": 4,
+        "vulnerabilities": 3,
+        "timing": {
+          "spdx": "cb78086479a029c8a96e7a57bedc81c55454f6dd32cc80122973f5cca19a33ff",
+          "runId": "40d65243-dc62-4667-9cd8-62fdd34f0b33",
+          "report": "7d81baf15be3332a9d208aceeb8bcd608a39eb5e4ac47423357a71295ea74b87",
+          "artifact": "a5cc13b184be98ce9b5e4abec6d85541b513eaef0da536c93f2205d975bcc485",
+          "snapshot": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+          "collector": "Syft/Grype",
+          "cyclonedx": "edee857ae99e434b01834b60debc1a406fb2310af1b329d4585a2210ff07d33a",
+          "sbomMillis": 741,
+          "scanMillis": 1754,
+          "syftVersion": "1.57.2",
+          "grypeVersion": "0.122.1",
+          "schemaMillis": 1,
+          "parserVersion": "trustledger-cdx-1",
+          "snapshotBuilt": "2026-11-20T06:21:00Z",
+          "dependencyPolicy": "Only declared document references; no inferred edges",
+          "schemaValidation": "Official bundled SPDX 2.3 and CycloneDX 1.7 schemas; format assertions enabled"
+        },
+        "wallSeconds": 7.148
+      }
+    },
+    {
+      "case": "unreviewed analysis cannot publish",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "spdx upload converts and analyzes real components",
+      "result": "PASS",
+      "detail": {
+        "run": "343d230b-351f-49cd-aa1a-1aff4210c12b",
+        "components": 3,
+        "vulnerabilities": 5,
+        "timing": {
+          "spdx": "455da5dcc71b2a1c0183083852b905463d7b2b4e5d82124d52d9f4f7e035f803",
+          "runId": "343d230b-351f-49cd-aa1a-1aff4210c12b",
+          "report": "cf431757722e62949e6b7c48f6852faf25d3f5cf3b8443419d4017f489f8cfd9",
+          "artifact": "7385a3c8d405cbd795ca5585a29c0c2fe2bab6353ec3abda2b37b878a8c5be54",
+          "snapshot": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+          "collector": "Syft/Grype",
+          "cyclonedx": "d80f5bf47cb3f5d94ac7c8b9b533b0bb16d0f52d1f61a70b332b561a6f0bcfab",
+          "sbomMillis": 63,
+          "scanMillis": 1604,
+          "syftVersion": "",
+          "grypeVersion": "0.122.1",
+          "schemaMillis": 0,
+          "parserVersion": "trustledger-cdx-1",
+          "snapshotBuilt": "2026-11-20T06:21:00Z",
+          "dependencyPolicy": "Only declared document references; no inferred edges",
+          "schemaValidation": "Official bundled SPDX 2.3 and CycloneDX 1.7 schemas; format assertions enabled"
+        },
+        "wallSeconds": 11.424
+      }
+    },
+    {
+      "case": "cyclonedx upload converts and analyzes real components",
+      "result": "PASS",
+      "detail": {
+        "run": "609365da-9954-42a4-9a2d-9434d379983d",
+        "components": 3,
+        "vulnerabilities": 5,
+        "timing": {
+          "spdx": "18b53fe3f2bbadc283ac22a0ae678f6bffbd8d2b95471e2555eddc4f67c3fd42",
+          "runId": "609365da-9954-42a4-9a2d-9434d379983d",
+          "report": "1d15f29624bdac3c8df75d19e42cba2dcef6fdb57423dd4ddfb3fa1cda124081",
+          "artifact": "2206e76165de13781e8c958a74498b3d4577ef2fd360f9f63ca5f5356b4f5a9e",
+          "snapshot": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+          "collector": "Syft/Grype",
+          "cyclonedx": "169bd0ef6430cce9fe208fe3cf5443d0f22304e88e98efbb4c3298a8e9461ff8",
+          "sbomMillis": 69,
+          "scanMillis": 1529,
+          "syftVersion": "1.57.2",
+          "grypeVersion": "0.122.1",
+          "schemaMillis": 0,
+          "parserVersion": "trustledger-cdx-1",
+          "snapshotBuilt": "2026-11-20T06:21:00Z",
+          "dependencyPolicy": "Only declared document references; no inferred edges",
+          "schemaValidation": "Official bundled SPDX 2.3 and CycloneDX 1.7 schemas; format assertions enabled"
+        },
+        "wallSeconds": 6.447
+      }
+    },
+    {
+      "case": "duplicate immutable version rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "rescan preserves the previous analysis",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "review rejection blocks publication",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "concurrent publish produces one verified release",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "revocation is visible while historical signature remains valid",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "deactivation changes validity without deleting historical proof",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "case": "deactivated identity cannot start a new analysis",
+      "result": "PASS",
+      "detail": null
+    }
+  ]
+}

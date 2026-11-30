@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-11-23T10:42:53.220435+00:00",
+  "previousJarSha256": "aa1ed7df4dd2401babb58a6c394c62cd0c63b3315040082fd53d0a8ffb3596b9",
+  "uiJarSha256": "53db9ba97c89c77503cfff32fb593dfd9ea290316744a8fedd30890f2b9ec96b",
+  "backendAndLibrariesUnchanged": true,
+  "comparedEntries": 171,
+  "frontendTypecheck": "PASS",
+  "productionBuild": "PASS",
+  "scope": "UI redesign; backend class and dependency bytes identical. Historical backend and performance tests were not rerun."
+}

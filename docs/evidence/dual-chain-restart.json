@@ -1,0 +1,98 @@
+{
+  "chain": {
+    "genesis": "0x1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2",
+    "group": "group0",
+    "chain": "chain0",
+    "OrganizationRegistry": "0x6849f21d1e455e9f0712b1e99fa4fcd23758e8f1",
+    "SoftwareIdentityRegistry": "0x4721d1a77e0e76851d460073e64ea06d9c104194",
+    "ScanEvidenceRegistry": "0xc8ead4b26b2c6ac14c9fd90d9684c9bc2cc40085",
+    "SoftwareReleaseRegistry": "0xd24180cc0fef2f3e545de4f9aafc09345cd08903",
+    "engine": "Fabric 3.1.5 + FISCO BCOS 3.16.4",
+    "height": 499,
+    "sealers": 5,
+    "connected": true,
+    "nodes": [
+      {
+        "port": 21200,
+        "reachable": true,
+        "name": "node0"
+      },
+      {
+        "port": 21201,
+        "reachable": true,
+        "name": "node1"
+      },
+      {
+        "port": 21202,
+        "reachable": true,
+        "name": "node2"
+      },
+      {
+        "port": 21203,
+        "reachable": true,
+        "name": "node3"
+      },
+      {
+        "port": 21204,
+        "reachable": true,
+        "name": "node4"
+      }
+    ],
+    "topology": "Fabric：5个排序节点、2个组织各1个记账节点；FISCO：5个PBFT共识节点。均在本机。",
+    "fabric": {
+      "chaincode": "trustledgeridentity",
+      "channel": "identity",
+      "configuredOrderers": 5,
+      "connected": true,
+      "genesis": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+      "height": 21,
+      "version": "3.1.5",
+      "orderers": [
+        {
+          "port": 27050,
+          "reachable": true,
+          "name": "orderer0"
+        },
+        {
+          "port": 27051,
+          "reachable": true,
+          "name": "orderer1"
+        },
+        {
+          "port": 27052,
+          "reachable": true,
+          "name": "orderer2"
+        },
+        {
+          "port": 27053,
+          "reachable": true,
+          "name": "orderer3"
+        },
+        {
+          "port": 27054,
+          "reachable": true,
+          "name": "orderer4"
+        }
+      ],
+      "role": "软件身份权威账本",
+      "consensus": "Raft",
+      "endorsement": "Org1 AND Org2"
+    },
+    "fiscoConnected": true
+  },
+  "identity": "3f6c4a32-94a8-476b-ac26-88e525abdf28",
+  "metadata": {
+    "versionId": "1",
+    "deactivated": false,
+    "chainVerification": "MATCH",
+    "ledger": {
+      "network": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+      "channel": "identity",
+      "transactionId": "30903aa55e0abf34eb67fa38d046cd56101de754df639f2b7522046d4d04c640",
+      "authority": "Hyperledger Fabric",
+      "importedFromFisco": false
+    }
+  },
+  "sameFabricTransactionAfterRestart": true,
+  "result": "PASS"
+}

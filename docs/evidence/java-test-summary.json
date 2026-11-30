@@ -1,0 +1,317 @@
+{
+  "generatedAt": "2026年11月23日",
+  "suites": [
+    {
+      "suite": "ArchitectureTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.899,
+      "cases": [
+        {
+          "name": "domainDoesNotDependOnWebPersistenceOrBlockchainFrameworks",
+          "result": "PASS"
+        },
+        {
+          "name": "businessServicesDependOnPortsNotConcreteAdapters",
+          "result": "PASS"
+        },
+        {
+          "name": "controllersHaveNoPersistenceOrSdkDependencies",
+          "result": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "ContractIntegrationTest",
+      "tests": 25,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 104.508,
+      "cases": [
+        {
+          "name": "alteredSignedMessageRejected",
+          "result": "PASS"
+        },
+        {
+          "name": "publishedVersionCannotBeOverwritten",
+          "result": "PASS"
+        },
+        {
+          "name": "storedDynamicSignaturePayloadMatchesLocalAbiEncoding",
+          "result": "PASS"
+        },
+        {
+          "name": "nonAdministratorCannotAssignRoles",
+          "result": "PASS"
+        },
+        {
+          "name": "transactionAccountCannotSubstituteAssertionKey",
+          "result": "PASS"
+        },
+        {
+          "name": "rotatedOutKeyCannotAuthorizeNewRelease",
+          "result": "PASS"
+        },
+        {
+          "name": "foreignControllerCannotUpdateIdentity",
+          "result": "PASS"
+        },
+        {
+          "name": "signatureReplayWithNewOperationRejected",
+          "result": "PASS"
+        },
+        {
+          "name": "staleDocumentRevisionRejected",
+          "result": "PASS"
+        },
+        {
+          "name": "signatureFromAnotherNetworkAndContractRejected",
+          "result": "PASS"
+        },
+        {
+          "name": "rotationRequiresBothKeyProofs",
+          "result": "PASS"
+        },
+        {
+          "name": "exactPublishOperationRetryDoesNotConsumeAnotherNonce",
+          "result": "PASS"
+        },
+        {
+          "name": "operationReuseWithDifferentActorRejected",
+          "result": "PASS"
+        },
+        {
+          "name": "unapprovedEvidenceCannotPublish",
+          "result": "PASS"
+        },
+        {
+          "name": "operationReuseWithDifferentPayloadRejected",
+          "result": "PASS"
+        },
+        {
+          "name": "administratorStillCannotReviewOwnEvidence",
+          "result": "PASS"
+        },
+        {
+          "name": "keyRotationPreservesOldDocumentAndKey",
+          "result": "PASS"
+        },
+        {
+          "name": "revocationRetainsOriginalEvidence",
+          "result": "PASS"
+        },
+        {
+          "name": "storedStaticOperationPayloadMatchesLocalAbiEncoding",
+          "result": "PASS"
+        },
+        {
+          "name": "expiredSignatureRejected",
+          "result": "PASS"
+        },
+        {
+          "name": "exactOperationRetryHasOneBusinessEffect",
+          "result": "PASS"
+        },
+        {
+          "name": "historicalReleaseKeepsSigningKeyRevisionAfterRotation",
+          "result": "PASS"
+        },
+        {
+          "name": "deactivatedIdentityCannotPublish",
+          "result": "PASS"
+        },
+        {
+          "name": "differentOrganizationCannotReview",
+          "result": "PASS"
+        },
+        {
+          "name": "staleRotationCannotOverwriteNewKey",
+          "result": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "DatabaseIntegrationTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 15.952,
+      "cases": [
+        {
+          "name": "expiredLeaseGetsNewFenceAndRejectsOldCompletion",
+          "result": "PASS"
+        },
+        {
+          "name": "skipLockedAllowsAnotherWorkerToClaim",
+          "result": "PASS"
+        },
+        {
+          "name": "expiredLeaseCannotBeExtendedByOldWorker",
+          "result": "PASS"
+        },
+        {
+          "name": "outboxAndBusinessWriteRollbackTogether",
+          "result": "PASS"
+        },
+        {
+          "name": "eventIdentityDeduplicatesExactReplay",
+          "result": "PASS"
+        },
+        {
+          "name": "mandatoryOutboxCannotCommitAlone",
+          "result": "PASS"
+        },
+        {
+          "name": "cursorAdvancementRejectsStaleWriter",
+          "result": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "OperationPayloadTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.005,
+      "cases": [
+        {
+          "name": "sameOperationWithChangedPayloadRejected",
+          "result": "PASS"
+        },
+        {
+          "name": "matchingActorAndPayloadAccepted",
+          "result": "PASS"
+        },
+        {
+          "name": "matchingPayloadFromAnotherActorRejected",
+          "result": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "SbomAndZipTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.131,
+      "cases": [
+        {
+          "name": "normalZipExtractsButTraversalAndAbsolutePathsFail",
+          "result": "PASS"
+        },
+        {
+          "name": "repeatedPackageNameDoesNotMergeDistinctDocumentRefs",
+          "result": "PASS"
+        },
+        {
+          "name": "absentRelationsAreNotInvented",
+          "result": "PASS"
+        },
+        {
+          "name": "encryptedAndSymlinkEntriesRejectedBeforeWriting",
+          "result": "PASS"
+        },
+        {
+          "name": "truncatedZipRejected",
+          "result": "PASS"
+        },
+        {
+          "name": "repeatedOrMissingRefRejected",
+          "result": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "SchemaCorpusTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.808,
+      "cases": [
+        {
+          "name": "validateAllSixtyBenchmarkPairs",
+          "result": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "SchemaValidationTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.306,
+      "cases": [
+        {
+          "name": "generatedCycloneDxMatchesOfficialSchema",
+          "result": "PASS"
+        },
+        {
+          "name": "generatedSpdxMatchesOfficialSchema",
+          "result": "PASS"
+        },
+        {
+          "name": "uploadedSchemaUrlIsNeverUsed",
+          "result": "PASS"
+        },
+        {
+          "name": "missingRequiredSpdxPropertyIsRejected",
+          "result": "PASS"
+        },
+        {
+          "name": "wrongComponentTypeIsRejected",
+          "result": "PASS"
+        },
+        {
+          "name": "unsupportedVersionIsRejected",
+          "result": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "SecurityAndStorageTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 2.185,
+      "cases": [
+        {
+          "name": "contentAddressedReadRejectsModifiedAndMissingBytes",
+          "result": "PASS"
+        },
+        {
+          "name": "damagedCiphertextCannotLoadPrivateKey",
+          "result": "PASS"
+        },
+        {
+          "name": "canonicalContractSignatureVerifiesLocally",
+          "result": "PASS"
+        },
+        {
+          "name": "missingMasterCannotSilentlyReplaceExistingCustody",
+          "result": "PASS"
+        },
+        {
+          "name": "damagedSignatureRejected",
+          "result": "PASS"
+        },
+        {
+          "name": "changedMessageAndWrongKeyRejected",
+          "result": "PASS"
+        },
+        {
+          "name": "artifactPathsCannotEscapeStore",
+          "result": "PASS"
+        }
+      ]
+    }
+  ]
+}

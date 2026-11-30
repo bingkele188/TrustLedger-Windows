@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-11-23T20:36:52.899436+08:00",
+  "command": "npm --prefix integrations/did-resolver test",
+  "framework": "node:test + DIF did-resolver 6.0.0",
+  "passed": 14,
+  "failed": 0,
+  "source": "integrations/did-resolver/unit.test.mjs"
+}

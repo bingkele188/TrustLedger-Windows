@@ -1,0 +1,492 @@
+{
+  "method": "First invocation and nine repeated invocations per fixture. New tool process each time. No OS cache flush; do not call this a true cold-cache test. Excludes queue wait, ZIP extraction, database import and chain confirmation. Controlled local fixtures only.",
+  "system": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "cases": [
+    {
+      "ecosystem": "Node.js",
+      "inputCount": 5,
+      "archiveBytes": 1211,
+      "archiveSha256": "81cec18ef01be387da0fa3c433d9080270c05c6b8f947fb40a24aa81faf9317d",
+      "sampleMeaning": "Fixed controlled inventory or JAR collection. Not a complete production application. Nominal input count differs from recognized component count.",
+      "runs": [
+        {
+          "iteration": 0,
+          "sbomSeconds": 0.9161,
+          "scanSeconds": 1.8095,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 1,
+          "sbomSeconds": 0.7595,
+          "scanSeconds": 1.6123,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 2,
+          "sbomSeconds": 0.7524,
+          "scanSeconds": 1.6636,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 3,
+          "sbomSeconds": 0.76,
+          "scanSeconds": 1.6114,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 4,
+          "sbomSeconds": 0.7628,
+          "scanSeconds": 1.6671,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 5,
+          "sbomSeconds": 0.7675,
+          "scanSeconds": 1.6075,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 6,
+          "sbomSeconds": 0.7583,
+          "scanSeconds": 1.6629,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 7,
+          "sbomSeconds": 0.7704,
+          "scanSeconds": 1.6695,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 8,
+          "sbomSeconds": 0.7572,
+          "scanSeconds": 1.6638,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 9,
+          "sbomSeconds": 0.7638,
+          "scanSeconds": 1.6212,
+          "components": 5,
+          "matches": 0
+        }
+      ],
+      "medianRepeatedSbomSeconds": 0.76,
+      "medianRepeatedScanSeconds": 1.6629
+    },
+    {
+      "ecosystem": "Node.js",
+      "inputCount": 25,
+      "archiveBytes": 3158,
+      "archiveSha256": "3999488919b8734fd291e34c6c370c05807e56b6701bf38a93faedd3f619ef60",
+      "sampleMeaning": "Fixed controlled inventory or JAR collection. Not a complete production application. Nominal input count differs from recognized component count.",
+      "runs": [
+        {
+          "iteration": 0,
+          "sbomSeconds": 0.7613,
+          "scanSeconds": 1.6553,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 1,
+          "sbomSeconds": 0.7649,
+          "scanSeconds": 1.6668,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 2,
+          "sbomSeconds": 0.7595,
+          "scanSeconds": 1.7103,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 3,
+          "sbomSeconds": 0.7622,
+          "scanSeconds": 1.6443,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 4,
+          "sbomSeconds": 0.7579,
+          "scanSeconds": 1.6573,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 5,
+          "sbomSeconds": 0.7691,
+          "scanSeconds": 1.6596,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 6,
+          "sbomSeconds": 0.7487,
+          "scanSeconds": 1.6061,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 7,
+          "sbomSeconds": 0.7499,
+          "scanSeconds": 1.604,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 8,
+          "sbomSeconds": 0.7141,
+          "scanSeconds": 1.6122,
+          "components": 5,
+          "matches": 0
+        },
+        {
+          "iteration": 9,
+          "sbomSeconds": 0.7506,
+          "scanSeconds": 1.6138,
+          "components": 5,
+          "matches": 0
+        }
+      ],
+      "medianRepeatedSbomSeconds": 0.7579,
+      "medianRepeatedScanSeconds": 1.6443
+    },
+    {
+      "ecosystem": "Node.js",
+      "inputCount": 100,
+      "archiveBytes": 12283,
+      "archiveSha256": "636f60f4862afaccb0e84b1025334ec8909ad3afd47bce20cfc6be892a782212",
+      "sampleMeaning": "Fixed controlled inventory or JAR collection. Not a complete production application. Nominal input count differs from recognized component count.",
+      "runs": [
+        {
+          "iteration": 0,
+          "sbomSeconds": 0.7565,
+          "scanSeconds": 1.6582,
+          "components": 29,
+          "matches": 2
+        },
+        {
+          "iteration": 1,
+          "sbomSeconds": 0.7681,
+          "scanSeconds": 1.6661,
+          "components": 29,
+          "matches": 2
+        },
+        {
+          "iteration": 2,
+          "sbomSeconds": 0.7648,
+          "scanSeconds": 1.6682,
+          "components": 29,
+          "matches": 2
+        },
+        {
+          "iteration": 3,
+          "sbomSeconds": 1.0267,
+          "scanSeconds": 1.6219,
+          "components": 29,
+          "matches": 2
+        },
+        {
+          "iteration": 4,
+          "sbomSeconds": 0.7611,
+          "scanSeconds": 1.6637,
+          "components": 29,
+          "matches": 2
+        },
+        {
+          "iteration": 5,
+          "sbomSeconds": 0.7564,
+          "scanSeconds": 1.718,
+          "components": 29,
+          "matches": 2
+        },
+        {
+          "iteration": 6,
+          "sbomSeconds": 0.764,
+          "scanSeconds": 1.6703,
+          "components": 29,
+          "matches": 2
+        },
+        {
+          "iteration": 7,
+          "sbomSeconds": 0.764,
+          "scanSeconds": 1.62,
+          "components": 29,
+          "matches": 2
+        },
+        {
+          "iteration": 8,
+          "sbomSeconds": 0.8008,
+          "scanSeconds": 1.6691,
+          "components": 29,
+          "matches": 2
+        },
+        {
+          "iteration": 9,
+          "sbomSeconds": 0.7525,
+          "scanSeconds": 1.5465,
+          "components": 29,
+          "matches": 2
+        }
+      ],
+      "medianRepeatedSbomSeconds": 0.764,
+      "medianRepeatedScanSeconds": 1.6661
+    },
+    {
+      "ecosystem": "Java",
+      "inputCount": 1,
+      "archiveBytes": 196732,
+      "archiveSha256": "d1a40a613893155925df05cbe969f7fd3c2255efc048da9c7022a19653b41b16",
+      "sampleMeaning": "Fixed controlled inventory or JAR collection. Not a complete production application. Nominal input count differs from recognized component count.",
+      "runs": [
+        {
+          "iteration": 0,
+          "sbomSeconds": 0.7613,
+          "scanSeconds": 1.5526,
+          "components": 2,
+          "matches": 2
+        },
+        {
+          "iteration": 1,
+          "sbomSeconds": 0.7215,
+          "scanSeconds": 1.503,
+          "components": 2,
+          "matches": 2
+        },
+        {
+          "iteration": 2,
+          "sbomSeconds": 0.7607,
+          "scanSeconds": 1.5624,
+          "components": 2,
+          "matches": 2
+        },
+        {
+          "iteration": 3,
+          "sbomSeconds": 0.7569,
+          "scanSeconds": 1.5557,
+          "components": 2,
+          "matches": 2
+        },
+        {
+          "iteration": 4,
+          "sbomSeconds": 0.7673,
+          "scanSeconds": 1.5185,
+          "components": 2,
+          "matches": 2
+        },
+        {
+          "iteration": 5,
+          "sbomSeconds": 0.7642,
+          "scanSeconds": 1.5023,
+          "components": 2,
+          "matches": 2
+        },
+        {
+          "iteration": 6,
+          "sbomSeconds": 0.7958,
+          "scanSeconds": 1.5051,
+          "components": 2,
+          "matches": 2
+        },
+        {
+          "iteration": 7,
+          "sbomSeconds": 0.7736,
+          "scanSeconds": 1.5596,
+          "components": 2,
+          "matches": 2
+        },
+        {
+          "iteration": 8,
+          "sbomSeconds": 0.7681,
+          "scanSeconds": 1.5457,
+          "components": 2,
+          "matches": 2
+        },
+        {
+          "iteration": 9,
+          "sbomSeconds": 0.7609,
+          "scanSeconds": 1.6048,
+          "components": 2,
+          "matches": 2
+        }
+      ],
+      "medianRepeatedSbomSeconds": 0.7642,
+      "medianRepeatedScanSeconds": 1.5457
+    },
+    {
+      "ecosystem": "Java",
+      "inputCount": 5,
+      "archiveBytes": 886939,
+      "archiveSha256": "48498d4feac20556acd5ff8ade0efb31e09c884560b9c16e37d9c0eb4c97ff6c",
+      "sampleMeaning": "Fixed controlled inventory or JAR collection. Not a complete production application. Nominal input count differs from recognized component count.",
+      "runs": [
+        {
+          "iteration": 0,
+          "sbomSeconds": 0.7651,
+          "scanSeconds": 1.6148,
+          "components": 7,
+          "matches": 3
+        },
+        {
+          "iteration": 1,
+          "sbomSeconds": 0.8237,
+          "scanSeconds": 1.5041,
+          "components": 7,
+          "matches": 3
+        },
+        {
+          "iteration": 2,
+          "sbomSeconds": 0.8137,
+          "scanSeconds": 1.5106,
+          "components": 7,
+          "matches": 3
+        },
+        {
+          "iteration": 3,
+          "sbomSeconds": 0.8092,
+          "scanSeconds": 1.7849,
+          "components": 7,
+          "matches": 3
+        },
+        {
+          "iteration": 4,
+          "sbomSeconds": 0.7621,
+          "scanSeconds": 1.9126,
+          "components": 7,
+          "matches": 3
+        },
+        {
+          "iteration": 5,
+          "sbomSeconds": 1.0234,
+          "scanSeconds": 1.5096,
+          "components": 7,
+          "matches": 3
+        },
+        {
+          "iteration": 6,
+          "sbomSeconds": 0.8003,
+          "scanSeconds": 1.7095,
+          "components": 7,
+          "matches": 3
+        },
+        {
+          "iteration": 7,
+          "sbomSeconds": 0.7586,
+          "scanSeconds": 1.6656,
+          "components": 7,
+          "matches": 3
+        },
+        {
+          "iteration": 8,
+          "sbomSeconds": 0.759,
+          "scanSeconds": 1.5973,
+          "components": 7,
+          "matches": 3
+        },
+        {
+          "iteration": 9,
+          "sbomSeconds": 0.7509,
+          "scanSeconds": 1.4945,
+          "components": 7,
+          "matches": 3
+        }
+      ],
+      "medianRepeatedSbomSeconds": 0.8003,
+      "medianRepeatedScanSeconds": 1.5973
+    },
+    {
+      "ecosystem": "Java",
+      "inputCount": 20,
+      "archiveBytes": 2967216,
+      "archiveSha256": "e236a86e006fa030bad1687bc95c2593dd87d535f1e01a93c9ea497fb7cd7e2b",
+      "sampleMeaning": "Fixed controlled inventory or JAR collection. Not a complete production application. Nominal input count differs from recognized component count.",
+      "runs": [
+        {
+          "iteration": 0,
+          "sbomSeconds": 0.7733,
+          "scanSeconds": 1.5575,
+          "components": 26,
+          "matches": 7
+        },
+        {
+          "iteration": 1,
+          "sbomSeconds": 0.8222,
+          "scanSeconds": 1.6524,
+          "components": 26,
+          "matches": 7
+        },
+        {
+          "iteration": 2,
+          "sbomSeconds": 0.8206,
+          "scanSeconds": 1.547,
+          "components": 26,
+          "matches": 7
+        },
+        {
+          "iteration": 3,
+          "sbomSeconds": 0.8237,
+          "scanSeconds": 1.5114,
+          "components": 26,
+          "matches": 7
+        },
+        {
+          "iteration": 4,
+          "sbomSeconds": 0.8212,
+          "scanSeconds": 1.6065,
+          "components": 26,
+          "matches": 7
+        },
+        {
+          "iteration": 5,
+          "sbomSeconds": 0.8192,
+          "scanSeconds": 1.5594,
+          "components": 26,
+          "matches": 7
+        },
+        {
+          "iteration": 6,
+          "sbomSeconds": 0.8013,
+          "scanSeconds": 1.6111,
+          "components": 26,
+          "matches": 7
+        },
+        {
+          "iteration": 7,
+          "sbomSeconds": 0.7522,
+          "scanSeconds": 1.4944,
+          "components": 26,
+          "matches": 7
+        },
+        {
+          "iteration": 8,
+          "sbomSeconds": 0.9622,
+          "scanSeconds": 1.4491,
+          "components": 26,
+          "matches": 7
+        },
+        {
+          "iteration": 9,
+          "sbomSeconds": 0.8719,
+          "scanSeconds": 1.6528,
+          "components": 26,
+          "matches": 7
+        }
+      ],
+      "medianRepeatedSbomSeconds": 0.8212,
+      "medianRepeatedScanSeconds": 1.5594
+    }
+  ]
+}

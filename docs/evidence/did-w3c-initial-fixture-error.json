@@ -1,0 +1,51 @@
+{
+  "success": false,
+  "numTotalTestSuites": 5,
+  "numPassedTestSuites": 4,
+  "numFailedTestSuites": 1,
+  "numTotalTests": 336,
+  "numPassedTests": 335,
+  "numFailedTests": 1,
+  "numPendingTests": 0,
+  "checkedAt": "2026-11-23T12:26:19.363751+00:00",
+  "repository": "https://github.com/w3c/did-test-suite.git",
+  "commit": "939b31d07d5b1699340ac0702ec0fa46ffcdef0a",
+  "fixtureSha256": "0d8281e92d33475770cdf8fd84a130b9ab77da4ff715770629186db3f09ddac8",
+  "scope": "Unmodified upstream identifier, core-properties, JSON production/consumption and resolution assertions using captured live responses. Not W3C certification; not a public Universal Resolver deployment.",
+  "excluded": "No JSON-LD HTTP representation, service dereferencing, versionTime, or remote cross-organization federation. Unsupported representation errors tested in project unit and live HTTP tests, not in the old upstream harness.",
+  "suites": [
+    {
+      "name": "did-resolution",
+      "status": "failed",
+      "tests": 175
+    },
+    {
+      "name": "did-core-properties",
+      "status": "passed",
+      "tests": 58
+    },
+    {
+      "name": "did-production",
+      "status": "passed",
+      "tests": 54
+    },
+    {
+      "name": "did-consumption",
+      "status": "passed",
+      "tests": 46
+    },
+    {
+      "name": "did-identifier",
+      "status": "passed",
+      "tests": 3
+    }
+  ],
+  "failures": [
+    {
+      "name": "suites/did-resolution IMPLEMENTATION ::did:trustledger::TrustLedger 2.2 local method::TrustLedger course project:: 7.1.x DID Resolution - TrustLedger 2.2 local method - TrustLedger course project did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:e66e5da3-c98b-46ed-83b2-11cad4e0854e?versionId=1 PARAMETER expected outcome: successfulOutcome 7.1 DID Resolution - This input is REQUIRED and the value MUST be a conformant DID as defined in § 3.1 DID Syntax.",
+      "messages": [
+        "Error: expect(received).toBeValidDid()\n\nExpected value to be of valid DID, but received:\n  \"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:e66e5da3-c98b-46ed-83b2-11cad4e0854e?versionId=1\"\n    at Object.<anonymous> (/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/SDK修复与DID互操作_20261123/did-test-suite/packages/did-core-test-server/suites/did-resolution/did-resolution.js:11:23)\n    at Object.asyncJestTest (/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/SDK修复与DID互操作_20261123/did-test-suite/packages/did-core-test-server/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)\n    at /Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/SDK修复与DID互操作_20261123/did-test-suite/packages/did-core-test-server/node_modules/jest-jasmine2/build/queueRunner.js:45:12\n    at new Promise (<anonymous>)\n    at mapper (/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/SDK修复与DID互操作_20261123/did-test-suite/packages/did-core-test-server/node_modules/jest-jasmine2/build/queueRunner.js:28:19)\n    at /Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/SDK修复与DID互操作_20261123/did-test-suite/packages/did-core-test-server/node_modules/jest-jasmine2/build/queueRunner.js:75:41"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "system": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "architecture": "x86_64 emulated on Apple Silicon by QEMU TCG",
+  "vCPU": 4,
+  "memoryGiB": 6,
+  "startupTimeoutFactor": 5,
+  "versions": {
+    "java": {
+      "exitCode": 0,
+      "versionOutput": "openjdk version \"21.0.13.1\" 2026-11-17\nOpenJDK Runtime Environment (build 21.0.13.1+2-1-24.04.1-Ubuntu)\nOpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-24.04.1-Ubuntu, mixed mode, sharing)"
+    },
+    "mysql": {
+      "exitCode": 0,
+      "versionOutput": "/home/zky.guest/trustledger-windows/tools/mysql/bin/mysqld  Ver 8.4.13 for Linux on x86_64 (MySQL Community Server - GPL)"
+    },
+    "fabric": {
+      "exitCode": 0,
+      "versionOutput": "peer:\n Version: v3.1.5\n Commit SHA: 86c1172\n Go version: go1.26.4\n OS/Arch: linux/amd64\n Chaincode:\n  Base Docker Label: org.hyperledger.fabric\n  Docker Namespace: hyperledger"
+    },
+    "syft": {
+      "exitCode": 0,
+      "versionOutput": "Application:   syft\nVersion:       1.57.2\nBuildDate:     2026-11-16T19:59:16Z\nGitCommit:     1a72047fd46c72e0a12ee77e24b23d2316753d08\nGitDescription: v1.57.2\nPlatform:      linux/amd64\nGoVersion:     go1.27.3\nCompiler:      gc\nSchemaVersion: 16.1.13"
+    },
+    "grype": {
+      "exitCode": 0,
+      "versionOutput": "Application:         grype\nVersion:             0.122.1\nBuildDate:           2026-11-18T14:07:06Z\nGitCommit:           8f3ddeddc4a4ed6314248aaf0a7c510f98db8882\nGitDescription:      v0.122.1\nPlatform:            linux/amd64\nGoVersion:           go1.27.3\nCompiler:            gc\nSyft Version:        v1.57.2\nSupported DB Schema: 6"
+    }
+  }
+}

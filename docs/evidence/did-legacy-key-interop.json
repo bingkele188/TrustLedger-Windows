@@ -1,0 +1,8 @@
+{
+  "type": "EcdsaSecp256k1VerificationKey2019",
+  "keyBytes": 64,
+  "thirdParty": "did-jwt 9.0.3 / noble-curves",
+  "accepted": false,
+  "error": "bad point: got length 64, expected compressed=33 or uncompressed=65",
+  "scope": "Existing 64-byte raw X||Y key is not a SEC1 encoded public key"
+}

@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-24T17:47:29+0800",
+  "environment": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "tests": 8,
+  "errors": 0,
+  "failures": 0,
+  "scope": "The eight installer integrity/preservation cases rerun on Ubuntu x86_64; not eight additional distinct cases."
+}

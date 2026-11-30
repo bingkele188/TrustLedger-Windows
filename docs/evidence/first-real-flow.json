@@ -1,0 +1,23 @@
+{
+  "software": "eb0262fe-dd43-4e90-817e-be54931e55d7",
+  "run": "e33d0d08-f684-46cf-bb24-5971bdc622a2",
+  "version": "a26c183b-7f68-4e91-bf90-a0ae76618425",
+  "publication": "d14ad485-4f17-4d16-a947-f21e889d8055",
+  "verification": {
+    "inputKind": "ZIP",
+    "checks": {
+      "artifact": "PASS",
+      "evidenceFiles": "PASS",
+      "signature": "PASS",
+      "releaseAnchor": "PASS",
+      "reviewedEvidence": "PASS",
+      "historicalIdentity": "PASS",
+      "currentIdentity": "ACTIVE",
+      "revocation": "ACTIVE"
+    },
+    "publication": "d14ad485-4f17-4d16-a947-f21e889d8055",
+    "meaning": "核验文件、签名、审核证据和链上状态的一致性；不等于软件无漏洞。",
+    "checkedAt": "2026-11-22T15:31:38.145302Z",
+    "result": "VERIFIED"
+  }
+}

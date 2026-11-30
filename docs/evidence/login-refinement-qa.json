@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-11-23T19:31:59.235851+08:00",
+  "url": "http://127.0.0.1:4192/",
+  "desktop": {
+    "viewportWidth": 1333,
+    "headlineTopPx": 196.75,
+    "decorativeCards": 3,
+    "beads": 10,
+    "computedAnimationName": "proof-float",
+    "horizontalOverflow": false,
+    "screenshot": "docs/evidence/ui/login-refined-desktop.jpg"
+  },
+  "mobile": {
+    "viewportWidth": 390,
+    "documentWidth": 390,
+    "decorativeCardsHidden": true,
+    "storyFooterHidden": true,
+    "screenshot": "docs/evidence/ui/login-refined-mobile.jpg"
+  },
+  "reducedMotion": "CSS verified; not browser-emulated in this check",
+  "backendTestsRerun": false
+}

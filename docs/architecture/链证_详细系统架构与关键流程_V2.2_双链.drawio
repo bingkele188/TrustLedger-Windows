@@ -1,0 +1,597 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="31.4.4">
+  <diagram name="01 系统实现架构" id="runtime-v21">
+    <mxGraphModel dx="2000" dy="2080" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="2360" pageHeight="2080" background="#FFFFFF">
+      <root>
+        <mxCell id="0" value="" />
+        <mxCell id="1" parent="0" value="" />
+        <mxCell id="title" value="&lt;b&gt;链证 · 系统实现架构&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=34;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="20" width="2180" height="60" />
+        </mxCell>
+        <mxCell id="subtitle" value="V2.2 双链 已实现架构｜本机验收版本｜框表示组件职责，箭头表示请求、返回或数据访问" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="85" width="2180" height="45" />
+        </mxCell>
+        <mxCell id="browser" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;浏览器：Vue 3 管理界面&lt;/b&gt;&lt;br&gt;发布者／审核者／管理员／只读用户&lt;br&gt;身份 · 软件版本 · SBOM · 漏洞 · 扫描 · 发布 · 验证&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="630" y="150" width="700" height="150" />
+        </mxCell>
+        <mxCell id="backend" value="本机 Spring Boot 应用（内嵌 Web 容器）" style="swimlane;horizontal=1;startSize=48;collapsible=0;container=1;pointerEvents=0;html=1;rounded=0;fillColor=#F4F8FC;swimlaneFillColor=#FFFFFF;strokeColor=#CFDCE8;fontFamily=Arial;fontSize=24;fontStyle=1;fontColor=#3B5368;align=left;spacingLeft=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="120" y="350" width="1760" height="1260" />
+        </mxCell>
+        <mxCell id="security" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Spring Security 过滤链&lt;/b&gt;&lt;br&gt;会话认证 · CSRF · 安全响应头&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;" vertex="1" parent="backend">
+          <mxGeometry as="geometry" x="510" y="80" width="700" height="110" />
+        </mxCell>
+        <mxCell id="session" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;HttpSession / SecurityContext&lt;/b&gt;&lt;br&gt;登录身份 · 角色 · 组织上下文&lt;br&gt;HttpOnly Cookie 保存会话标识&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="backend">
+          <mxGeometry as="geometry" x="1310" y="80" width="390" height="110" />
+        </mxCell>
+        <mxCell id="controller" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;REST Controller + DTO&lt;/b&gt;&lt;br&gt;参数校验 · 文件上传 · 状态查询 · 统一错误响应&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;" vertex="1" parent="backend">
+          <mxGeometry as="geometry" x="510" y="310" width="700" height="110" />
+        </mxCell>
+        <mxCell id="application" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Application：业务用例与事务编排&lt;/b&gt;&lt;br&gt;身份生命周期｜软件与版本管理&lt;br&gt;SBOM 生成｜漏洞库与扫描管理&lt;br&gt;证据审核｜签名发布｜可信验证&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;" vertex="1" parent="backend">
+          <mxGeometry as="geometry" x="510" y="540" width="700" height="200" />
+        </mxCell>
+        <mxCell id="domain" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Domain：基础规则与值对象&lt;/b&gt;&lt;br&gt;Actor 权限与所有权检查&lt;br&gt;摘要、错误与组件归一化&lt;br&gt;状态编排位于应用服务&lt;br&gt;不依赖 HTTP / SQL / SDK&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=21;" vertex="1" parent="backend">
+          <mxGeometry as="geometry" x="60" y="540" width="350" height="200" />
+        </mxCell>
+        <mxCell id="repo" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Repository / MyBatis&lt;/b&gt;&lt;br&gt;查询、持久化与本地事务&lt;br&gt;业务对象 ↔ 数据记录&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="backend">
+          <mxGeometry as="geometry" x="510" y="920" width="320" height="130" />
+        </mxCell>
+        <mxCell id="storage" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Artifacts / 内容寻址存储&lt;/b&gt;&lt;br&gt;文件引用与摘要校验&lt;br&gt;临时写入 → 原子移动&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="backend">
+          <mxGeometry as="geometry" x="890" y="920" width="320" height="130" />
+        </mxCell>
+        <mxCell id="worker" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;持久化分析执行器&lt;/b&gt;&lt;br&gt;领取任务 · 租约 · 心跳&lt;br&gt;有限重试 · 代次隔离&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="backend">
+          <mxGeometry as="geometry" x="60" y="920" width="350" height="130" />
+        </mxCell>
+        <mxCell id="chain" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;区块链应用模块&lt;/b&gt;&lt;br&gt;命令登记 · 后台提交&lt;br&gt;回执处理 · 事件补扫&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="backend">
+          <mxGeometry as="geometry" x="1310" y="920" width="390" height="130" />
+        </mxCell>
+        <mxCell id="gateway" value="&lt;div style=&quot;line-height:1.35&quot;&gt;&lt;b&gt;DualBlockchain 双链适配器&lt;/b&gt;&lt;br&gt;Fabric 身份先确认&lt;br&gt;FISCO 镜像与业务合约&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="backend">
+          <mxGeometry as="geometry" x="1310" y="1130" width="390" height="115" />
+        </mxCell>
+        <mxCell id="tools" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Syft / Grype 子进程&lt;/b&gt;&lt;br&gt;生成 SPDX / CycloneDX&lt;br&gt;漏洞匹配 · 固定库快照&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="180" y="1760" width="350" height="150" />
+        </mxCell>
+        <mxCell id="mysql" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;MySQL 数据库&lt;/b&gt;&lt;br&gt;用户、组织、身份、版本&lt;br&gt;任务、漏洞、审核、发布&lt;br&gt;链命令、回执、事件游标&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;shape=cylinder3;size=20;boundedLbl=1;backgroundOutline=1;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="630" y="1760" width="320" height="170" />
+        </mxCell>
+        <mxCell id="files" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;本机文件目录&lt;/b&gt;&lt;br&gt;软件原包 · DID 文档&lt;br&gt;SBOM · 报告 · 漏洞快照&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1010" y="1760" width="320" height="150" />
+        </mxCell>
+        <mxCell id="fisco" value="&lt;div style=&quot;line-height:1.35&quot;&gt;&lt;b&gt;JDK HTTPS → FISCO BCOS&lt;/b&gt;&lt;br&gt;mTLS 与节点证书固定 · SDK 离线签名&lt;br&gt;本机 5 个 PBFT 共识节点&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1430" y="1760" width="390" height="150" />
+        </mxCell>
+        <mxCell id="edge-1" value="HTTP /api&lt;br&gt;JSON / 文件" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.35;exitY=1;entryX=0.35;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="browser" target="security">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-2" value="JSON / 状态码&lt;br&gt;前端渲染" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.7;exitY=0;entryX=0.7;entryY=1;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="security" target="browser">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-3" value="会话访问" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;startArrow=blockThin;startFill=1;" edge="1" parent="1" source="security" target="session">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-4" value="通过认证与访问检查" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="security" target="controller">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-5" value="DTO → 业务用例" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.32;exitY=1;entryX=0.32;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="controller" target="application">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-6" value="结果 DTO / 任务编号" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.75;exitY=0;entryX=0.75;entryY=1;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="application" target="controller">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-7" value="校验规则" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;startArrow=blockThin;startFill=1;" edge="1" parent="1" source="application" target="domain">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-8" value="读写业务数据&lt;br&gt;登记任务与链命令" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.23;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="application" target="repo">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-9" value="保存／读取文件引用" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.77;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="application" target="storage">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-10" value="后台编排分析用例" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;entryX=0.1;entryY=1;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="worker" target="application">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <Array as="points">
+              <mxPoint x="355" y="1180" />
+              <mxPoint x="700" y="1180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-11" value="领取任务&lt;br&gt;写进度" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="worker" target="repo">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-12" value="受限子进程调用&lt;br&gt;读取退出码与结果" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;startArrow=blockThin;startFill=1;" edge="1" parent="1" source="worker" target="tools">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-13" value="SQL / 本地事务" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;startArrow=blockThin;startFill=1;" edge="1" parent="1" source="repo" target="mysql">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-14" value="文件读写 / 摘要校验" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;startArrow=blockThin;startFill=1;" edge="1" parent="1" source="storage" target="files">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-15" value="经 Repository 访问命令、回执和游标" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.2;exitY=0;entryX=0.9;entryY=0;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;" edge="1" parent="1" source="chain" target="repo">
+          <mxGeometry as="geometry" relative="1" x="-0.3">
+            <Array as="points">
+              <mxPoint x="1508" y="1210" />
+              <mxPoint x="918" y="1210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-16" value="发送交易／处理结果" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;startArrow=blockThin;startFill=1;" edge="1" parent="1" source="chain" target="gateway">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-17" value="业务交易 / 回执 / 事件" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;startArrow=blockThin;startFill=1;" edge="1" parent="1" source="gateway" target="fisco">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="requestnote" value="身份解析同时核对 Fabric 权威账本与 FISCO 镜像；两链确认后才更新本地生效状态。" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="180" y="1980" width="2180" height="35" />
+        </mxCell>
+        <mxCell id="boundnote" value="本机两套网络；应用受信任中继实现最终一致性，不提供跨链原子提交。图 5 展示身份协调。" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="180" y="2020" width="2180" height="35" />
+        </mxCell>
+      <mxCell id="fabric-authority" value="&lt;div style=&quot;line-height:1.35&quot;&gt;&lt;b&gt;Go Gateway → Fabric 身份链码&lt;/b&gt;&lt;br&gt;2 个组织共同背书&lt;br&gt;5 个 Raft 排序节点 + 2 个 Peer&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1880" y="1760" width="390" height="150" />
+        </mxCell>
+        <mxCell id="fabric-route" source="gateway" target="fabric-authority" value="身份提交 / 历史查询" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitX=1;exitY=0.5;entryX=0.5;entryY=0;"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="2075" y="1538" /><mxPoint x="2075" y="1690" /></Array></mxGeometry></mxCell></root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="02 上传与扫描流程" id="analysis-v21">
+    <mxGraphModel dx="2180" dy="1728" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="2180" pageHeight="1728" background="#FFFFFF">
+      <root>
+        <mxCell id="0" value="" />
+        <mxCell id="1" parent="0" value="" />
+        <mxCell id="title" value="&lt;b&gt;链证 · 上传与扫描流程&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=34;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="20" width="2060" height="60" />
+        </mxCell>
+        <mxCell id="subtitle" value="V2.2 双链 已实现流程｜从上到下阅读｜实线为调用，虚线为返回｜每次扫描固定工具版本与漏洞库快照｜身份前置检查同时核对 Fabric 与 FISCO 镜像" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="85" width="2060" height="45" />
+        </mxCell>
+        <mxCell id="ui" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Vue 前端&lt;/b&gt;&lt;br&gt;上传与任务页面&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="55" y="170" width="290" height="105" />
+        </mxCell>
+        <mxCell id="life-ui" value="" style="html=1;strokeWidth=2;strokeColor=#C1CFDB;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=none;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="200" y="275" />
+            <mxPoint as="targetPoint" x="200" y="1497" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="api" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;API + 业务服务&lt;/b&gt;&lt;br&gt;鉴权、校验、事务编排&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="405" y="170" width="290" height="105" />
+        </mxCell>
+        <mxCell id="life-api" value="" style="html=1;strokeWidth=2;strokeColor=#C1CFDB;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=none;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="550" y="275" />
+            <mxPoint as="targetPoint" x="550" y="1497" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="db" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;MySQL&lt;/b&gt;&lt;br&gt;业务记录、持久化任务&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="755" y="170" width="290" height="105" />
+        </mxCell>
+        <mxCell id="life-db" value="" style="html=1;strokeWidth=2;strokeColor=#C1CFDB;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=none;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="900" y="275" />
+            <mxPoint as="targetPoint" x="900" y="1497" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="worker" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;任务执行器&lt;/b&gt;&lt;br&gt;租约、心跳、恢复&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1105" y="170" width="290" height="105" />
+        </mxCell>
+        <mxCell id="life-worker" value="" style="html=1;strokeWidth=2;strokeColor=#C1CFDB;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=none;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1250" y="275" />
+            <mxPoint as="targetPoint" x="1250" y="1497" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tools" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Syft / Grype&lt;/b&gt;&lt;br&gt;SBOM 与漏洞匹配&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1455" y="170" width="290" height="105" />
+        </mxCell>
+        <mxCell id="life-tools" value="" style="html=1;strokeWidth=2;strokeColor=#C1CFDB;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=none;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1600" y="275" />
+            <mxPoint as="targetPoint" x="1600" y="1497" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="store" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Artifacts / 内容寻址存储&lt;/b&gt;&lt;br&gt;原包、快照、报告&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1805" y="170" width="290" height="105" />
+        </mxCell>
+        <mxCell id="life-store" value="" style="html=1;strokeWidth=2;strokeColor=#C1CFDB;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=none;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1950" y="275" />
+            <mxPoint as="targetPoint" x="1950" y="1497" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-1" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="200" y="345" />
+            <mxPoint as="targetPoint" x="550" y="345" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-1" value="01  上传软件包与版本信息" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="208" y="275" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-2" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="550" y="436" />
+            <mxPoint as="targetPoint" x="1950" y="436" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-2" value="02  校验文件；保存原包、计算摘要；取得文件引用" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="558" y="366" width="1384" height="66" />
+        </mxCell>
+        <mxCell id="msg-3" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="550" y="527" />
+            <mxPoint as="targetPoint" x="900" y="527" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-3" value="03  同一事务写版本、文件引用与 QUEUED 任务" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="558" y="457" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-4" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="550" y="618" />
+            <mxPoint as="targetPoint" x="200" y="618" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-4" value="04  HTTP 200 + runId / jobId；页面显示排队状态" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="208" y="548" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-5" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1250" y="709" />
+            <mxPoint as="targetPoint" x="900" y="709" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-5" value="05  短事务领取任务；记录租约、心跳与执行代次" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="908" y="639" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-6" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1250" y="800" />
+            <mxPoint as="targetPoint" x="1950" y="800" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-6" value="06  读取原包；固定本次使用的漏洞库快照" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1258" y="730" width="684" height="66" />
+        </mxCell>
+        <mxCell id="msg-7" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1250" y="891" />
+            <mxPoint as="targetPoint" x="1600" y="891" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-7" value="07  生成两种 SBOM 与匹配报告；完成前校验官方 Schema" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1258" y="821" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-8" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1600" y="982" />
+            <mxPoint as="targetPoint" x="1250" y="982" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-8" value="08  退出码、SBOM、漏洞匹配结果与工具版本" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1258" y="912" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-9" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1250" y="1073" />
+            <mxPoint as="targetPoint" x="1950" y="1073" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-9" value="09  保存 SBOM、报告与摘要清单" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1258" y="1003" width="684" height="66" />
+        </mxCell>
+        <mxCell id="msg-10" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1250" y="1164" />
+            <mxPoint as="targetPoint" x="900" y="1164" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-10" value="10  核对租约代次；同事务写分析、发现项与存证命令" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="908" y="1094" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-11" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="200" y="1255" />
+            <mxPoint as="targetPoint" x="550" y="1255" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-11" value="11  GET /api/analyses/{runId}（可重复查询）" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="208" y="1185" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-12" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="550" y="1346" />
+            <mxPoint as="targetPoint" x="900" y="1346" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-12" value="12  按组织、任务归属读取状态与结果" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="558" y="1276" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-13" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="550" y="1437" />
+            <mxPoint as="targetPoint" x="200" y="1437" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-13" value="13  返回实际状态与报告；前端展示表格和图表" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="208" y="1367" width="334" height="66" />
+        </mxCell>
+        <mxCell id="note-0" value="恢复：进程重启后重新领取租约过期的任务；旧执行者不得覆盖新执行代次的结果。" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="1522" width="2060" height="36" />
+        </mxCell>
+        <mxCell id="note-1" value="失败：记录原因与阶段，有限重试；库不可用或工具失败不会被表示成“未发现漏洞”。" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="1560" width="2060" height="36" />
+        </mxCell>
+        <mxCell id="note-2" value="文件与数据库分别提交；本版保留孤立文件供人工处理。链上证据经独立审核后才可发布。" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="1598" width="2060" height="36" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="03 存证与发布确认" id="chain-v21">
+    <mxGraphModel dx="2180" dy="2001" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="2180" pageHeight="2001" background="#FFFFFF">
+      <root>
+        <mxCell id="0" value="" />
+        <mxCell id="1" parent="0" value="" />
+        <mxCell id="title" value="&lt;b&gt;链证 · 存证与发布确认流程&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=34;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="20" width="2060" height="60" />
+        </mxCell>
+        <mxCell id="subtitle" value="V2.2 双链 已实现流程｜本地事务与联盟链通过可恢复流程衔接｜接口接收成功不等于已经上链｜身份前置检查同时核对 Fabric 与 FISCO 镜像" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="85" width="2060" height="45" />
+        </mxCell>
+        <mxCell id="ui" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Vue 前端&lt;/b&gt;&lt;br&gt;发布者／审核者&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="55" y="170" width="290" height="105" />
+        </mxCell>
+        <mxCell id="life-ui" value="" style="html=1;strokeWidth=2;strokeColor=#C1CFDB;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=none;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="200" y="275" />
+            <mxPoint as="targetPoint" x="200" y="1770" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="app" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;发布业务服务&lt;/b&gt;&lt;br&gt;权限、规则、发布意图&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="405" y="170" width="290" height="105" />
+        </mxCell>
+        <mxCell id="life-app" value="" style="html=1;strokeWidth=2;strokeColor=#C1CFDB;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=none;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="550" y="275" />
+            <mxPoint as="targetPoint" x="550" y="1770" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="db" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;MySQL&lt;/b&gt;&lt;br&gt;chain_commands / 状态&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="755" y="170" width="290" height="105" />
+        </mxCell>
+        <mxCell id="life-db" value="" style="html=1;strokeWidth=2;strokeColor=#C1CFDB;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=none;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="900" y="275" />
+            <mxPoint as="targetPoint" x="900" y="1770" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="signer" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;KeyVault&lt;/b&gt;&lt;br&gt;加密密钥存储、签名&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1105" y="170" width="290" height="105" />
+        </mxCell>
+        <mxCell id="life-signer" value="" style="html=1;strokeWidth=2;strokeColor=#C1CFDB;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=none;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1250" y="275" />
+            <mxPoint as="targetPoint" x="1250" y="1770" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="runner" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;链后台任务&lt;/b&gt;&lt;br&gt;执行器 + 双链适配器&lt;br&gt;回执处理 + 事件补扫&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1455" y="170" width="290" height="105" />
+        </mxCell>
+        <mxCell id="life-runner" value="" style="html=1;strokeWidth=2;strokeColor=#C1CFDB;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=none;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1600" y="275" />
+            <mxPoint as="targetPoint" x="1600" y="1770" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ledger" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;FISCO BCOS&lt;/b&gt;&lt;br&gt;业务合约与 5 节点&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1805" y="170" width="290" height="105" />
+        </mxCell>
+        <mxCell id="life-ledger" value="" style="html=1;strokeWidth=2;strokeColor=#C1CFDB;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=none;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1950" y="275" />
+            <mxPoint as="targetPoint" x="1950" y="1770" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-1" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="200" y="345" />
+            <mxPoint as="targetPoint" x="550" y="345" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-1" value="01  提交已审核版本的发布请求" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="208" y="275" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-2" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="550" y="436" />
+            <mxPoint as="targetPoint" x="1250" y="436" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-2" value="02  按用户权限请求发布意图签名：证据摘要、nonce、有效期" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="558" y="366" width="684" height="66" />
+        </mxCell>
+        <mxCell id="msg-3" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1250" y="527" />
+            <mxPoint as="targetPoint" x="550" y="527" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-3" value="03  返回签名；私钥不返回页面" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="558" y="457" width="684" height="66" />
+        </mxCell>
+        <mxCell id="msg-4" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="550" y="618" />
+            <mxPoint as="targetPoint" x="900" y="618" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-4" value="04  同一事务保存待确认业务状态与待上链命令" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="558" y="548" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-5" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="550" y="709" />
+            <mxPoint as="targetPoint" x="200" y="709" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-5" value="05  HTTP 200 + 发布记录；状态为 PENDING" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="208" y="639" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-6" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1600" y="800" />
+            <mxPoint as="targetPoint" x="900" y="800" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-6" value="06  领取命令；沿用 operationId；保存尝试次数和租约代次" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="908" y="730" width="684" height="66" />
+        </mxCell>
+        <mxCell id="msg-7" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1600" y="891" />
+            <mxPoint as="targetPoint" x="1250" y="891" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-7" value="07  使用操作者独立链账户完成交易签名" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1258" y="821" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-8" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1600" y="982" />
+            <mxPoint as="targetPoint" x="1950" y="982" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-8" value="08  提交操作；合约校验授权、签名、状态与幂等标识" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1608" y="912" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-9" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1950" y="1073" />
+            <mxPoint as="targetPoint" x="1600" y="1073" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-9" value="09  回执：交易状态、业务结果、交易哈希及区块号" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1608" y="1003" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-10" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1600" y="1164" />
+            <mxPoint as="targetPoint" x="900" y="1164" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-10" value="10  成功回执后投影 CONFIRMED；不明结果进入 UNKNOWN" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="908" y="1094" width="684" height="66" />
+        </mxCell>
+        <mxCell id="msg-11" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1600" y="1255" />
+            <mxPoint as="targetPoint" x="1950" y="1255" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-11" value="11  超时按 operationId 核查；按持久化游标补扫事件" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1608" y="1185" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-12" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1950" y="1346" />
+            <mxPoint as="targetPoint" x="1600" y="1346" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-12" value="12  已执行操作及指定区块范围内的合约事件" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1608" y="1276" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-13" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1600" y="1437" />
+            <mxPoint as="targetPoint" x="900" y="1437" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-13" value="13  幂等写事件、更新业务状态；完成区块范围后推进游标" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="908" y="1367" width="684" height="66" />
+        </mxCell>
+        <mxCell id="msg-14" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="200" y="1528" />
+            <mxPoint as="targetPoint" x="550" y="1528" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-14" value="14  查询发布记录或平台中的链命令状态" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="208" y="1458" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-15" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="550" y="1619" />
+            <mxPoint as="targetPoint" x="900" y="1619" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-15" value="15  读取本地确认状态及可追溯的链上回执" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="558" y="1549" width="334" height="66" />
+        </mxCell>
+        <mxCell id="msg-16" value="" style="html=1;strokeWidth=2;strokeColor=#72889B;fontFamily=Arial;fontSize=18;fontColor=#31495D;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endFill=1;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="550" y="1710" />
+            <mxPoint as="targetPoint" x="200" y="1710" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-label-16" value="16  显示待确认／已确认／失败／需核查，以及交易证据" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;align=center;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="208" y="1640" width="334" height="66" />
+        </mxCell>
+        <mxCell id="note-0" value="链上合约：组织权限、身份生命周期、扫描证据、软件发布；每项操作同时检查其业务返回结果。" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="1795" width="2060" height="36" />
+        </mxCell>
+        <mxCell id="note-1" value="密钥：发布意图签名与链交易签名分开建模；轮换保留历史公钥，托管服务及本机管理员处于信任边界内。" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="1833" width="2060" height="36" />
+        </mxCell>
+        <mxCell id="note-2" value="一致性：重复操作沿用同一 operationId；回执丢失可核查补齐；5 个本机节点不代表 5 个独立机构。" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=20;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="1871" width="2060" height="36" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="04 课程报告总览" id="overview-v20">
+    <mxGraphModel dx="1200" dy="960" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1360" pageHeight="1350" background="#FFFFFF">
+      <root>
+        <mxCell id="0" value="" />
+        <mxCell id="1" parent="0" value="" />
+        <mxCell id="title" value="&lt;b&gt;链证 V2.2 软件架构与双链分工&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=34;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="15" width="1240" height="60" />
+        </mxCell>
+        <mxCell id="browser" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Vue 3 浏览器界面&lt;/b&gt;&lt;br&gt;九个业务页面 · 本机端口 4192&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=26;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="110" width="400" height="110" />
+        </mxCell>
+        <mxCell id="api" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Spring Security 与 REST API&lt;/b&gt;&lt;br&gt;会话认证 · CSRF · 请求校验&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=26;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="400" y="290" width="400" height="110" />
+        </mxCell>
+        <mxCell id="usecase" value="&lt;div style=&quot;line-height:1.35&quot;&gt;&lt;b&gt;业务模块与 platform 基础设施&lt;/b&gt;&lt;br&gt;身份 · 版本 · 分析 · 审核 · 发布 · 核验&lt;br&gt;应用事务编排，端口隔离外部依赖&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=26;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="300" y="470" width="600" height="125" />
+        </mxCell>
+        <mxCell id="tools" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Syft 与 Grype&lt;/b&gt;&lt;br&gt;真实清单与漏洞分析&lt;br&gt;官方 Schema 校验&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=25;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="690" width="320" height="130" />
+        </mxCell>
+        <mxCell id="database" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;MySQL 与本机文件&lt;/b&gt;&lt;br&gt;持久化任务 · 事件游标&lt;br&gt;内容摘要 · 快照 · 加密密钥&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=25;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="440" y="690" width="320" height="130" />
+        </mxCell>
+        <mxCell id="chain" value="&lt;div style=&quot;line-height:1.35&quot;&gt;&lt;b&gt;命令分发与双链适配&lt;/b&gt;&lt;br&gt;操作编号 · 回执 · 重查&lt;br&gt;DualBlockchain&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=22;fontColor=#07558F;fillColor=#E7F3FF;strokeColor=#B8CDDF;strokeWidth=1.6;spacing=12;fontSize=25;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="840" y="690" width="320" height="130" />
+        </mxCell>
+        <mxCell id="edge-1" value="同源 HTTP" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="browser" target="api">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-2" value="角色、组织与所有权校验" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="api" target="usecase">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-3" value="后台任务" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.1;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="usecase" target="tools">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-4" value="数据库事务与文件摘要" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="usecase" target="database">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="edge-5" value="命令、回执与逐块补扫" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.9;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="usecase" target="chain">
+          <mxGeometry as="geometry" relative="1" x="0" />
+        </mxCell>
+        <mxCell id="boundary" value="原文件、SBOM、报告与快照保存在链下；链上保存授权、摘要与关键状态。&lt;br&gt;两套网络均在本机；身份通过受信任中继最终同步，不是跨链原子事务。" style="text;html=1;whiteSpace=wrap;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#31495D;fontSize=24;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="1210" width="1260" height="85" />
+        </mxCell>
+      <mxCell id="fabric" value="&lt;b&gt;Hyperledger Fabric&lt;/b&gt;&lt;br&gt;Go Gateway + 身份链码&lt;br&gt;5 排序节点 / 2 Peer&lt;br&gt;身份创建 更新 换钥 停用" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=23;fontColor=#203B5D;fillColor=#EAF1FA;strokeColor=#9BB1CC;strokeWidth=1.5;spacing=12;"><mxGeometry x="650" y="970" width="300" height="170" as="geometry" /></mxCell><mxCell id="fisco" value="&lt;b&gt;FISCO BCOS&lt;/b&gt;&lt;br&gt;HTTPS 通信 · 离线签名&lt;br&gt;5 PBFT 验证节点&lt;br&gt;身份镜像 存证 审核 发布" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=23;fontColor=#203B5D;fillColor=#EAF1FA;strokeColor=#9BB1CC;strokeWidth=1.5;spacing=12;"><mxGeometry x="1000" y="970" width="300" height="170" as="geometry" /></mxCell><mxCell id="dual-to-fabric" source="chain" target="fabric" value="身份先确认" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitX=0.25;entryX=0.5;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="dual-to-fisco" source="chain" target="fisco" value="镜像与业务交易" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitX=0.75;entryX=0.5;"><mxGeometry relative="1" as="geometry" /></mxCell></root>
+    </mxGraphModel>
+  </diagram>
+<diagram name="05 双链身份确认与恢复" id="dual-identity-flow"><mxGraphModel dx="1400" dy="1200" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1360" pageHeight="1200"><root><mxCell id="0" value="" /><mxCell id="1" parent="0" value="" /><mxCell id="flow-title" value="&lt;b&gt;双链身份确认与恢复&lt;/b&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=23;fontColor=#203B5D;fillColor=none;strokeColor=#9BB1CC;strokeWidth=1.5;spacing=12;strokeColor=none;fontSize=30;"><mxGeometry x="40" y="10" width="1260" height="50" as="geometry" /></mxCell><mxCell id="request" value="&lt;div style=&quot;line-height:1.35&quot;&gt;&lt;b&gt;1 身份请求与权限校验&lt;/b&gt;&lt;br&gt;创建 / 更新文档 / 换钥 / 停用&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=23;fontColor=#203B5D;fillColor=#EAF1FA;strokeColor=#9BB1CC;strokeWidth=1.5;spacing=12;"><mxGeometry x="220" y="100" width="570" height="95" as="geometry" /></mxCell><mxCell id="outbox" value="&lt;div style=&quot;line-height:1.35&quot;&gt;&lt;b&gt;2 MySQL 本地事务&lt;/b&gt;&lt;br&gt;保存业务意图与相同 operationId 的命令&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=23;fontColor=#203B5D;fillColor=#EAF1FA;strokeColor=#9BB1CC;strokeWidth=1.5;spacing=12;"><mxGeometry x="220" y="275" width="570" height="95" as="geometry" /></mxCell><mxCell id="fabric" value="&lt;div style=&quot;line-height:1.35&quot;&gt;&lt;b&gt;3 Fabric 身份链码&lt;/b&gt;&lt;br&gt;查询是否已执行；未执行才提交&lt;br&gt;校验操作者、修订号与历史&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=23;fontColor=#203B5D;fillColor=#EAF1FA;strokeColor=#9BB1CC;strokeWidth=1.5;spacing=12;"><mxGeometry x="220" y="450" width="570" height="115" as="geometry" /></mxCell><mxCell id="mirror" value="&lt;div style=&quot;line-height:1.35&quot;&gt;&lt;b&gt;4 FISCO 身份镜像&lt;/b&gt;&lt;br&gt;相同操作编号及载荷核查&lt;br&gt;已执行则读取回执，未执行才补交&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=23;fontColor=#203B5D;fillColor=#EAF1FA;strokeColor=#9BB1CC;strokeWidth=1.5;spacing=12;"><mxGeometry x="220" y="650" width="570" height="115" as="geometry" /></mxCell><mxCell id="active" value="&lt;div style=&quot;line-height:1.35&quot;&gt;&lt;b&gt;5 确认并更新本地投影&lt;/b&gt;&lt;br&gt;双方确认后 ACTIVE / DEACTIVATED&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=23;fontColor=#203B5D;fillColor=#EAF1FA;strokeColor=#9BB1CC;strokeWidth=1.5;spacing=12;"><mxGeometry x="220" y="850" width="570" height="95" as="geometry" /></mxCell><mxCell id="resolve" value="&lt;div style=&quot;line-height:1.35&quot;&gt;&lt;b&gt;6 解析或发布时复核&lt;/b&gt;&lt;br&gt;核对两链当前状态、文档摘要及历史密钥&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=23;fontColor=#203B5D;fillColor=#EAF1FA;strokeColor=#9BB1CC;strokeWidth=1.5;spacing=12;"><mxGeometry x="220" y="1020" width="570" height="95" as="geometry" /></mxCell><mxCell id="step-0" source="request" target="outbox" value="" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="step-1" source="outbox" target="fabric" value="" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="step-2" source="fabric" target="mirror" value="" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="step-3" source="mirror" target="active" value="" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="step-4" source="active" target="resolve" value="" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="pending" value="&lt;div style=&quot;line-height:1.35&quot;&gt;&lt;b&gt;暂不确认成功&lt;/b&gt;&lt;br&gt;FISCO 超时或未提交&lt;br&gt;保留待同步 / UNKNOWN&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=23;fontColor=#203B5D;fillColor=#FFF3DF;strokeColor=#9BB1CC;strokeWidth=1.5;spacing=12;"><mxGeometry x="970" y="650" width="330" height="115" as="geometry" /></mxCell><mxCell id="reconcile" value="&lt;div style=&quot;line-height:1.35&quot;&gt;&lt;b&gt;后台核查与恢复&lt;/b&gt;&lt;br&gt;复用原操作编号与载荷&lt;br&gt;不重复创建 Fabric 修订&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Arial;fontSize=23;fontColor=#203B5D;fillColor=#FFF3DF;strokeColor=#9BB1CC;strokeWidth=1.5;spacing=12;"><mxGeometry x="970" y="850" width="330" height="115" as="geometry" /></mxCell><mxCell id="to-pending" source="mirror" target="pending" value="失败或结果不明" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="retry" source="pending" target="reconcile" value="延迟重查" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="retry-fabric" source="reconcile" target="fabric" value="查询原操作" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;strokeWidth=2;fontFamily=Arial;fontSize=18;fontColor=#3E586F;strokeColor=#72889B;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitX=1;exitY=0.5;entryX=1;entryY=0.5;dashed=1;"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1330" y="908" /><mxPoint x="1330" y="508" /></Array></mxGeometry></mxCell></root></mxGraphModel></diagram></mxfile>

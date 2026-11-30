@@ -1,0 +1,61 @@
+{
+  "repository": "https://github.com/guacsec/guac",
+  "commit": "af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f",
+  "commit_date": "2026-11-17T15:48:43Z",
+  "go_version": "go version go1.27.4 darwin/arm64",
+  "test_source": "unmodified upstream tests",
+  "started_at": "2026-11-22T14:08:55.317291+00:00",
+  "environment_overrides": {
+    "GOPATH": "/Users/zky/Documents/Codex/2026-11-20/\u94fe\u8bc1\u8bfe\u7a0b\u9879\u76ee/\u5de5\u4f5c\u6587\u4ef6/\u5f00\u6e90\u6e90\u7801\u9a8c\u8bc1/guac/gopath",
+    "GOCACHE": "/Users/zky/Documents/Codex/2026-11-20/\u94fe\u8bc1\u8bfe\u7a0b\u9879\u76ee/\u5de5\u4f5c\u6587\u4ef6/\u5f00\u6e90\u6e90\u7801\u9a8c\u8bc1/guac/gocache",
+    "GOMODCACHE": "/Users/zky/Documents/Codex/2026-11-20/\u94fe\u8bc1\u8bfe\u7a0b\u9879\u76ee/\u5de5\u4f5c\u6587\u4ef6/\u5f00\u6e90\u6e90\u7801\u9a8c\u8bc1/guac/gomodcache",
+    "GOTMPDIR": "/Users/zky/Documents/Codex/2026-11-20/\u94fe\u8bc1\u8bfe\u7a0b\u9879\u76ee/\u5de5\u4f5c\u6587\u4ef6/\u5f00\u6e90\u6e90\u7801\u9a8c\u8bc1/guac/tmp",
+    "TEST_TELEMETRY_DIR": "/Users/zky/Documents/Codex/2026-11-20/\u94fe\u8bc1\u8bfe\u7a0b\u9879\u76ee/\u5de5\u4f5c\u6587\u4ef6/\u5f00\u6e90\u6e90\u7801\u9a8c\u8bc1/guac/telemetry",
+    "GOTOOLCHAIN": "local",
+    "GOENV": "off",
+    "GOMAXPROCS": "2",
+    "GOFLAGS": "-mod=readonly"
+  },
+  "command": [
+    "/Users/zky/Documents/Codex/2026-11-20/\u94fe\u8bc1\u8bfe\u7a0b\u9879\u76ee/\u5de5\u4f5c\u6587\u4ef6/\u5f00\u6e90\u6e90\u7801\u9a8c\u8bc1/guac/go/bin/go",
+    "test",
+    "-json",
+    "-count=1",
+    "-p",
+    "2",
+    "./pkg/assembler/helpers",
+    "./pkg/ingestor/parser/spdx",
+    "./pkg/ingestor/parser/cyclonedx"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 63.672,
+  "finished_at": "2026-11-22T14:09:58.990587+00:00",
+  "working_tree_status": "",
+  "test_counts": {
+    "pass": 287,
+    "fail": 0,
+    "skip": 0
+  },
+  "top_level_test_counts": {
+    "pass": 21,
+    "fail": 0,
+    "skip": 0
+  },
+  "packages": [
+    {
+      "Package": "github.com/guacsec/guac/pkg/assembler/helpers",
+      "Action": "pass",
+      "Elapsed": 0.93
+    },
+    {
+      "Package": "github.com/guacsec/guac/pkg/ingestor/parser/spdx",
+      "Action": "pass",
+      "Elapsed": 0.796
+    },
+    {
+      "Package": "github.com/guacsec/guac/pkg/ingestor/parser/cyclonedx",
+      "Action": "pass",
+      "Elapsed": 0.85
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "startedAt": "2026-11-24T17:46:11+0800",
+  "environment": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "scope": "Ubuntu 24.04 x86_64 under QEMU TCG on Apple Silicon; 4 vCPU, 6 GiB RAM; startup timeout factor 5; application JAVA_TOOL_OPTIONS=-XX:TieredStopAtLevel=1 for emulation; no Windows/WSL host acceptance or performance claim",
+  "checks": [
+    {
+      "case": "Fresh database initializes an administrator without bundled passwords",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "case": "Administrator and independent reviewer have confirmed chain accounts",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "case": "Authenticated dashboard reads real platform data",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "case": "DID is confirmed on Fabric and FISCO with a string versionId",
+      "result": "PASS",
+      "details": {
+        "software": "579da1c5-50ef-4c00-aa68-1b1ebdc0512c",
+        "did": "did:trustledger:95f5aa0d0aaaef99d830e8eae5dfc4719a7c674a80619a7a441c9fca4ebaf2eb:identity:579da1c5-50ef-4c00-aa68-1b1ebdc0512c"
+      }
+    }
+  ],
+  "completed": false,
+  "stoppedReason": "First vulnerability database synchronization did not complete and retry began in the QEMU environment. Scanning/review/release/verification and business-data restart were not accepted. Windows host was not tested."
+}

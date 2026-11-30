@@ -1,0 +1,263 @@
+{
+  "identity": {
+    "samples": 60,
+    "result": "PASS",
+    "medianSeconds": 0.746,
+    "p95Seconds": 1.4592,
+    "maxSeconds": 2.1696,
+    "samplesDetail": [
+      {
+        "id": "9a2f7a86-7675-408c-9288-37c1c0e9e56c",
+        "seconds": 2.1696
+      },
+      {
+        "id": "14c81805-4122-4f2b-8bc8-e5348da738a5",
+        "seconds": 0.7403
+      },
+      {
+        "id": "dddd208e-7b62-4ed2-8b6a-5213dd89fb1f",
+        "seconds": 1.4556
+      },
+      {
+        "id": "1511c094-1f9e-4f01-910f-cb59933a925a",
+        "seconds": 1.4505
+      },
+      {
+        "id": "e3013271-d7b1-4141-a6ec-384e1c774be7",
+        "seconds": 0.7457
+      },
+      {
+        "id": "c10ab5ca-765c-4726-ae84-3324cfba31d6",
+        "seconds": 1.4532
+      },
+      {
+        "id": "5eb804d4-5de4-4822-bdd1-59ad485e39d1",
+        "seconds": 0.7406
+      },
+      {
+        "id": "97cd3b74-3a17-4c57-b385-deb870fc7f67",
+        "seconds": 1.4548
+      },
+      {
+        "id": "36ed71af-4924-40c7-b20a-f78d197669eb",
+        "seconds": 0.7366
+      },
+      {
+        "id": "e6d3a88a-9fce-4bf2-9a68-9985f10faca0",
+        "seconds": 0.736
+      },
+      {
+        "id": "c6d3211e-4acf-4cc3-bac9-3bd5b39c4bb9",
+        "seconds": 1.4509
+      },
+      {
+        "id": "ccfdba69-a59b-4323-acc0-26610f52e324",
+        "seconds": 0.7403
+      },
+      {
+        "id": "3abea8db-34f9-449e-ad88-1450ddb5cedc",
+        "seconds": 1.4511
+      },
+      {
+        "id": "54051c23-07f9-4771-946b-8f79d3ae4c91",
+        "seconds": 0.7388
+      },
+      {
+        "id": "72df7b75-1c14-4c33-9b12-8ef2e9481ffd",
+        "seconds": 0.7354
+      },
+      {
+        "id": "f776e7e8-7634-4771-8336-87b79f183680",
+        "seconds": 1.4451
+      },
+      {
+        "id": "888942ad-6a6d-4499-9e28-ca05f6850123",
+        "seconds": 0.7402
+      },
+      {
+        "id": "9231d04f-08bd-4f54-b46d-606507413575",
+        "seconds": 1.4508
+      },
+      {
+        "id": "938a0f12-6df0-4734-b759-3648db44f2f7",
+        "seconds": 0.7429
+      },
+      {
+        "id": "9d7a8156-918a-4ad0-9708-b8c4e822a51f",
+        "seconds": 1.4465
+      },
+      {
+        "id": "dfcceb5b-691d-4cb3-b122-ebd3e22f12d7",
+        "seconds": 0.7391
+      },
+      {
+        "id": "6bdc7651-4b41-4d79-9a33-ac20185bf6a3",
+        "seconds": 1.449
+      },
+      {
+        "id": "c88a1e16-beaa-48ac-ae49-a148b7d45941",
+        "seconds": 0.7398
+      },
+      {
+        "id": "4a8a407d-59c4-4489-9052-21272101e1fe",
+        "seconds": 0.7375
+      },
+      {
+        "id": "45c600e8-4793-4729-9ac6-96c976de85e9",
+        "seconds": 1.4697
+      },
+      {
+        "id": "36db5beb-33dc-49c5-8f2f-34007a5248e0",
+        "seconds": 0.7407
+      },
+      {
+        "id": "1783e573-d116-4ae2-a3db-5edd5b2d2194",
+        "seconds": 0.737
+      },
+      {
+        "id": "48e03e9a-275d-40d5-b6b0-d131ae797f7d",
+        "seconds": 1.4476
+      },
+      {
+        "id": "51ff5507-fa8b-41f6-b891-3d857c0b60dc",
+        "seconds": 0.7387
+      },
+      {
+        "id": "3a73d797-56d5-46ef-8a27-34c0411bac36",
+        "seconds": 1.4491
+      },
+      {
+        "id": "5718fd5d-75f0-46fc-89dd-19e27bf8e60d",
+        "seconds": 0.7429
+      },
+      {
+        "id": "75be5537-69c4-4d25-a7f1-d46ed2c40e41",
+        "seconds": 1.5022
+      },
+      {
+        "id": "a1f97e82-b7ee-478d-bc52-1f52efa090c2",
+        "seconds": 0.7391
+      },
+      {
+        "id": "b3ec033b-c5c6-414a-a50c-3eae9d594742",
+        "seconds": 1.4547
+      },
+      {
+        "id": "25d85ed7-fbfe-4abd-84e1-4936bc6585ed",
+        "seconds": 1.4556
+      },
+      {
+        "id": "6e8e4f63-e4bc-426f-ba9c-d92cc7cb4acf",
+        "seconds": 0.7403
+      },
+      {
+        "id": "519b2594-2c9f-42fa-a13a-369b729be33e",
+        "seconds": 1.4498
+      },
+      {
+        "id": "3d4d64af-55db-432e-b2c0-601e7709297e",
+        "seconds": 0.7463
+      },
+      {
+        "id": "19a57fc6-98e5-40d9-9c1b-ead8dc68f508",
+        "seconds": 1.4557
+      },
+      {
+        "id": "5ddb9cfb-9b0f-4c9c-9a77-2f90b22d2f92",
+        "seconds": 0.7424
+      },
+      {
+        "id": "d383eb2f-7636-4e55-aa7e-30c0c4a370f5",
+        "seconds": 1.4591
+      },
+      {
+        "id": "17a6c039-8841-481b-a5fb-997bc3eb3e48",
+        "seconds": 0.7395
+      },
+      {
+        "id": "bd4669d4-e466-4004-a975-e4c5b7df9db7",
+        "seconds": 1.4539
+      },
+      {
+        "id": "2ed1a1dd-95d8-489b-84e0-232564cb0046",
+        "seconds": 0.7386
+      },
+      {
+        "id": "b8c330f1-1244-4c2f-b2d4-8a6fc93ee847",
+        "seconds": 0.7414
+      },
+      {
+        "id": "f0c4812e-6944-49f4-9518-485b396eb933",
+        "seconds": 1.444
+      },
+      {
+        "id": "5f744882-b27f-4aa8-b8cd-3d00f276152a",
+        "seconds": 0.7437
+      },
+      {
+        "id": "42eba62d-a8c4-444d-9cc2-c8a6b2880740",
+        "seconds": 1.45
+      },
+      {
+        "id": "03625ad0-cb99-4bed-aadc-91eb65c19689",
+        "seconds": 0.7381
+      },
+      {
+        "id": "82850b99-138c-4f31-b78f-ad5f458d1a9a",
+        "seconds": 1.4592
+      },
+      {
+        "id": "9fe1b7bd-fb41-4b0b-b0a7-61f744c3c611",
+        "seconds": 0.7348
+      },
+      {
+        "id": "723187b9-a65d-4b7e-ba70-e1253391c11d",
+        "seconds": 0.7428
+      },
+      {
+        "id": "1a579d81-ab12-4212-8533-c5c3a107c31b",
+        "seconds": 1.4509
+      },
+      {
+        "id": "68f743fd-9bae-4077-98b1-1733bbdd22f7",
+        "seconds": 0.7406
+      },
+      {
+        "id": "4ceaa239-163b-4a33-932f-393437deef28",
+        "seconds": 1.4513
+      },
+      {
+        "id": "50495f7f-a182-47d1-b9c9-71df437d7851",
+        "seconds": 1.4528
+      },
+      {
+        "id": "1679527e-fa09-4183-a08d-5734cf8926e1",
+        "seconds": 0.7367
+      },
+      {
+        "id": "c0677b5b-3979-4608-8467-0f6619e45983",
+        "seconds": 1.4536
+      },
+      {
+        "id": "41a15244-771f-4ad8-926f-25760c1aa7fa",
+        "seconds": 0.7377
+      },
+      {
+        "id": "76c036f8-c6f6-42d1-a272-6b0931ceebb5",
+        "seconds": 1.45
+      }
+    ],
+    "method": "Sequential HTTP create to ACTIVE chain projection, 0.7s polling resolution. First software also creates its organization DID."
+  },
+  "read": {
+    "concurrency": 10,
+    "durationSeconds": 60,
+    "realSoftwareRows": 60,
+    "pageSize": 30,
+    "requests": 3694,
+    "errors": 0,
+    "p95Seconds": 0.11361604198464192,
+    "maxSeconds": 0.14810687498538755,
+    "scope": "Actual 60-asset organization only; does not establish the earlier 1000-asset/5000-version capacity target."
+  }
+}

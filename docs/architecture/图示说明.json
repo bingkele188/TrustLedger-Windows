@@ -1,0 +1,11 @@
+{
+  "file": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/应用V2/docs/architecture/链证_详细系统架构与关键流程_V2.0_实际实现.drawio",
+  "pages": [
+    "01 系统实现架构",
+    "02 上传与扫描流程",
+    "03 存证与发布确认",
+    "04 课程报告总览"
+  ],
+  "scope": "Implemented V2.0 architecture verified against source and local integration evidence.",
+  "reference_image": "User-provided shopping system diagram is the requested detail level, not a source of new implementation claims."
+}

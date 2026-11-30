@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-11-23T20:47:11.345060+08:00",
+  "report": "docs/course/链证_架构设计与赛题实现核查报告_V2.2.docx",
+  "reportSha256": "de344595f27b30dd71d758b10d68e66e548ad74ddc122ba5e3aef9b1b505d9fe",
+  "oldReportArchitecture": "Design 1 figure and implementation 1 of 3 figures; single-chain diagrams. Dual-chain addendum has zero images.",
+  "newEditableDiagramPages": 5,
+  "mallOriginalMainFiles": 23,
+  "mallReviewCopyExactMatches": 23,
+  "identicalCurrentSourceFiles": [],
+  "sourceComparisonLimit": "Whole-file comparison plus manual review; not a proof against arbitrary transformed snippets.",
+  "requirementsSource": "2025 A13 official handbook printed pages 71-73",
+  "performanceSource": "docs/evidence/real-project-performance.json",
+  "backendTestsRerunForThisAudit": true,
+  "nativeNetworkClientRemoved": true,
+  "upstreamCppBugPatched": false,
+  "interopSource": "docs/evidence/did-interop-live.json",
+  "w3cSource": "docs/evidence/did-w3c-suite.json"
+}

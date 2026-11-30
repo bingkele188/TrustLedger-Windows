@@ -1,0 +1,35 @@
+flowchart TB
+  Browser[浏览器 Vue 本机界面] -->|会话和 CSRF| API[Spring Boot Controller]
+  API --> IAM[组织 角色 所有权校验]
+  IAM --> Identity[身份生命周期服务]
+  IAM --> Scan[软件版本与分析服务]
+  IAM --> Release[独立审核 发布与核验]
+  Identity --> Outbox[MySQL 事务命令与业务投影]
+  Scan --> Jobs[MySQL 持久任务 租约与代次]
+  Jobs --> Engines[Syft Grype 官方 Schema 校验]
+  Engines --> Files[链下摘要寻址证据文件与漏洞快照]
+  Engines --> Outbox
+  Release --> Outbox
+  Outbox --> Dispatcher[命令分发与结果核查]
+  Dispatcher --> Dual[双链适配器]
+  Dual -->|身份变更 先确认| Gateway[Go Fabric Gateway TLS 与每用户证书]
+  Gateway --> Fabric[Fabric 身份链码及历史]
+  Fabric --> FabricNodes[5 个 Raft 排序节点 2 个组织记账节点]
+  Dual -->|身份镜像 存证 审核 发布| SDK[JDK HTTPS mTLS 节点证书固定 SDK 离线签名]
+  SDK --> Mirror[FISCO 身份镜像合约]
+  SDK --> Evidence[扫描证据与审核合约]
+  SDK --> Publication[发布与撤销合约]
+  SDK --> Membership[组织角色合约]
+  Evidence -->|校验| Mirror
+  Publication -->|校验| Mirror
+  Publication -->|审核约束| Evidence
+  Mirror --> FiscoNodes[5 个 FISCO PBFT 验证节点]
+  Evidence --> FiscoNodes
+  Publication --> FiscoNodes
+  Membership --> FiscoNodes
+  Dispatcher -->|双方确认后更新身份状态| Outbox
+  FiscoNodes --> Events[交易回执与事件回补]
+  Events --> Outbox
+  Identity -->|解析同时核对权威账本和镜像| Dual
+  Release -->|历史密钥 文档摘要与签名| Files
+  Note[两套网络均在本机 应用受信任中继 最终一致性 非跨链原子事务] -.-> Dual

@@ -1,0 +1,20 @@
+{
+  "result": "PASS",
+  "backupFiles": 537,
+  "backupBytes": 8740601568,
+  "restoredFiles": 537,
+  "elapsedSeconds": 55.015,
+  "sameNetworkGenesis": "0x1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2",
+  "sameBusinessCounts": {
+    "analyses": 13,
+    "identities": 8,
+    "software": 9,
+    "reviews": 6,
+    "publications": 3
+  },
+  "masterKeyDigestPreserved": true,
+  "historicalPublicationVerified": "7b66c7a9-492f-4be7-97a1-8283e352db4b",
+  "sealers": 5,
+  "method": "All application services stopped; every backup file hashed; restored to new directory; original runtime retained privately; restarted using delivered launch.py.",
+  "scope": "One local cold-backup drill. Manual backup frequency does not establish an automatic 24-hour RPO."
+}

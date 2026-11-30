@@ -1,0 +1,1 @@
+Node fixtures contain controlled subsets of the project dependency lockfile. Java fixtures contain unmodified Maven JAR files used solely for static analysis, with upstream LICENSE/NOTICE resources preserved inside the JARs. No uploaded code is executed. Source coordinates and license observations are retained in generated SPDX/CycloneDX files.

@@ -1,0 +1,42 @@
+{
+  "scope": "Local crash-stop simulation; pause two of five FISCO validators while Fabric remains available. Does not measure distributed host recovery or normal latency.",
+  "identity": "afe59f47-aa78-4464-9181-4a31dcc5863e",
+  "fabricBeforeRecovery": {
+    "controller": "0x5dfb72852b297f5a11588751757b3d644e6d35c0",
+    "org": 1,
+    "active": true,
+    "revision": 1,
+    "document": "68da68b5c9afbd795f265d7a1db0b1b0b5a25270945ed2d6c1d1a1b8cace066d",
+    "key": "0x45026f15757988c043567d86c69d3560b2d339fc",
+    "keyRevision": 1,
+    "documents": {
+      "1": "68da68b5c9afbd795f265d7a1db0b1b0b5a25270945ed2d6c1d1a1b8cace066d"
+    },
+    "keys": {
+      "1": "0x45026f15757988c043567d86c69d3560b2d339fc"
+    },
+    "legacy": false,
+    "lastTransactionId": "4b7565830d00513a75c3f5696c3ec5c457d75bec4b746be19bee44fb85c55fbc"
+  },
+  "unconfirmedHttpState": "PENDING",
+  "result": "PASS",
+  "recoverySeconds": 0.7629,
+  "fabricAfterRecovery": {
+    "controller": "0x5dfb72852b297f5a11588751757b3d644e6d35c0",
+    "org": 1,
+    "active": true,
+    "revision": 1,
+    "document": "68da68b5c9afbd795f265d7a1db0b1b0b5a25270945ed2d6c1d1a1b8cace066d",
+    "key": "0x45026f15757988c043567d86c69d3560b2d339fc",
+    "keyRevision": 1,
+    "documents": {
+      "1": "68da68b5c9afbd795f265d7a1db0b1b0b5a25270945ed2d6c1d1a1b8cace066d"
+    },
+    "keys": {
+      "1": "0x45026f15757988c043567d86c69d3560b2d339fc"
+    },
+    "legacy": false,
+    "lastTransactionId": "4b7565830d00513a75c3f5696c3ec5c457d75bec4b746be19bee44fb85c55fbc"
+  },
+  "checkedAt": "2026-11-23T20:26:01+0800"
+}

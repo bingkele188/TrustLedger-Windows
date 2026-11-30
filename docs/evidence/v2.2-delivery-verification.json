@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-11-23T20:49:07.037592+08:00",
+  "version": "2.2-https-did-interop-20261123",
+  "applicationJarSha256": "c5c26fd9cd8131b9ff32889a555a69ab270b9708ec71fb19365cdbf071832ceb",
+  "homepageHttpStatus": 200,
+  "chainsConnected": true,
+  "report": {
+    "path": "docs/course/链证_架构设计与赛题实现核查报告_V2.2.docx",
+    "sha256": "de344595f27b30dd71d758b10d68e66e548ad74ddc122ba5e3aef9b1b505d9fe",
+    "pages": 14,
+    "inlineDiagrams": 2,
+    "visualReview": "All 14 rendered pages inspected; final unchanged pages 1-11 verified byte-identical to reviewed render, revised pages 12-14 re-inspected",
+    "renderedPageSha256": {
+      "1": "1af7ac9c73f26628f46630da4a9a23fede424aece27512398521228b8e6e36b1",
+      "2": "61abcf651a406f6ff1f8b12c5805c96f5c0d4ff103edc119224a384a4055f25b",
+      "3": "fe4997afa07a1f080a40724bf23914940be5ab44ba7ee26374607065584099a0",
+      "4": "3b7eb87348163ddb597769518e2b494177cfb5698963ef2ca57116b4ab20aa45",
+      "5": "fea99e40f539ec4e2d03caf439d694a774f4e7f86e4f00456ec5d03182ba4b23",
+      "6": "2adecbdaa325942714d44fdfd96647803c4cc848ec8bd93130961294add4f9c4",
+      "7": "2e9225cb96c78f02e143d0150843f6cb2430def09547a496a3362f4a97ec0d4e",
+      "8": "1cf46880286951b5032085e9e81950ba393e371e1a03ab7cee9d3f69f67d5c1b",
+      "9": "066eff95f8b42f80486aea5f52ec1bcd6a0d43c6c2d7812e7ffa0f0ce9b685f7",
+      "10": "92b7a5c6e78d286f6e848e6ebf2c286fe6c82cde797b9cfd363434e080a1e9de",
+      "11": "a154059815e88ab8e3b014018a4664a04e0cf2c7953caf9e617dcf9c13f6c621",
+      "12": "2471cff49d121fc9a7b0dbf8070dc1588a53c8623edbe4f05c9e76ea088ee532",
+      "13": "a77d340229b01fa62caa7284b3cb0e421c35f79e696adc2671941f3f48198911",
+      "14": "a68248b1d65fa2dfff6277605c51507c2fc7212f538a3f40128fb08d6b48afd8"
+    }
+  },
+  "evidenceSha256": {
+    "java-tests-v2.2.json": "c55ffd761d82293e4518d227b4554cf97e8ad07e1f083fa8ba76f6947cd3fb16",
+    "fisco-sdk-fix.json": "1e6868eab549f75cbb11a45466759b62143cac46cd12b14847b53b815169b86e",
+    "fisco-https-soak.json": "e9b3bd052e1277831a4726c6a75d709df31e5980fa81a0ab3d0aefdfff883ef5",
+    "did-driver-unit.json": "23baa2a0bd1f76a245745b51713eba4896bc3abb8e66cd5e2203db0ab2a53a31",
+    "did-interop-live.json": "5bf359484bc4aa0d861c9ed72ef10edbcd79dfd645fd352fa2fc97bf2b7d722f",
+    "did-w3c-suite.json": "6596a4be17a083dfce7fbd5ef4621fcb24f2a83991444e170c9a2a9d877df2e9",
+    "dual-chain-flow.json": "16492b7a53b22c3f87dcadc7933a8b4278e37d8bf4cb6b7df68a8b5618166df5",
+    "dual-chain-recovery.json": "1445dd24c1f009330b90d36190361019dbb0aac699d833c719ca76bd7c8fcd87",
+    "real-project-performance.json": "7f826bd4bae35805558d6d98ae2035708409384b0f8c711e2d12f03420004709",
+    "report-architecture-audit-v2.2.json": "23889fc983e2a91df4b0286dcb5a73f0d8e29659bcd4abb5ba321fe7753ce215",
+    "v2.2-final-chain-health.json": "951d404bb9bac75e900a47eea6882050c2582fac6cc8d284e0499fa385350cb0"
+  },
+  "scope": "Delivery consistency and report layout checks; substantive test scopes remain defined in their evidence files."
+}

@@ -1,0 +1,448 @@
+{
+  "capturedAt": "2026-11-23T12:36:21.554Z",
+  "source": "Actual authenticated HTTP responses, not fabricated fixtures",
+  "didMethods": [
+    {
+      "didMethod": "did:trustledger",
+      "implementation": "TrustLedger 2.2 local method",
+      "implementer": "TrustLedger course project",
+      "supportedContentTypes": [
+        "application/did+json"
+      ],
+      "dids": [
+        "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712",
+        "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28"
+      ],
+      "didParameters": {
+        "versionId": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712?versionId=1"
+      },
+      "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712": {
+        "didDocumentDataModel": {
+          "properties": {
+            "id": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712",
+            "controller": "did:trustledger:1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2:group0:a3f75610-3cc5-4851-ba64-985ce41a42b3",
+            "verificationMethod": [
+              {
+                "id": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1",
+                "type": "JsonWebKey2020",
+                "publicKeyJwk": {
+                  "y": "RfesYfFu85Ui7BHY_HtOOEC8zkyQD-x98mq07UQoxRs",
+                  "x": "zhhyH9Pt-oggBVPUtr6FfNilRQ0k7sEhccJIpFhxiuY",
+                  "kty": "EC",
+                  "crv": "secp256k1"
+                },
+                "controller": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712"
+              }
+            ],
+            "authentication": [
+              "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1"
+            ],
+            "assertionMethod": [
+              "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1"
+            ],
+            "name": "DID 互操作验收 1795437373313",
+            "description": "Third-party DID resolver and ES256K verification"
+          }
+        },
+        "application/did+json": {
+          "didDocumentDataModel": {
+            "representationSpecificEntries": {}
+          },
+          "representation": "{\"id\":\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712\",\"controller\":\"did:trustledger:1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2:group0:a3f75610-3cc5-4851-ba64-985ce41a42b3\",\"verificationMethod\":[{\"id\":\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1\",\"type\":\"JsonWebKey2020\",\"publicKeyJwk\":{\"y\":\"RfesYfFu85Ui7BHY_HtOOEC8zkyQD-x98mq07UQoxRs\",\"x\":\"zhhyH9Pt-oggBVPUtr6FfNilRQ0k7sEhccJIpFhxiuY\",\"kty\":\"EC\",\"crv\":\"secp256k1\"},\"controller\":\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712\"}],\"authentication\":[\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1\"],\"assertionMethod\":[\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1\"],\"name\":\"DID 互操作验收 1795437373313\",\"description\":\"Third-party DID resolver and ES256K verification\"}",
+          "didDocumentMetadata": {
+            "versionId": "1",
+            "deactivated": false,
+            "chainVerification": "MATCH",
+            "sourceDocumentHash": "c827efb67ae64b9f8792d0c3e892bc844271fe078cb3e86b8400af777dc91cb2",
+            "ledger": {
+              "transactionId": "be955f8ea697e8b48f52d6f7811e3e3094a29e041e276c54677608641e37aa19",
+              "channel": "identity",
+              "network": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+              "importedFromFisco": false,
+              "authority": "Hyperledger Fabric"
+            }
+          },
+          "didResolutionMetadata": {
+            "contentType": "application/did+json"
+          }
+        }
+      },
+      "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28": {
+        "didDocumentDataModel": {
+          "properties": {
+            "id": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28",
+            "controller": "did:trustledger:1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2:group0:a3f75610-3cc5-4851-ba64-985ce41a42b3",
+            "verificationMethod": [
+              {
+                "type": "JsonWebKey2020",
+                "controller": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28",
+                "id": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28#key-1",
+                "publicKeyJwk": {
+                  "y": "R35_UXgaKIY0APi-5Yl30MP1QPNVEm6APZ2eoJygDhE",
+                  "x": "H40rHu91CuxBLdT-fhJAHw3JnAGobb7_GBhMlH5GvRk",
+                  "kty": "EC",
+                  "crv": "secp256k1"
+                }
+              }
+            ],
+            "authentication": [
+              "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28#key-1"
+            ],
+            "assertionMethod": [
+              "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28#key-1"
+            ],
+            "name": "双链恢复验收 1795423311",
+            "description": "Fault injection; own two validators paused"
+          }
+        },
+        "application/did+json": {
+          "didDocumentDataModel": {
+            "representationSpecificEntries": {}
+          },
+          "representation": "{\"id\":\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28\",\"controller\":\"did:trustledger:1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2:group0:a3f75610-3cc5-4851-ba64-985ce41a42b3\",\"verificationMethod\":[{\"type\":\"JsonWebKey2020\",\"controller\":\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28\",\"id\":\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28#key-1\",\"publicKeyJwk\":{\"y\":\"R35_UXgaKIY0APi-5Yl30MP1QPNVEm6APZ2eoJygDhE\",\"x\":\"H40rHu91CuxBLdT-fhJAHw3JnAGobb7_GBhMlH5GvRk\",\"kty\":\"EC\",\"crv\":\"secp256k1\"}}],\"authentication\":[\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28#key-1\"],\"assertionMethod\":[\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28#key-1\"],\"name\":\"双链恢复验收 1795423311\",\"description\":\"Fault injection; own two validators paused\"}",
+          "didDocumentMetadata": {
+            "versionId": "1",
+            "deactivated": false,
+            "chainVerification": "MATCH",
+            "sourceDocumentHash": "12114961161ca3cf97775f64e623b9915122f67ebee309120b25d23e71f2f602",
+            "ledger": {
+              "transactionId": "30903aa55e0abf34eb67fa38d046cd56101de754df639f2b7522046d4d04c640",
+              "channel": "identity",
+              "network": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+              "importedFromFisco": false,
+              "authority": "Hyperledger Fabric"
+            },
+            "legacyKeyRepresentationNormalized": true
+          },
+          "didResolutionMetadata": {
+            "contentType": "application/did+json"
+          }
+        }
+      }
+    }
+  ],
+  "resolvers": [
+    {
+      "didMethod": "did:trustledger",
+      "implementation": "TrustLedger 2.2 local method",
+      "implementer": "TrustLedger course project",
+      "executions": [
+        {
+          "function": "resolve",
+          "input": {
+            "did": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712",
+            "resolutionOptions": {}
+          },
+          "output": {
+            "didResolutionMetadata": {},
+            "didDocumentMetadata": {
+              "versionId": "1",
+              "deactivated": false,
+              "chainVerification": "MATCH",
+              "sourceDocumentHash": "c827efb67ae64b9f8792d0c3e892bc844271fe078cb3e86b8400af777dc91cb2",
+              "ledger": {
+                "transactionId": "be955f8ea697e8b48f52d6f7811e3e3094a29e041e276c54677608641e37aa19",
+                "channel": "identity",
+                "network": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+                "importedFromFisco": false,
+                "authority": "Hyperledger Fabric"
+              }
+            },
+            "didDocument": {
+              "id": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712",
+              "controller": "did:trustledger:1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2:group0:a3f75610-3cc5-4851-ba64-985ce41a42b3",
+              "verificationMethod": [
+                {
+                  "id": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1",
+                  "type": "JsonWebKey2020",
+                  "publicKeyJwk": {
+                    "y": "RfesYfFu85Ui7BHY_HtOOEC8zkyQD-x98mq07UQoxRs",
+                    "x": "zhhyH9Pt-oggBVPUtr6FfNilRQ0k7sEhccJIpFhxiuY",
+                    "kty": "EC",
+                    "crv": "secp256k1"
+                  },
+                  "controller": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712"
+                }
+              ],
+              "authentication": [
+                "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1"
+              ],
+              "assertionMethod": [
+                "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1"
+              ],
+              "name": "DID 互操作验收 1795437373313",
+              "description": "Third-party DID resolver and ES256K verification"
+            }
+          }
+        },
+        {
+          "function": "resolveRepresentation",
+          "input": {
+            "did": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712",
+            "resolutionOptions": {
+              "accept": "application/did+json"
+            }
+          },
+          "output": {
+            "didResolutionMetadata": {
+              "contentType": "application/did+json"
+            },
+            "didDocumentMetadata": {
+              "versionId": "1",
+              "deactivated": false,
+              "chainVerification": "MATCH",
+              "sourceDocumentHash": "c827efb67ae64b9f8792d0c3e892bc844271fe078cb3e86b8400af777dc91cb2",
+              "ledger": {
+                "transactionId": "be955f8ea697e8b48f52d6f7811e3e3094a29e041e276c54677608641e37aa19",
+                "channel": "identity",
+                "network": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+                "importedFromFisco": false,
+                "authority": "Hyperledger Fabric"
+              }
+            },
+            "didDocumentStream": "{\"id\":\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712\",\"controller\":\"did:trustledger:1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2:group0:a3f75610-3cc5-4851-ba64-985ce41a42b3\",\"verificationMethod\":[{\"id\":\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1\",\"type\":\"JsonWebKey2020\",\"publicKeyJwk\":{\"y\":\"RfesYfFu85Ui7BHY_HtOOEC8zkyQD-x98mq07UQoxRs\",\"x\":\"zhhyH9Pt-oggBVPUtr6FfNilRQ0k7sEhccJIpFhxiuY\",\"kty\":\"EC\",\"crv\":\"secp256k1\"},\"controller\":\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712\"}],\"authentication\":[\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1\"],\"assertionMethod\":[\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1\"],\"name\":\"DID 互操作验收 1795437373313\",\"description\":\"Third-party DID resolver and ES256K verification\"}"
+          }
+        },
+        {
+          "function": "resolve",
+          "input": {
+            "did": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28",
+            "resolutionOptions": {}
+          },
+          "output": {
+            "didResolutionMetadata": {},
+            "didDocumentMetadata": {
+              "versionId": "1",
+              "deactivated": false,
+              "chainVerification": "MATCH",
+              "sourceDocumentHash": "12114961161ca3cf97775f64e623b9915122f67ebee309120b25d23e71f2f602",
+              "ledger": {
+                "transactionId": "30903aa55e0abf34eb67fa38d046cd56101de754df639f2b7522046d4d04c640",
+                "channel": "identity",
+                "network": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+                "importedFromFisco": false,
+                "authority": "Hyperledger Fabric"
+              },
+              "legacyKeyRepresentationNormalized": true
+            },
+            "didDocument": {
+              "id": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28",
+              "controller": "did:trustledger:1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2:group0:a3f75610-3cc5-4851-ba64-985ce41a42b3",
+              "verificationMethod": [
+                {
+                  "type": "JsonWebKey2020",
+                  "controller": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28",
+                  "id": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28#key-1",
+                  "publicKeyJwk": {
+                    "y": "R35_UXgaKIY0APi-5Yl30MP1QPNVEm6APZ2eoJygDhE",
+                    "x": "H40rHu91CuxBLdT-fhJAHw3JnAGobb7_GBhMlH5GvRk",
+                    "kty": "EC",
+                    "crv": "secp256k1"
+                  }
+                }
+              ],
+              "authentication": [
+                "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28#key-1"
+              ],
+              "assertionMethod": [
+                "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28#key-1"
+              ],
+              "name": "双链恢复验收 1795423311",
+              "description": "Fault injection; own two validators paused"
+            }
+          }
+        },
+        {
+          "function": "resolveRepresentation",
+          "input": {
+            "did": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28",
+            "resolutionOptions": {
+              "accept": "application/did+json"
+            }
+          },
+          "output": {
+            "didResolutionMetadata": {
+              "contentType": "application/did+json"
+            },
+            "didDocumentMetadata": {
+              "versionId": "1",
+              "deactivated": false,
+              "chainVerification": "MATCH",
+              "sourceDocumentHash": "12114961161ca3cf97775f64e623b9915122f67ebee309120b25d23e71f2f602",
+              "ledger": {
+                "transactionId": "30903aa55e0abf34eb67fa38d046cd56101de754df639f2b7522046d4d04c640",
+                "channel": "identity",
+                "network": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+                "importedFromFisco": false,
+                "authority": "Hyperledger Fabric"
+              },
+              "legacyKeyRepresentationNormalized": true
+            },
+            "didDocumentStream": "{\"id\":\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28\",\"controller\":\"did:trustledger:1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2:group0:a3f75610-3cc5-4851-ba64-985ce41a42b3\",\"verificationMethod\":[{\"type\":\"JsonWebKey2020\",\"controller\":\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28\",\"id\":\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28#key-1\",\"publicKeyJwk\":{\"y\":\"R35_UXgaKIY0APi-5Yl30MP1QPNVEm6APZ2eoJygDhE\",\"x\":\"H40rHu91CuxBLdT-fhJAHw3JnAGobb7_GBhMlH5GvRk\",\"kty\":\"EC\",\"crv\":\"secp256k1\"}}],\"authentication\":[\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28#key-1\"],\"assertionMethod\":[\"did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28#key-1\"],\"name\":\"双链恢复验收 1795423311\",\"description\":\"Fault injection; own two validators paused\"}"
+          }
+        },
+        {
+          "function": "resolve",
+          "input": {
+            "did": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712",
+            "resolutionOptions": {
+              "versionId": "1"
+            }
+          },
+          "output": {
+            "didResolutionMetadata": {},
+            "didDocumentMetadata": {
+              "versionId": "1",
+              "deactivated": false,
+              "chainVerification": "MATCH",
+              "sourceDocumentHash": "c827efb67ae64b9f8792d0c3e892bc844271fe078cb3e86b8400af777dc91cb2",
+              "ledger": {
+                "transactionId": "5d8f07179e34b16099451dd51a40b530897ec028ba5bb07495e8b032c4201b1a",
+                "channel": "identity",
+                "network": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+                "importedFromFisco": false,
+                "authority": "Hyperledger Fabric"
+              }
+            },
+            "didDocument": {
+              "id": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712",
+              "controller": "did:trustledger:1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2:group0:a3f75610-3cc5-4851-ba64-985ce41a42b3",
+              "verificationMethod": [
+                {
+                  "id": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1",
+                  "type": "JsonWebKey2020",
+                  "publicKeyJwk": {
+                    "y": "RfesYfFu85Ui7BHY_HtOOEC8zkyQD-x98mq07UQoxRs",
+                    "x": "zhhyH9Pt-oggBVPUtr6FfNilRQ0k7sEhccJIpFhxiuY",
+                    "kty": "EC",
+                    "crv": "secp256k1"
+                  },
+                  "controller": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712"
+                }
+              ],
+              "authentication": [
+                "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1"
+              ],
+              "assertionMethod": [
+                "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-1"
+              ],
+              "name": "DID 互操作验收 1795437373313",
+              "description": "Third-party DID resolver and ES256K verification"
+            }
+          }
+        },
+        {
+          "function": "resolve",
+          "input": {
+            "did": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712",
+            "resolutionOptions": {}
+          },
+          "output": {
+            "didResolutionMetadata": {},
+            "didDocumentMetadata": {
+              "versionId": "4",
+              "deactivated": true,
+              "chainVerification": "MATCH",
+              "sourceDocumentHash": "c113df298556868641bc3797edb320e890a3d467cf3a9f2fb9fd9142f42a7e8c",
+              "ledger": {
+                "transactionId": "59dff69676c784a8667925f288b5a5f8dca44a47b19a277ba957324b969da2f8",
+                "channel": "identity",
+                "network": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+                "importedFromFisco": false,
+                "authority": "Hyperledger Fabric"
+              }
+            },
+            "didDocument": {
+              "id": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712",
+              "controller": "did:trustledger:1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2:group0:a3f75610-3cc5-4851-ba64-985ce41a42b3",
+              "verificationMethod": [
+                {
+                  "id": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-2",
+                  "type": "JsonWebKey2020",
+                  "publicKeyJwk": {
+                    "y": "qUS0oPGkFUHLsI7mYI4NF4o3paONPcrLYhjLzsCeOrU",
+                    "x": "NCN8SSxT7A9XPkUqchBtcUgNfq-4GvratRRV9BSDqaQ",
+                    "kty": "EC",
+                    "crv": "secp256k1"
+                  },
+                  "controller": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712"
+                }
+              ],
+              "authentication": [
+                "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-2"
+              ],
+              "assertionMethod": [
+                "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712#key-2"
+              ],
+              "name": "DID 互操作验收 1795437373313",
+              "description": "Rotate for interoperability acceptance"
+            }
+          }
+        },
+        {
+          "function": "resolve",
+          "input": {
+            "did": "invalid",
+            "resolutionOptions": {}
+          },
+          "output": {
+            "didResolutionMetadata": {
+              "error": "invalidDid"
+            },
+            "didDocument": null,
+            "didDocumentMetadata": {}
+          }
+        },
+        {
+          "function": "resolve",
+          "input": {
+            "did": "did:example:test",
+            "resolutionOptions": {}
+          },
+          "output": {
+            "didResolutionMetadata": {
+              "error": "methodNotSupported"
+            },
+            "didDocument": null,
+            "didDocumentMetadata": {}
+          }
+        },
+        {
+          "function": "resolve",
+          "input": {
+            "did": "did:trustledger:0000000000000000000000000000000000000000000000000000000000000000:identity:d8ee4910-b3d0-485e-b740-c14550a01673",
+            "resolutionOptions": {}
+          },
+          "output": {
+            "didResolutionMetadata": {
+              "error": "notFound"
+            },
+            "didDocument": null,
+            "didDocumentMetadata": {}
+          }
+        }
+      ],
+      "expectedOutcomes": {
+        "successfulOutcome": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "deactivatedOutcome": [
+          5
+        ],
+        "invalidDidErrorOutcome": [
+          6
+        ],
+        "methodNotSupportedErrorOutcome": [
+          7
+        ],
+        "notFoundErrorOutcome": [
+          8
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "method": "trustledger",
+  "version": "2026-11-23-v2.2",
+  "authority": "Hyperledger Fabric",
+  "mirror": "FISCO BCOS SoftwareIdentityRegistry",
+  "newSyntax": "did:trustledger:<Fabric genesis SHA256>:identity:<UUID>",
+  "legacySyntax": "did:trustledger:<FISCO genesis>:group0:<UUID>",
+  "serialization": "resolve returns abstract model without @context/contentType; resolveRepresentation returns application/did+json",
+  "authorization": "Authenticated caller limited to their organization; inaccessible DIDs are notFound",
+  "deactivation": "Preserve last historical document, metadata.deactivated=true; reject future mutations",
+  "versionId": "ASCII string decimal revision",
+  "errors": [
+    "invalidDid",
+    "methodNotSupported",
+    "notFound",
+    "invalidOptions",
+    "representationNotSupported",
+    "internalError"
+  ],
+  "failureDocument": null,
+  "failureDocumentMetadata": {},
+  "verificationMethod": "JsonWebKey2020 publicKeyJwk: EC secp256k1, 32-byte base64url x/y. Authentication and assertionMethod reference its DID URL.",
+  "conformanceScope": "Authenticated local custom method; DIF did-resolver driver, did-jwt and selected unmodified W3C checks. Not W3C certification or public Universal Resolver registration.",
+  "references": [
+    "https://www.w3.org/TR/did/",
+    "https://www.w3.org/TR/did/#did-document-metadata"
+  ],
+  "historicalResolution": "versionId selects confirmed revision; both-ledger digest and source bytes checked; deactivated always reflects current status.",
+  "legacyCompatibility": "Verify old anchored bytes before normalizing raw X||Y keys to equivalent JWK; sourceDocumentHash refers to original stored bytes.",
+  "proof": "Owner-only POST /api/identities/{id}/proof: ES256K JWT; 300 seconds; audience, nonce and purpose bound. Consumer must issue unpredictable nonce and enforce single use.",
+  "httpBinding": "Authenticated GET /1.0/identifiers/{did}: application/json envelope or application/did+json document; no-store; inactive raw requests return 410."
+}

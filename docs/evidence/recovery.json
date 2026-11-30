@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-11-23T00:05:07+0800",
+  "cases": [
+    {
+      "case": "receipt projection lost after confirmed chain transaction",
+      "result": "PASS",
+      "sameTransactionHash": "0xfd0a8b85384c037a5692cdb6872cec116e8a066940566c888e87b3b3f5e2ac98",
+      "eventCountBefore": 2,
+      "eventCountAfter": 2,
+      "method": "atomic reset of outbox and local projection immediately before backend crash; owned stack restart; no replacement transaction expected"
+    },
+    {
+      "case": "actual Java process killed during RUNNING analysis",
+      "result": "PASS",
+      "job": "8eaf65b9-73de-4254-af26-e477ec1e1be9",
+      "run": "761e976b-b249-40c5-8306-d7afb77467fd",
+      "recoveredAfterSeconds": 39.313,
+      "state": {
+        "fence": 2,
+        "state": "SUCCEEDED",
+        "attempts": 2
+      },
+      "components": 4,
+      "manifest": "e9d9b2f7a553eb57bc8fae4f1898461bab7ecb2c46b21b47ac6f0045b95587e7"
+    }
+  ]
+}

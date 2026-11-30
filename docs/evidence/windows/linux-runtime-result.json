@@ -1,0 +1,26 @@
+{
+  "at": "2026-11-24T18:12:55+0800",
+  "result": "PARTIAL",
+  "functionalCheckCount": 4,
+  "applicationJvmOption": "-XX:TieredStopAtLevel=1 (test only)",
+  "homePageStatus": 200,
+  "staticAssets": [
+    {
+      "path": "/assets/index-ml-JKVtv.css",
+      "status": 200,
+      "bytes": 62792,
+      "sha256": "5bda2a10d150f8d1223ef037a001109956c62b9a7be5e0be28c1823adb08db44"
+    },
+    {
+      "path": "/assets/index-w4K9k53F.js",
+      "status": 200,
+      "bytes": 103069,
+      "sha256": "6297441a4d8f42d0c8cb10ea7331c929751f681effd9c5ecb5ee02de87279b54"
+    }
+  ],
+  "jobsBeforeStop": [
+    "SYNC_DATABASE\tRUNNING\t2\t执行未完成，请检查本机任务日志后重试"
+  ],
+  "fullWorkflowCompleted": false,
+  "reason": "First vulnerability database synchronization did not complete and retry began in the QEMU environment. Scanning/review/release/verification and business-data restart were not accepted. Windows host was not tested."
+}

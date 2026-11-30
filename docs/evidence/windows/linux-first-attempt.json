@@ -1,0 +1,20 @@
+{
+  "environment": "QEMU TCG x86_64 on Apple Silicon; 4 vCPU 6 GiB; default application JVM options",
+  "result": "INCOMPLETE",
+  "observed": [
+    "Private MySQL initialized and all four SQL migrations applied",
+    "Five FISCO processes opened their RPC ports",
+    "Fabric five orderers and two peers started; identity chaincode committed",
+    "Application bootstrap failed while submitting the first FISCO deployment transaction",
+    "Separate Node fixture CLI Syft process exceeded 120 seconds"
+  ],
+  "failureCauses": [
+    "Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'identityService' defined in URL [jar:nested:/home/zky.guest/trustledger-windows/runtime/trustledger-app-012089808204.jar/!BOOT-INF/classes/!/cn/trustledger/identity/application/IdentityService.class]: Unsatisfied dependency expressed through constructor parameter 5: Error creating bean with name 'dualBlockchain' defined in URL [jar:nested:/home/zky.guest/trustledger-windows/runtime/trustledger-app-012089808204.jar/!BOOT-INF/classes/!/cn/trustledger/platform/adapter/chain/DualBlockchain.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'fiscoBlockchain' defined in URL [jar:nested:/home/zky.guest/trustledger-windows/runtime/trustledger-app-012089808204.jar/!BOOT-INF/classes/!/cn/trustledger/platform/adapter/chain/FiscoBlockchain.class]: Failed to instantiate [cn.trustledger.platform.adapter.chain.FiscoBlockchain]: Constructor threw exception",
+    "Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'dualBlockchain' defined in URL [jar:nested:/home/zky.guest/trustledger-windows/runtime/trustledger-app-012089808204.jar/!BOOT-INF/classes/!/cn/trustledger/platform/adapter/chain/DualBlockchain.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'fiscoBlockchain' defined in URL [jar:nested:/home/zky.guest/trustledger-windows/runtime/trustledger-app-012089808204.jar/!BOOT-INF/classes/!/cn/trustledger/platform/adapter/chain/FiscoBlockchain.class]: Failed to instantiate [cn.trustledger.platform.adapter.chain.FiscoBlockchain]: Constructor threw exception",
+    "Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'fiscoBlockchain' defined in URL [jar:nested:/home/zky.guest/trustledger-windows/runtime/trustledger-app-012089808204.jar/!BOOT-INF/classes/!/cn/trustledger/platform/adapter/chain/FiscoBlockchain.class]: Failed to instantiate [cn.trustledger.platform.adapter.chain.FiscoBlockchain]: Constructor threw exception",
+    "Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [cn.trustledger.platform.adapter.chain.FiscoBlockchain]: Constructor threw exception",
+    "Caused by: java.lang.IllegalStateException: FISCO交易结果未知，需要核查原操作",
+    "Caused by: java.net.SocketTimeoutException: Read timed out"
+  ],
+  "scope": "Observed timeouts in an emulated CPU environment; neither a Windows-host pass nor definitive proof of the same failure on native x64. No full-workflow success claimed."
+}

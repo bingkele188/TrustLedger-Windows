@@ -1,0 +1,43 @@
+{"Time":"2026-11-23T16:38:29.086175+08:00","Action":"start","Package":"cn.trustledger/fabric/cmd/gateway"}
+{"Time":"2026-11-23T16:38:29.086535+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/gateway","Output":"?   \tcn.trustledger/fabric/cmd/gateway\t[no test files]\n"}
+{"Time":"2026-11-23T16:38:29.086567+08:00","Action":"skip","Package":"cn.trustledger/fabric/cmd/gateway","Elapsed":0}
+{"Time":"2026-11-23T16:38:30.20477+08:00","Action":"start","Package":"cn.trustledger/fabric/cmd/identity"}
+{"Time":"2026-11-23T16:38:30.886428+08:00","Action":"run","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestCreateUpdateAndHistory"}
+{"Time":"2026-11-23T16:38:30.886541+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestCreateUpdateAndHistory","Output":"=== RUN   TestCreateUpdateAndHistory\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.887904+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestCreateUpdateAndHistory","Output":"--- PASS: TestCreateUpdateAndHistory (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.887917+08:00","Action":"pass","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestCreateUpdateAndHistory","Elapsed":0}
+{"Time":"2026-11-23T16:38:30.887938+08:00","Action":"run","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestSameOperationIsIdempotent"}
+{"Time":"2026-11-23T16:38:30.887959+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestSameOperationIsIdempotent","Output":"=== RUN   TestSameOperationIsIdempotent\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.888161+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestSameOperationIsIdempotent","Output":"--- PASS: TestSameOperationIsIdempotent (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.888174+08:00","Action":"pass","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestSameOperationIsIdempotent","Elapsed":0}
+{"Time":"2026-11-23T16:38:30.88818+08:00","Action":"run","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestChangedPayloadCannotReuseOperation"}
+{"Time":"2026-11-23T16:38:30.888184+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestChangedPayloadCannotReuseOperation","Output":"=== RUN   TestChangedPayloadCannotReuseOperation\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.888465+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestChangedPayloadCannotReuseOperation","Output":"--- PASS: TestChangedPayloadCannotReuseOperation (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.888473+08:00","Action":"pass","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestChangedPayloadCannotReuseOperation","Elapsed":0}
+{"Time":"2026-11-23T16:38:30.888481+08:00","Action":"run","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestDifferentControllerCannotUpdate"}
+{"Time":"2026-11-23T16:38:30.888486+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestDifferentControllerCannotUpdate","Output":"=== RUN   TestDifferentControllerCannotUpdate\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.888828+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestDifferentControllerCannotUpdate","Output":"--- PASS: TestDifferentControllerCannotUpdate (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.888836+08:00","Action":"pass","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestDifferentControllerCannotUpdate","Elapsed":0}
+{"Time":"2026-11-23T16:38:30.888846+08:00","Action":"run","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestStaleRevisionRejected"}
+{"Time":"2026-11-23T16:38:30.888851+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestStaleRevisionRejected","Output":"=== RUN   TestStaleRevisionRejected\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.889049+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestStaleRevisionRejected","Output":"--- PASS: TestStaleRevisionRejected (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.889094+08:00","Action":"pass","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestStaleRevisionRejected","Elapsed":0}
+{"Time":"2026-11-23T16:38:30.889099+08:00","Action":"run","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestDeactivationPreservesHistoryAndBlocksUpdates"}
+{"Time":"2026-11-23T16:38:30.889103+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestDeactivationPreservesHistoryAndBlocksUpdates","Output":"=== RUN   TestDeactivationPreservesHistoryAndBlocksUpdates\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.88928+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestDeactivationPreservesHistoryAndBlocksUpdates","Output":"--- PASS: TestDeactivationPreservesHistoryAndBlocksUpdates (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.889296+08:00","Action":"pass","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestDeactivationPreservesHistoryAndBlocksUpdates","Elapsed":0}
+{"Time":"2026-11-23T16:38:30.889306+08:00","Action":"run","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestRotationRequiresBothKeysAndBindsNetwork"}
+{"Time":"2026-11-23T16:38:30.88931+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestRotationRequiresBothKeysAndBindsNetwork","Output":"=== RUN   TestRotationRequiresBothKeysAndBindsNetwork\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.8989+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestRotationRequiresBothKeysAndBindsNetwork","Output":"--- PASS: TestRotationRequiresBothKeysAndBindsNetwork (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.898917+08:00","Action":"pass","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestRotationRequiresBothKeysAndBindsNetwork","Elapsed":0.01}
+{"Time":"2026-11-23T16:38:30.898947+08:00","Action":"run","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestOnlyAdminCanConfigureOrImport"}
+{"Time":"2026-11-23T16:38:30.898952+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestOnlyAdminCanConfigureOrImport","Output":"=== RUN   TestOnlyAdminCanConfigureOrImport\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.899127+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestOnlyAdminCanConfigureOrImport","Output":"--- PASS: TestOnlyAdminCanConfigureOrImport (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.899143+08:00","Action":"pass","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestOnlyAdminCanConfigureOrImport","Elapsed":0}
+{"Time":"2026-11-23T16:38:30.899149+08:00","Action":"run","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestNetworkBindingIsImmutable"}
+{"Time":"2026-11-23T16:38:30.899157+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestNetworkBindingIsImmutable","Output":"=== RUN   TestNetworkBindingIsImmutable\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.899455+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestNetworkBindingIsImmutable","Output":"--- PASS: TestNetworkBindingIsImmutable (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.899464+08:00","Action":"pass","Package":"cn.trustledger/fabric/cmd/identity","Test":"TestNetworkBindingIsImmutable","Elapsed":0}
+{"Time":"2026-11-23T16:38:30.899469+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-23T16:38:30.900549+08:00","Action":"output","Package":"cn.trustledger/fabric/cmd/identity","Output":"ok  \tcn.trustledger/fabric/cmd/identity\t0.695s\n"}
+{"Time":"2026-11-23T16:38:30.901899+08:00","Action":"pass","Package":"cn.trustledger/fabric/cmd/identity","Elapsed":0.697}

@@ -1,0 +1,35 @@
+{
+  "at": "2026-11-22T16:36:42.150504+00:00",
+  "documents": [
+    {
+      "file": "链证_项目设计书_V2.0.docx",
+      "sha256": "8f1d4062db8d76800d1325b7b9695dbe225f268e626c752739747a86436a5fa8",
+      "pages": 6,
+      "visualReview": "PASS",
+      "method": "Each rendered page inspected; unchanged DOCX ZIP members and unchanged page images reused after metadata-only rebuild."
+    },
+    {
+      "file": "链证_需求规格说明书_V2.0.docx",
+      "sha256": "ebae3813ec5fd1cea589bd434468b99d488f6deb21587600094e67f08734d430",
+      "pages": 7,
+      "visualReview": "PASS",
+      "method": "Each rendered page inspected; unchanged DOCX ZIP members and unchanged page images reused after metadata-only rebuild."
+    },
+    {
+      "file": "链证_设计与实现报告_V2.0.docx",
+      "sha256": "553d8ec1c452f55228416bb4e6fa92b735fa983b732107c32765c5ec72cd6084",
+      "pages": 12,
+      "visualReview": "PASS",
+      "method": "Each rendered page inspected; unchanged DOCX ZIP members and unchanged page images reused after metadata-only rebuild."
+    },
+    {
+      "file": "链证_项目测试报告_V2.0.docx",
+      "sha256": "3a90d7ac96f0d15901a367bae39d1abef39b687c2e1f8ea2b13414f97260eb2c",
+      "pages": 8,
+      "visualReview": "PASS",
+      "method": "Each rendered page inspected; unchanged DOCX ZIP members and unchanged page images reused after metadata-only rebuild."
+    }
+  ],
+  "totalPages": 33,
+  "result": "PASS"
+}

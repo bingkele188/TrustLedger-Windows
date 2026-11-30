@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-11-23T19:26:56.878791+08:00",
+  "report": "docs/course/链证_架构设计与赛题实现核查报告_V2.1.docx",
+  "reportSha256": "48e07dae3c0920157a09705b547677c458f11ea8f3463fecd2f4c2d3c1607f94",
+  "oldReportArchitecture": "Design 1 figure and implementation 1 of 3 figures; single-chain diagrams. Dual-chain addendum has zero images.",
+  "newEditableDiagramPages": 5,
+  "mallOriginalMainFiles": 23,
+  "mallReviewCopyExactMatches": 23,
+  "identicalCurrentSourceFiles": [],
+  "sourceComparisonLimit": "Whole-file comparison plus manual review; not a proof against arbitrary transformed snippets.",
+  "requirementsSource": "2025 A13 official handbook printed pages 71-73",
+  "performanceSource": "docs/evidence/real-project-performance.json",
+  "backendTestsRerunForThisAudit": false,
+  "knownNativeCrashResolved": false,
+  "renderQa": {
+    "pageCount": 11,
+    "allPagesVisuallyInspected": true,
+    "embeddedDiagrams": 2,
+    "blankPages": 0,
+    "titleBorderRemoved": true,
+    "overflowObserved": false,
+    "renderer": "bundled LibreOffice and render_docx.py",
+    "checkedAt": "2026-11-23T19:31:59.235223+08:00"
+  },
+  "officialTaskCopy": "docs/reference/A13官方题干原文.pdf",
+  "officialTaskSha256": "62b4b29a9d3cd88eafe9286f5ca895e5c7a3e762ad0641bed10036852a0de7e4"
+}

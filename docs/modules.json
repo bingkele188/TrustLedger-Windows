@@ -1,0 +1,47 @@
+[
+  [
+    "iam",
+    "账号、组织、角色与会话",
+    "SessionController / IamService / IamRepository"
+  ],
+  [
+    "identity",
+    "DID文档、修订、轮换与停用",
+    "IdentityService / IdentityRepository"
+  ],
+  [
+    "software",
+    "资产、不可变版本、上传约束",
+    "SoftwareService / SoftwareRepository"
+  ],
+  [
+    "sbom",
+    "标准校验和组件依赖归一化",
+    "SbomValidation / OfficialSchemaValidation / SbomNormalizer"
+  ],
+  [
+    "vulnerability",
+    "漏洞目录、同步和快照切换",
+    "VulnerabilityService / export_catalog.py"
+  ],
+  [
+    "scan",
+    "分析任务、结果持久化与独立审核",
+    "ScanService / AnalysisEngine / SyftGrypeEngine"
+  ],
+  [
+    "publication",
+    "发布意图、签名、nonce与撤销",
+    "PublicationService / PublicationRepository"
+  ],
+  [
+    "verification",
+    "文件与历史身份逐项核验",
+    "VerificationService"
+  ],
+  [
+    "platform",
+    "队列、事务命令、事件回补、文件和密钥适配",
+    "DurableJobs / ChainDispatcher / Artifacts / KeyVault / Blockchain"
+  ]
+]

@@ -1,0 +1,2 @@
+CREATE TABLE system_locks (name VARCHAR(64) PRIMARY KEY);
+INSERT INTO system_locks(name) VALUES ('INITIAL_SETUP');

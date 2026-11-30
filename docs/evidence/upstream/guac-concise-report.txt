@@ -1,0 +1,60 @@
+GUAC 源码与实际样例验证报告
+验证时间：2026-11-22T14:09:58.990587+00:00（UTC）
+
+已完成
+- 官方仓库：https://github.com/guacsec/guac
+- 固定提交：af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f，提交时间 2026-11-17T15:48:43Z。
+- 本机环境：macOS 26.6.2 / arm64；go version go1.27.4 darwin/arm64。
+- Go 从官方发布地址下载，SHA-256 与官方元数据一致，安装与缓存全部位于本目录。
+- 运行未修改的上游 helpers、SPDX parser、CycloneDX parser 三个测试包。
+- 结果：退出码 0；21 个顶层测试通过；含子测试共 287 条 pass 事件；0 fail、0 skip。
+- 分包：helpers 17 个顶层 / 220 条事件；SPDX 1 个顶层 / 21 条事件；CycloneDX 3 个顶层 / 46 条事件。
+- 总用时 63.672 秒（含本次依赖准备和编译）；最终 git status --porcelain 为空。
+
+执行命令
+工作目录：/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/upstream
+/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/go/bin/go test -json -count=1 -p 2 ./pkg/assembler/helpers ./pkg/ingestor/parser/spdx ./pkg/ingestor/parser/cyclonedx
+完整环境、实际起止时间：run-metadata.json。
+重新运行：使用本机 Python 执行 run_upstream_tests.py（会覆盖当前测试日志，应先保存现有证据）。
+
+实际跑通的内容
+1. PURL 解析、类型/命名空间/版本/限定符/子路径保留、回写和不支持类型错误。
+2. SPDX 官方仓库自带 Alpine 等 SBOM 样例，关系方向、PACKAGE_OF、许可证与预期证据结构对比。
+3. CycloneDX 官方仓库自带组件、文件摘要、依赖、缺少 dependsOn、嵌套组件、VEX/许可证和 1.7 特性样例。
+上述样例由上游原有单元测试驱动，没有用自写演示替代上游运行。
+
+对本项目架构的具体借鉴
+1. 分离 Package（规范 PURL）、Artifact（具体文件摘要）、Dependency（依赖边）、Finding（某次扫描观察）。同名包不能直接合并，PURL 不能替代文件摘要。
+2. 保留 BOMRef/SPDXID 作为文档内部的引用键，使用 analysis_run_id 隔离不同上传/扫描中的引用空间。
+3. 采用 Parser 接口：读取/验证文档、归一化组件、构造关系与结果；外部扫描程序、数据库写入和 FISCO 交易各有明确边界。
+4. 原始 SBOM 字节计算 SHA-256，保留原文、采集来源、工具及解析器版本、时间、存储引用；审批和上链记录绑定具体分析批次。
+5. 明确区分文档声明的依赖与启发式补充关系。不得把 GUAC 的 heuristic 关系展示为被扫描器证明的直接依赖。
+6. 失败/未执行的扫描保持失败或未知状态，不得以零漏洞代替；文档解析成功不等于签名或身份验证成功。
+7. 上述是对源码结构的借鉴建议。Java 项目可实现同等边界，无需把 GUAC Go/GraphQL/数据库全套嵌入课程应用。
+
+源码永久链接
+- purl: https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl.go#L35
+- spdx: https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/spdx/parse_spdx.go#L69
+- cyclonedx: https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx.go#L87
+- parser-interface: https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/common/types.go#L25
+- raw-sbom-hash: https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/common/helpers.go#L96
+- provenance: https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/common/graph_builder.go#L39
+- document-source: https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/handler/processor/processor.go#L35
+- evidence-ontology: https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/assembler.go#L31
+- purl-tests: https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl_test.go#L32
+- spdx-tests: https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/spdx/parse_spdx_test.go#L43
+- cyclonedx-tests: https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx_test.go#L34
+- upstream-fixtures: https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/internal/testing/testdata/testdata.go#L47
+
+许可证与范围
+GUAC 代码为 Apache-2.0：https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/LICENSE。
+网站页脚如有 MIT，不能替代代码仓库的许可证。若复制实际代码或测试数据，应保留相应许可和归属信息。
+本轮只验证上述真实上游测试与样例。没有启动 GUAC 完整服务、GraphQL、数据库或消息队列，也未修改我们的业务应用；不把本报告当作课程项目或 FISCO 已实现的测试证明。
+
+证据文件
+- evidence.json：机器可读版本、命令、结果、源码定位、建议和证据摘要。
+- run-metadata.json：实际执行元数据与上游工作区状态。
+- go-test.jsonl：Go 原始测试事件。
+- go-test.stderr.log：依赖下载与标准错误输出。
+- go-download.json：Go 下载来源与摘要校验。
+- upstream/：固定提交的完整上游浅克隆源码（未改动）。

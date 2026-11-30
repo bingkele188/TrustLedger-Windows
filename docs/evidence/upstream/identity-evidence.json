@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "validation_date": "2026-11-22",
+  "work_directory": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/identity",
+  "environment": {
+    "os": "macOS 26.6.2",
+    "arch": "arm64",
+    "jdk_for_tests": "Homebrew OpenJDK 17.0.20.1",
+    "maven": "3.9.9",
+    "network_for_test_execution": false,
+    "network_for_dependency_download": true,
+    "chain_connections": 0,
+    "old_runtime_or_application_files_modified": false,
+    "ascii_alias": "/private/tmp/trustledger-identity-validation-20261122-2218"
+  },
+  "repositories": [
+    {
+      "folder": "WeIdentity",
+      "official_repository": "https://github.com/WeBankBlockchain/WeIdentity",
+      "requested_ref": "develop",
+      "commit": "2f8e4b5a7e208790af7e2697b061550c91560e98",
+      "tracked_status": "",
+      "license": "Apache-2.0",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "folder": "WeIdentity-v3.1.0",
+      "official_repository": "https://github.com/WeBankBlockchain/WeIdentity",
+      "requested_ref": "v3.1.0-rc.1",
+      "commit": "811c17706884e3496b00e78e349844cd3905e3d9",
+      "tracked_status": "",
+      "license": "Apache-2.0",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "folder": "fisco-java-sdk",
+      "official_repository": "https://github.com/FISCO-BCOS/java-sdk",
+      "requested_ref": "v3.7.0",
+      "commit": "78b4588f0eeac4a7128a36877ae8e94f14fa86ba",
+      "tracked_status": "",
+      "license": "Apache-2.0",
+      "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  ],
+  "execution_summary": {
+    "fisco_upstream_tests_passed": 31,
+    "weidentity_upstream_tests_passed": 7,
+    "combined_distinct_passing_tests": 38,
+    "upstream_test_sources_modified": false,
+    "full_upstream_builds_claimed": false,
+    "chain_identity_integration_verified": false
+  },
+  "build_adaptations": [
+    "FISCO 3.7.0: isolated Maven POM ports dependencies from official published POM; compiles all 442 unchanged upstream main source files and four unchanged upstream crypto test files. Original Gradle wrapper was not used for successful run.",
+    "FISCO 3.7.0: Maven compiler proc=none disables a transitive old Lombok processor not needed by these source files. Java release level 8, runtime JDK17.",
+    "FISCO 3.7.0: Chinese absolute test resource paths broke URL.getPath() file access in nine tests. Authorized ASCII symlink and explicit Maven outputDirectory solve the resource path issue without modifying upstream code. This does not imply application SDK configuration cannot use Chinese paths.",
+    "WeIdentity 3.1.0-rc.1: compiles only three unchanged upstream test classes; tests execute against the official matching published weid-java-sdk:3.1.0-rc.1 artifact, not a locally rebuilt full SDK.",
+    "WeIdentity: Maven dependencyManagement changes unavailable fisco-bcos-java-sdk:2.9.3-SNAPSHOT to released 2.9.3. This is an explicit dependency compatibility adaptation, not an untouched upstream dependency graph.",
+    "WeIdentity: proc=none; local weidentity.properties uses deploy.style=database and crypto.type=0; empty fisco.properties prevents implicit node configuration. No identity registration/update/credential issuance chain test was run."
+  ],
+  "attempts": [
+    {
+      "id": "weidentity_original_gradle",
+      "command": "JAVA_HOME=/opt/homebrew/opt/openjdk@17 GRADLE_USER_HOME='/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/identity/gradle-home' ./gradlew test --tests com.webank.weid.util.TestSignatureUtils --no-daemon",
+      "cwd": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/identity/WeIdentity",
+      "result": "failed_before_tests",
+      "reason": "Gradle 6.5.1 / Groovy rejects JDK17 class file major version 61",
+      "log": "weidentity-gradle-attempt.log"
+    },
+    {
+      "id": "fisco_maven_initial",
+      "result": "failed_before_tests",
+      "reason": "transitive old Lombok annotation processor incompatible with JDK17; proc=none fixed in harness only",
+      "log": "fisco-upstream-tests.log",
+      "command": "JAVA_HOME=/opt/homebrew/opt/openjdk@17 '/Applications/IntelliJ IDEA CE.app/Contents/plugins/maven/lib/maven3/bin/mvn' -B -f fisco-offline-harness/pom.xml '-Dmaven.repo.local=/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/identity/maven-cache' test",
+      "configuration_note": "Before proc=none was added; log preserves error. Current harness contains the correction."
+    },
+    {
+      "id": "fisco_chinese_path_all",
+      "result": "31 run, 0 failures, 9 errors, 0 skipped",
+      "reason": "URL.getPath() does not decode Chinese test resource path; FileNotFound/ConfigException",
+      "log": "fisco-upstream-tests-final.log",
+      "command": "JAVA_HOME=/opt/homebrew/opt/openjdk@17 '/Applications/IntelliJ IDEA CE.app/Contents/plugins/maven/lib/maven3/bin/mvn' -B -f fisco-offline-harness/pom.xml '-Dmaven.repo.local=/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/identity/maven-cache' test"
+    },
+    {
+      "id": "fisco_non_file_subset",
+      "result": "passed 16/16",
+      "log": "fisco-upstream-pure-tests.log",
+      "reports": "fisco-offline-harness/target/surefire-reports",
+      "command": "JAVA_HOME=/opt/homebrew/opt/openjdk@17 '/Applications/IntelliJ IDEA CE.app/Contents/plugins/maven/lib/maven3/bin/mvn' -B -f fisco-offline-harness/pom.xml '-Dmaven.repo.local=/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/identity/maven-cache' '-Dtest=HashTest,Curve25519VRFTest,SignatureTest#testCryptoSuiteForECDSA+testCryptoSuiteForSM2+testECDSASignature+testSM2Signature+testValidGetAddressForECDSA+testValidGetAddressForSM+testInvalidCaseForSM2KeyPair+testInvalidCaseForECDSAKeyPair+testInvalidCaseForECDSACryptoSuite+testInvalidCaseForSM2CryptoSuite' test"
+    },
+    {
+      "id": "fisco_ascii_path_all",
+      "command": "JAVA_HOME=/opt/homebrew/opt/openjdk@17 '/Applications/IntelliJ IDEA CE.app/Contents/plugins/maven/lib/maven3/bin/mvn' -B -f fisco-offline-harness/pom.xml '-Dmaven.repo.local=/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/identity/maven-cache' '-Dvalidation.outputDirectory=/private/tmp/trustledger-identity-validation-20261122-2218/fisco-offline-harness/target-ascii' test",
+      "result": "passed 31/31",
+      "log": "fisco-upstream-ascii-tests.log",
+      "reports": "fisco-offline-harness/target-ascii/surefire-reports"
+    },
+    {
+      "id": "weidentity_original_release_dependencies",
+      "command": "JAVA_HOME=/opt/homebrew/opt/openjdk@17 '/Applications/IntelliJ IDEA CE.app/Contents/plugins/maven/lib/maven3/bin/mvn' -B -f weidentity-offline-harness/pom.xml '-Dmaven.repo.local=/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/identity/maven-cache' test",
+      "result": "failed_before_tests",
+      "reason": "published transitive dependency org.fisco-bcos.java-sdk:fisco-bcos-java-sdk:2.9.3-SNAPSHOT unavailable from Maven Central",
+      "log": "weidentity-upstream-tests.log",
+      "configuration_snapshot": "weidentity-offline-harness/pom-original-dependencies.xml (copy of pom.xml at the time of that run)"
+    },
+    {
+      "id": "weidentity_release_sdk_override",
+      "command": "JAVA_HOME=/opt/homebrew/opt/openjdk@17 '/Applications/IntelliJ IDEA CE.app/Contents/plugins/maven/lib/maven3/bin/mvn' -B -f weidentity-offline-harness/pom.xml '-Dmaven.repo.local=/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/identity/maven-cache' test",
+      "result": "passed 7/7",
+      "log": "weidentity-upstream-release-dependency-tests.log",
+      "reports": "weidentity-offline-harness/target/surefire-reports"
+    }
+  ],
+  "test_reports": {
+    "fisco_all_31": [
+      {
+        "name": "org.fisco.bcos.sdk.v3.test.crypto.Curve25519VRFTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.202"
+      },
+      {
+        "name": "org.fisco.bcos.sdk.v3.test.crypto.HashTest",
+        "tests": "5",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.086"
+      },
+      {
+        "name": "org.fisco.bcos.sdk.v3.test.crypto.KeyToolTest",
+        "tests": "10",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.708"
+      },
+      {
+        "name": "org.fisco.bcos.sdk.v3.test.crypto.SignatureTest",
+        "tests": "15",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "3.616"
+      }
+    ],
+    "fisco_pure_subset_16": [
+      {
+        "name": "org.fisco.bcos.sdk.v3.test.crypto.Curve25519VRFTest",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.199"
+      },
+      {
+        "name": "org.fisco.bcos.sdk.v3.test.crypto.HashTest",
+        "tests": "5",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.057"
+      },
+      {
+        "name": "org.fisco.bcos.sdk.v3.test.crypto.KeyToolTest",
+        "tests": "10",
+        "failures": "0",
+        "errors": "4",
+        "skipped": "0",
+        "time": "0.077"
+      },
+      {
+        "name": "org.fisco.bcos.sdk.v3.test.crypto.SignatureTest",
+        "tests": "10",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "2.264"
+      }
+    ],
+    "weidentity_7": [
+      {
+        "name": "com.webank.weid.util.TestHashUtils",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.052"
+      },
+      {
+        "name": "com.webank.weid.util.TestSignatureUtils",
+        "tests": "2",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.042"
+      },
+      {
+        "name": "com.webank.weid.util.TestWeIdUtils",
+        "tests": "4",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "1.315"
+      }
+    ]
+  },
+  "test_source_provenance": [
+    {
+      "path": "fisco-java-sdk/src/test/java/org/fisco/bcos/sdk/v3/test/crypto/Curve25519VRFTest.java",
+      "sha256": "59240130c6e69fcbfaf4d1848b77062cb64ecc024f66a9392ad86791ccf622f0",
+      "equals_git_commit": true
+    },
+    {
+      "path": "fisco-java-sdk/src/test/java/org/fisco/bcos/sdk/v3/test/crypto/HashTest.java",
+      "sha256": "828c61ad28786a473c98ae0aa7ab8412240228f3483feb5b959cb87470e9db76",
+      "equals_git_commit": true
+    },
+    {
+      "path": "fisco-java-sdk/src/test/java/org/fisco/bcos/sdk/v3/test/crypto/KeyToolTest.java",
+      "sha256": "9e61c9c152a89db978779b91ce89f68ef5ad85b0551c6c56ceeaf74a9538b87f",
+      "equals_git_commit": true
+    },
+    {
+      "path": "fisco-java-sdk/src/test/java/org/fisco/bcos/sdk/v3/test/crypto/SignatureTest.java",
+      "sha256": "1b07ae2a5a71e222feed5671b689d818ff9de5597af6cf8c613223d33f2a437a",
+      "equals_git_commit": true
+    },
+    {
+      "path": "WeIdentity-v3.1.0/src/test/java/com/webank/weid/util/TestHashUtils.java",
+      "sha256": "ee81a8663a86212d250eac93e3bee2cfc871ef76c99bb4f9f162ab83c9655362",
+      "equals_git_commit": true
+    },
+    {
+      "path": "WeIdentity-v3.1.0/src/test/java/com/webank/weid/util/TestSignatureUtils.java",
+      "sha256": "9a653ffe08dede831f69fbbeb379063916f09a37b3afeafe6fa3f65bc4b5f29f",
+      "equals_git_commit": true
+    },
+    {
+      "path": "WeIdentity-v3.1.0/src/test/java/com/webank/weid/util/TestWeIdUtils.java",
+      "sha256": "39691ee38e100952e7ca4fb86bdf906f6642f7276cdc3d98d3305263e67834b6",
+      "equals_git_commit": true
+    }
+  ],
+  "scope_limits": [
+    "FISCO crypto tests are offline; no node transaction, event subscription, identity registry, or credential lifecycle integration is established by this report.",
+    "ECDSA negative changed-message loops in official SignatureTest are commented out; do not count them as exercised. SM2 negative changed-message and VRF inconsistent-message assertions are active and passed.",
+    "WeIdentity TestHashUtils only asserts non-null output; one TestSignatureUtils method mainly logs; passing counts do not substitute for complete product security tests.",
+    "Read-only FISCO block/log cursor API findings are source-verified only in this agent task; parent must test live application event backfill separately.",
+    "Maven harnesses, config files, reproduction script, API report, and these evidence documents are authored validation support, not upstream example implementations."
+  ],
+  "source_links": [
+    "https://github.com/WeBankBlockchain/WeIdentity/blob/2f8e4b5a7e208790af7e2697b061550c91560e98/src/main/java/com/webank/weid/service/impl/WeIdServiceImpl.java#L414-L529",
+    "https://github.com/WeBankBlockchain/WeIdentity/blob/2f8e4b5a7e208790af7e2697b061550c91560e98/src/main/java/com/webank/weid/service/impl/CredentialPojoServiceImpl.java#L493-L625",
+    "https://github.com/WeBankBlockchain/WeIdentity/blob/2f8e4b5a7e208790af7e2697b061550c91560e98/src/main/java/com/webank/weid/util/DataToolUtils.java#L797-L832",
+    "https://github.com/WeBankBlockchain/WeIdentity/blob/2f8e4b5a7e208790af7e2697b061550c91560e98/src/main/java/com/webank/weid/service/impl/CredentialPojoServiceImpl.java#L1524-L1579",
+    "https://github.com/WeBankBlockchain/WeIdentity/blob/811c17706884e3496b00e78e349844cd3905e3d9/src/test/java/com/webank/weid/util/TestSignatureUtils.java",
+    "https://github.com/FISCO-BCOS/java-sdk/blob/78b4588f0eeac4a7128a36877ae8e94f14fa86ba/src/test/java/org/fisco/bcos/sdk/v3/test/crypto/SignatureTest.java",
+    "https://github.com/FISCO-BCOS/java-sdk/blob/78b4588f0eeac4a7128a36877ae8e94f14fa86ba/src/main/java/org/fisco/bcos/sdk/v3/client/Client.java#L459-L479"
+  ]
+}

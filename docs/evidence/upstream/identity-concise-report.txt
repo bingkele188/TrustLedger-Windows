@@ -1,0 +1,64 @@
+WeIdentity / FISCO 身份源码与官方离线测试验证报告
+日期：2026-11-22；机器：本机 macOS 26.6.2 arm64；测试运行时：OpenJDK 17.0.20.1，Maven 3.9.9。
+
+结果
+- FISCO 官方 Java SDK v3.7.0：原样编译 442 个主源码文件，原样运行 4 个官方 crypto 测试类，31/31 通过，0 失败、0 错误、0 跳过。
+- WeIdentity 官方 v3.1.0-rc.1：原样运行 TestWeIdUtils、TestSignatureUtils、TestHashUtils 三个官方类，7/7 通过，0 失败、0 错误、0 跳过。使用对应官方发布物及明确记录的依赖适配。
+- 共 38 个不同上游用例通过。没有把自写小程序或本项目测试算作“上游示例”。原始仓库 tracked status 均为空；7 个测试文件已逐字节与 git commit 对比相同。
+- 未连接或写入旧 runtime 链；未修改当前应用与用户业务数据。本验证不宣称 WeIdentity 注册身份、上链更新、发凭证全流程已经跑通。
+
+锁定版本与许可证
+1. WeIdentity develop 精读：2f8e4b5a7e208790af7e2697b061550c91560e98，VERSION=3.1.1-rc.2-SNAPSHOT。
+2. WeIdentity 可复现离线测试标签：v3.1.0-rc.1，811c17706884e3496b00e78e349844cd3905e3d9。
+3. FISCO Java SDK：v3.7.0，78b4588f0eeac4a7128a36877ae8e94f14fa86ba。
+三者仓库许可证均为 Apache-2.0；保留官方 LICENSE。引用借鉴、直接依赖、构建适配、本项目自主代码应在项目交付中分别记录，不能把上游代码算为自主编写。
+
+实际遇到的问题与适配
+1. 原样 WeIdentity Gradle6.5.1 在 JDK17 报 Unsupported class file major version 61，尚未进入测试。日志 weidentity-gradle-attempt.log。
+2. FISCO 使用隔离 Maven 构建入口，依赖取自官方3.7.0发布POM；禁止一个不需要的旧 Lombok 注解处理器（proc=none），其余主源码/测试源码未改。
+3. FISCO 首轮31个测试出现9个错误：上游测试通过 getResource(...).getPath() 获得百分号编码中文目录，再按普通文件路径读取。与项目应用 SDK 正常使用中文配置路径不是同一问题。采用获准的 /private/tmp ASCII 软链接和独立测试输出目录后，31个测试全部通过；完整失败日志仍保留。
+4. WeIdentity 发布物传递依赖 FISCO SDK 2.9.3-SNAPSHOT 不在 Maven Central。单独 Maven harness 用 dependencyManagement 固定为正式 2.9.3，原始测试内容不变。
+5. WeIdentity 只编译3个测试源文件，执行对象为官方 matching weid-java-sdk:3.1.0-rc.1 发布物；未重建完整 SDK。配置 deploy.style=database、crypto.type=0，空 fisco.properties，运行不依赖链或 MySQL。
+6. Maven harness、配置、复现脚本与本报告是本次自行编写的验证辅助材料，不是上游官方示例。
+
+测试的实质覆盖与限制
+FISCO：ECDSA/SM2签名及验证、地址恢复、公钥派生、PEM/P12导入导出、错误密码和无效密钥文件、Keccak/SM3已知哈希、VRF正确与错误消息。官方 ECDSA“改消息后拒绝”循环被注释掉，不能声称已执行；SM2/VRF错误消息断言确实执行。V2自己的安全测试仍应覆盖ECDSA篡改与重放。
+WeIdentity：DID格式/地址转换、私钥空值校验、公钥转换、secp256k1签名验证、哈希调用。部分上游方法只日志或非空断言，其通过不等于完整密码学审计或链身份集成测试。
+
+精读后对项目架构的具体建议
+1. IdentityService承担身份文档字段、存在性、停用状态、控制者和重复公钥校验；IdentityRepository保存业务视图；ChainGateway负责链调用/回执。不要让页面或Controller直接拼合约调用。
+   实际依据：WeIdServiceImpl.processSetAuthentication先做上述校验，最后委托weIdBlockchainService.updateWeId。
+2. 签名验证必须绑定可信身份解析结果。CredentialPojoServiceImpl先验证凭证结构与CPT模板，再生成不含签名的原文，从签发者DID解析文档，检查authentication中的公钥及methodId。请求提交的公钥不能单独成为“签发者身份已验证”的依据。
+3. 签名原文固定版本与字段顺序，明确哈希算法/签名算法/密钥版本。WeIdentity DataToolUtils有字段排序和Map键排序；本项目应独立定义课程凭证格式，避免随意JSON序列化造成不一致。
+4. 验证结果拆开显示：结构有效、签名有效、签发者状态有效、到期/撤销状态、链上摘要一致。链不可用时返回待核验/失败原因，不能把“离线签名通过”显示为“已上链验证”。
+5. 若做签名登录/出示凭证，采用服务器生成且短期有效的一次性nonce，绑定用途/主体并原子消费。参考上游Challenge与PresentationE的nonce比对，但本项目仍须补重放和过期测试。
+6. 身份创建/停用/公钥更新与凭证登记/撤销需要交易状态机：待提交、已发送、确认、失败。区块链回执成功且业务事件匹配才确认，不因HTTP200直接成功。
+7. 业务资料与凭证完整JSON放链下，链上存能验证的摘要/状态/主体关联。保留不可变原始摘要与版本；敏感数据不要为了展示工作量全量上链。
+8. EventIndexer单独承担逐块回补、原始事件存储和业务投影；游标在数据库持久化，并与该块事件/投影同事务提交。链实例改变不得沿用旧游标静默跳过。
+9. 上游多个工具依赖全局静态deploy.style/crypto.type；本项目应使用明确的实例配置及接口注入，避免测试/真实链配置互相污染。
+10. 不建议把旧WeIdentity全家桶直接嵌入新版应用：本次证实旧Gradle/JDK、SNAPSHOT依赖和SDK2包名兼容成本。可借鉴职责分离与验签路径，用已验证的FISCO3.7实现课程范围；文档如实写“参考WeIdentity思想的课程身份模块”，不冒称已完整集成官方WeIdentity或全面符合DID/VC标准。
+
+源码定位（固定commit，非易变分支）
+WeIdentity业务委托/身份授权：
+https://github.com/WeBankBlockchain/WeIdentity/blob/2f8e4b5a7e208790af7e2697b061550c91560e98/src/main/java/com/webank/weid/service/impl/WeIdServiceImpl.java#L414-L529
+凭证模板、原文和签发者文档验证：
+https://github.com/WeBankBlockchain/WeIdentity/blob/2f8e4b5a7e208790af7e2697b061550c91560e98/src/main/java/com/webank/weid/service/impl/CredentialPojoServiceImpl.java#L493-L625
+从身份文档authentication选择公钥与methodId：
+https://github.com/WeBankBlockchain/WeIdentity/blob/2f8e4b5a7e208790af7e2697b061550c91560e98/src/main/java/com/webank/weid/util/DataToolUtils.java#L797-L832
+出示凭证挑战nonce：
+https://github.com/WeBankBlockchain/WeIdentity/blob/2f8e4b5a7e208790af7e2697b061550c91560e98/src/main/java/com/webank/weid/service/impl/CredentialPojoServiceImpl.java#L1524-L1579
+实际执行WeIdentity签名测试：
+https://github.com/WeBankBlockchain/WeIdentity/blob/811c17706884e3496b00e78e349844cd3905e3d9/src/test/java/com/webank/weid/util/TestSignatureUtils.java
+实际执行FISCO签名/密钥测试：
+https://github.com/FISCO-BCOS/java-sdk/blob/78b4588f0eeac4a7128a36877ae8e94f14fa86ba/src/test/java/org/fisco/bcos/sdk/v3/test/crypto/SignatureTest.java
+
+交付文件
+- evidence.json：结构化版本、环境、每轮结果、适配说明、源码SHA256和逐字节未修改验证。
+- fisco-upstream-ascii-tests.log：31/31最终通过日志。
+- fisco-offline-harness/target-ascii/surefire-reports：FISCO JUnit XML。
+- weidentity-upstream-release-dependency-tests.log：7/7最终通过日志。
+- weidentity-offline-harness/target/surefire-reports：WeIdentity JUnit XML。
+- fisco-event-cursor-api.txt：精确SDK方法签名、事件解码与数据库游标规则；API为源码验证，联网回补应由项目集成测试另行验证。
+- reproduce.sh：重跑已验证的原始测试；不修改上游源码或连接旧链。
+
+最终通过命令的完整路径与原始失败命令均在evidence.json；所有缓存/源代码/报告均位于identity验证目录，另有获准的ASCII软链接。

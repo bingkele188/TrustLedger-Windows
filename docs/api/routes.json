@@ -1,0 +1,254 @@
+[
+  {
+    "method": "GET",
+    "path": "/api/csrf",
+    "controller": "SessionController",
+    "source": "src/main/java/cn/trustledger/iam/api/SessionController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/session",
+    "controller": "SessionController",
+    "source": "src/main/java/cn/trustledger/iam/api/SessionController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/setup",
+    "controller": "SessionController",
+    "source": "src/main/java/cn/trustledger/iam/api/SessionController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/login",
+    "controller": "SessionController",
+    "source": "src/main/java/cn/trustledger/iam/api/SessionController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/users",
+    "controller": "SessionController",
+    "source": "src/main/java/cn/trustledger/iam/api/SessionController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/users",
+    "controller": "SessionController",
+    "source": "src/main/java/cn/trustledger/iam/api/SessionController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/organizations",
+    "controller": "SessionController",
+    "source": "src/main/java/cn/trustledger/iam/api/SessionController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/organizations",
+    "controller": "SessionController",
+    "source": "src/main/java/cn/trustledger/iam/api/SessionController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/identities",
+    "controller": "IdentityController",
+    "source": "src/main/java/cn/trustledger/identity/api/IdentityController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/identities/resolve",
+    "controller": "IdentityController",
+    "source": "src/main/java/cn/trustledger/identity/api/IdentityController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/identities/{id}",
+    "controller": "IdentityController",
+    "source": "src/main/java/cn/trustledger/identity/api/IdentityController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/identities/{id}/document",
+    "controller": "IdentityController",
+    "source": "src/main/java/cn/trustledger/identity/api/IdentityController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/identities/{id}/rotate",
+    "controller": "IdentityController",
+    "source": "src/main/java/cn/trustledger/identity/api/IdentityController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/identities/{id}/deactivate",
+    "controller": "IdentityController",
+    "source": "src/main/java/cn/trustledger/identity/api/IdentityController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/overview",
+    "controller": "PlatformController",
+    "source": "src/main/java/cn/trustledger/platform/api/PlatformController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/platform",
+    "controller": "PlatformController",
+    "source": "src/main/java/cn/trustledger/platform/api/PlatformController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/jobs/{id}/retry",
+    "controller": "PlatformController",
+    "source": "src/main/java/cn/trustledger/platform/api/PlatformController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/commands/{id}/reconcile",
+    "controller": "PlatformController",
+    "source": "src/main/java/cn/trustledger/platform/api/PlatformController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/events/replay",
+    "controller": "PlatformController",
+    "source": "src/main/java/cn/trustledger/platform/api/PlatformController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/publications",
+    "controller": "PublicationController",
+    "source": "src/main/java/cn/trustledger/publication/api/PublicationController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/analyses/{id}/publish",
+    "controller": "PublicationController",
+    "source": "src/main/java/cn/trustledger/publication/api/PublicationController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/publications/{id}/revoke",
+    "controller": "PublicationController",
+    "source": "src/main/java/cn/trustledger/publication/api/PublicationController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/publications/{id}/verify",
+    "controller": "PublicationController",
+    "source": "src/main/java/cn/trustledger/publication/api/PublicationController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/publications/{id}/verify",
+    "controller": "PublicationController",
+    "source": "src/main/java/cn/trustledger/publication/api/PublicationController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/publications/{id}/evidence.zip",
+    "controller": "PublicationController",
+    "source": "src/main/java/cn/trustledger/publication/api/PublicationController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/analyses",
+    "controller": "ScanController",
+    "source": "src/main/java/cn/trustledger/scan/api/ScanController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/analyses/{id}",
+    "controller": "ScanController",
+    "source": "src/main/java/cn/trustledger/scan/api/ScanController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/versions/{id}/analyze",
+    "controller": "ScanController",
+    "source": "src/main/java/cn/trustledger/scan/api/ScanController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/analyses/{id}/review",
+    "controller": "ScanController",
+    "source": "src/main/java/cn/trustledger/scan/api/ScanController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/analyses/{id}/files/{type}",
+    "controller": "ScanController",
+    "source": "src/main/java/cn/trustledger/scan/api/ScanController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/software",
+    "controller": "SoftwareController",
+    "source": "src/main/java/cn/trustledger/software/api/SoftwareController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/software",
+    "controller": "SoftwareController",
+    "source": "src/main/java/cn/trustledger/software/api/SoftwareController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/software/{id}",
+    "controller": "SoftwareController",
+    "source": "src/main/java/cn/trustledger/software/api/SoftwareController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/software/{id}/versions",
+    "controller": "SoftwareController",
+    "source": "src/main/java/cn/trustledger/software/api/SoftwareController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/vulnerabilities/status",
+    "controller": "VulnerabilityController",
+    "source": "src/main/java/cn/trustledger/vulnerability/api/VulnerabilityController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/vulnerabilities",
+    "controller": "VulnerabilityController",
+    "source": "src/main/java/cn/trustledger/vulnerability/api/VulnerabilityController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/vulnerabilities/detail",
+    "controller": "VulnerabilityController",
+    "source": "src/main/java/cn/trustledger/vulnerability/api/VulnerabilityController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/vulnerabilities/sync",
+    "controller": "VulnerabilityController",
+    "source": "src/main/java/cn/trustledger/vulnerability/api/VulnerabilityController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/logout",
+    "controller": "SecurityConfiguration",
+    "source": "src/main/java/cn/trustledger/iam/adapter/web/SecurityConfiguration.java"
+  },
+  {
+    "method": "GET",
+    "path": "/api/identities/resolve-representation",
+    "controller": "IdentityController",
+    "source": "src/main/java/cn/trustledger/identity/api/IdentityController.java"
+  },
+  {
+    "method": "POST",
+    "path": "/api/identities/{id}/proof",
+    "controller": "IdentityController",
+    "source": "src/main/java/cn/trustledger/identity/api/IdentityController.java"
+  },
+  {
+    "method": "GET",
+    "path": "/1.0/identifiers/{did}",
+    "controller": "DidResolutionController",
+    "source": "src/main/java/cn/trustledger/identity/api/DidResolutionController.java"
+  }
+]

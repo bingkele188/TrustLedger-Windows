@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-11-23T11:20:13.807948+00:00",
+  "previousJarSha256": "e1f5a4ce3500f8be015360c005d114da70e58230423c8fbb52ea8176f708eb43",
+  "jarSha256": "e72bbad210be15fbb0bf82abe5d857ba023c9ea998d8bebc61cbba0955b086f0",
+  "comparisonJarSha256": "2d9988183d8c9fedbec23b0b81e5d1964db25bc2b199e4486d23af4541499c0b",
+  "comparedToPerformanceJar": true,
+  "backendAndLibrariesUnchanged": true,
+  "comparedEntries": 171,
+  "frontendBuild": "PASS",
+  "scope": "Login title spacing, staggered cards, decorative bead connectors and responsive footer; backend tests not rerun."
+}

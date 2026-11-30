@@ -1,0 +1,39 @@
+{
+  "identity": "PASS",
+  "standaloneSbom": {
+    "components": 2,
+    "seconds": 1.482,
+    "officialSchemas": "PASS",
+    "output": "runtime/cli-sbom-output"
+  },
+  "scan": {
+    "result": "PASS",
+    "run": "83ca7986-fc6d-4e0a-8bef-ccc94fa4bd4d",
+    "components": 4,
+    "summary": {
+      "spdx": "721115515d49168e0490fc3026bf8b03bd24bf90c7cb002f7557a75c693bf1b8",
+      "runId": "83ca7986-fc6d-4e0a-8bef-ccc94fa4bd4d",
+      "report": "debe09961d27fd2c704a050137dc755af9c74c2cd5438af25469f6f57d69ea36",
+      "artifact": "130e0a3f7b16b549823fb470fd0c46d46a3493dff33600e99e3f1db6e48f62a5",
+      "snapshot": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+      "collector": "Syft/Grype",
+      "cyclonedx": "abeaaa96463671e4e1386c7dd8037cf5306891c02dd18e17335923643d7f9818",
+      "sbomMillis": 157,
+      "scanMillis": 2889,
+      "syftVersion": "",
+      "grypeVersion": "0.122.1",
+      "schemaMillis": 196,
+      "parserVersion": "trustledger-cdx-1",
+      "snapshotBuilt": "2026-11-20T06:21:00Z",
+      "dependencyPolicy": "Only declared document references; no inferred edges",
+      "schemaValidation": "Official bundled SPDX 2.3 and CycloneDX 1.7 schemas; format assertions enabled"
+    }
+  },
+  "report": "PASS",
+  "logout": "PASS",
+  "memory": {
+    "samples": 66,
+    "peakAggregateRssMiB": 584.0,
+    "method": "Sum of RSS for owned MySQL, backend, five nodes and their child tools sampled every 0.1s during this CLI analysis. Shared pages may be counted more than once; this is not an exhaustive all-workload peak."
+  }
+}

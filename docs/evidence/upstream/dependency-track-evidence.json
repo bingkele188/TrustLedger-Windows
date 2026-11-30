@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "project": "Dependency-Track upstream source verification",
+  "created_at": "2026-11-22T22:11:18.519244+08:00",
+  "repository": "https://github.com/DependencyTrack/dependency-track",
+  "commit": "a718bacae173dc68bf84f24ab88722e1a34652aa",
+  "commit_date": "2026-11-21T22:58:17+01:00",
+  "version": "5.3.0-SNAPSHOT",
+  "license": {
+    "spdx": "Apache-2.0",
+    "path": "upstream/LICENSE.txt",
+    "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/LICENSE.txt",
+    "source_files_copyright": "OWASP Foundation"
+  },
+  "environment": {
+    "os": "macOS 26.6.2 (25G83)",
+    "architecture": "aarch64",
+    "java": "OpenJDK 26.0.1, Oracle Corporation",
+    "java_home": "/Users/zky/Library/Java/JavaVirtualMachines/openjdk-26.0.1/Contents/Home",
+    "compiler_release": 25,
+    "maven": "3.9.9",
+    "maven_executable": "/Applications/IntelliJ IDEA CE.app/Contents/plugins/maven/lib/maven3/bin/mvn",
+    "dependency_repository": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/dependency-track/m2"
+  },
+  "source_integrity": {
+    "git_status_porcelain": "",
+    "upstream_sources_modified": false,
+    "test_sources_modified": false
+  },
+  "runs": [
+    {
+      "suite": "org.dependencytrack.filestorage.local.LocalFileStorageTest",
+      "module": "file-storage/provider-local",
+      "command": "JAVA_HOME='/Users/zky/Library/Java/JavaVirtualMachines/openjdk-26.0.1/Contents/Home' '/Applications/IntelliJ IDEA CE.app/Contents/plugins/maven/lib/maven3/bin/mvn' -T1 -Dmaven.repo.local='/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/dependency-track/m2' -pl file-storage/provider-local -am test -Dtest=LocalFileStorageTest -Dsurefire.failIfNoSpecifiedTests=false -Dspotless.check.skip=true -Djacoco.skip=true > '../upstream-test.log' 2>&1",
+      "cwd": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/dependency-track/upstream",
+      "exit_code": 0,
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.852,
+      "log": "upstream-test.log",
+      "report": "test-results/TEST-org.dependencytrack.filestorage.local.LocalFileStorageTest.xml",
+      "case_names": [
+        "shouldNotDeleteBaseDirOnDelete",
+        "deleteShouldThrowWhenFileLocationHasInvalidScheme",
+        "shouldStoreGetAndDeleteFile",
+        "getShouldThrowWhenFileNameAttemptsTraversal",
+        "storeShouldThrowWhenFileHasInvalidName",
+        "storeShouldThrowWhenFileNameAttemptsTraversal",
+        "storeShouldOverwriteExistingFile",
+        "shouldUseForwardSlashesInLocationOnWindowsFilesystem",
+        "deleteShouldReturnFalseWhenFileDoesNotExist",
+        "shouldHaveNameLocal",
+        "getShouldThrowWhenFileDoesNotExist",
+        "shouldNotDeleteNonEmptyParentDirectoryOnDelete",
+        "shouldHandleConcurrentStoreAndDelete",
+        "getShouldThrowWhenFileLocationHasInvalidScheme",
+        "shouldDeleteEmptyParentDirectoriesOnDelete"
+      ],
+      "log_sha256": "82d005210b542f837c938d4adc2b57518d005e2808eed7e942c7c044b69f22a1",
+      "report_sha256": "d0b100b566bd74f5242a75ea05d0d76a425d2af792d33c2239bd28bed51500ae"
+    },
+    {
+      "suite": "org.dependencytrack.dex.api.RetryPolicyTest",
+      "module": "dex/api",
+      "command": "JAVA_HOME='/Users/zky/Library/Java/JavaVirtualMachines/openjdk-26.0.1/Contents/Home' '/Applications/IntelliJ IDEA CE.app/Contents/plugins/maven/lib/maven3/bin/mvn' -T1 -Dmaven.repo.local='/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/dependency-track/m2' -pl dex/api -am test -Dtest=RetryPolicyTest -Dsurefire.failIfNoSpecifiedTests=false -Dspotless.check.skip=true -Djacoco.skip=true > '../retry-policy-test.log' 2>&1",
+      "cwd": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/dependency-track/upstream",
+      "exit_code": 0,
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.453,
+      "log": "retry-policy-test.log",
+      "report": "test-results/TEST-org.dependencytrack.dex.api.RetryPolicyTest.xml",
+      "case_names": [
+        "shouldThrowWhenInitialDelayIsNotPositive(int)[1]",
+        "shouldThrowWhenInitialDelayIsNotPositive(int)[2]",
+        "shouldThrowWhenMaxAttemptsIsNotPositive(int)[1]",
+        "shouldThrowWhenMaxAttemptsIsNotPositive(int)[2]",
+        "shouldThrowWhenInitialDelayIsNull",
+        "shouldThrowWhenMaxDelayIsNotPositive(int)[1]",
+        "shouldThrowWhenMaxDelayIsNotPositive(int)[2]",
+        "shouldThrowWhenMultiplierIsNotPositive(double)[1]",
+        "shouldThrowWhenMultiplierIsNotPositive(double)[2]",
+        "shouldThrowWhenRandomizationFactorIsNotPositive(double)[1]",
+        "shouldThrowWhenRandomizationFactorIsNotPositive(double)[2]",
+        "shouldThrowWhenMaxDelayIsNull",
+        "shouldHaveExpectedDefaultPolicy"
+      ],
+      "log_sha256": "d18ed347c151c3fa571d4a6ff80f000834b7e59ac61ba19d759e987b903fd9fd",
+      "report_sha256": "115e43a865214356f746e0a0abfda3d31a0412a5604ce73d37bbc9b6edefa77f"
+    }
+  ],
+  "summary": {
+    "tests": 28,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "sources": [
+    {
+      "path": "file-storage/api/src/main/java/org/dependencytrack/filestorage/api/FileStorage.java",
+      "lines": [
+        34,
+        105
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/file-storage/api/src/main/java/org/dependencytrack/filestorage/api/FileStorage.java#L34-L105",
+      "finding": "FileStorage boundary and metadata; stream-based store/get/delete.",
+      "sha256": "00f52779242da589b6da1fa4f40b8a3ad1ca6d29bde6642762636d1759de1210"
+    },
+    {
+      "path": "file-storage/provider-local/src/main/java/org/dependencytrack/filestorage/local/LocalFileStorage.java",
+      "lines": [
+        70,
+        117
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/file-storage/provider-local/src/main/java/org/dependencytrack/filestorage/local/LocalFileStorage.java#L70-L117",
+      "finding": "Stored SHA-256 covers Zstd-compressed bytes; get only decompresses in this method.",
+      "sha256": "8e699f173c16fb7ad42141ceb951611bfcf7505c0bb4c9ee5ab1ff580f1ce182"
+    },
+    {
+      "path": "file-storage/provider-local/src/main/java/org/dependencytrack/filestorage/local/LocalFileStorage.java",
+      "lines": [
+        133,
+        211
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/file-storage/provider-local/src/main/java/org/dependencytrack/filestorage/local/LocalFileStorage.java#L133-L211",
+      "finding": "Directory-race backoff, interrupt handling, path/URI containment checks.",
+      "sha256": "8e699f173c16fb7ad42141ceb951611bfcf7505c0bb4c9ee5ab1ff580f1ce182"
+    },
+    {
+      "path": "file-storage/provider-local/src/test/java/org/dependencytrack/filestorage/local/LocalFileStorageTest.java",
+      "lines": [
+        53,
+        266
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/file-storage/provider-local/src/test/java/org/dependencytrack/filestorage/local/LocalFileStorageTest.java#L53-L266",
+      "finding": "Upstream tests executed unchanged; same-name overwrite is expected behavior.",
+      "sha256": "17b44c6a4aabd50e1301e17268e5b422c28185d742e51e2f218ca710d29c0b38"
+    },
+    {
+      "path": "dex/engine/src/main/java/org/dependencytrack/dex/engine/persistence/ActivityDao.java",
+      "lines": [
+        222,
+        312
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/dex/engine/src/main/java/org/dependencytrack/dex/engine/persistence/ActivityDao.java#L222-L312",
+      "finding": "Task claim with skip locked, lock expiry and monotonically increasing lock_version; retry CAS.",
+      "sha256": "f2eacde1ebfd6b8e3aa8115f1f9e6a45b3de1f75ec15228464e615a424675b22"
+    },
+    {
+      "path": "dex/engine/src/main/java/org/dependencytrack/dex/engine/ActivityTaskWorker.java",
+      "lines": [
+        133,
+        181
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/dex/engine/src/main/java/org/dependencytrack/dex/engine/ActivityTaskWorker.java#L133-L181",
+      "finding": "Heartbeat, execution timeout, lost-lock cancellation and completion event.",
+      "sha256": "9ac4085e724378a614dc22d6a745ac65b5d7db201a4f44a5cae87dff496e78b9"
+    },
+    {
+      "path": "dex/engine/src/main/java/org/dependencytrack/dex/engine/ActivityTaskWorker.java",
+      "lines": [
+        221,
+        258
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/dex/engine/src/main/java/org/dependencytrack/dex/engine/ActivityTaskWorker.java#L221-L258",
+      "finding": "Terminal errors and attempt cap; retry-after bounded by maxDelay; exponential randomized backoff.",
+      "sha256": "9ac4085e724378a614dc22d6a745ac65b5d7db201a4f44a5cae87dff496e78b9"
+    },
+    {
+      "path": "dex/api/src/test/java/org/dependencytrack/dex/api/RetryPolicyTest.java",
+      "lines": [
+        30,
+        87
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/dex/api/src/test/java/org/dependencytrack/dex/api/RetryPolicyTest.java#L30-L87",
+      "finding": "Upstream RetryPolicyTest executed unchanged: defaults and invalid configuration.",
+      "sha256": "9232ae151d66282af7ed08a65e91d072f4a76a408af690560f1cee5b3072569b"
+    },
+    {
+      "path": "api/README.md",
+      "lines": [
+        1,
+        56
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/api/README.md#L1-L56",
+      "finding": "OpenAPI as API v2 source of truth; generated JAX-RS interfaces and DTOs.",
+      "sha256": "e1b3d136bd1591cd80db7b66ce0657f21f083b335c669efbb7fa07973b2f7055"
+    },
+    {
+      "path": "api/src/main/openapi/shared/schemas/problem-details.yaml",
+      "lines": [
+        17,
+        52
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/api/src/main/openapi/shared/schemas/problem-details.yaml#L17-L52",
+      "finding": "RFC 9457 problem details schema.",
+      "sha256": "95acff230da494aae05601340704500b73d5e6e314af194cb002a548c1b28cfb"
+    },
+    {
+      "path": "api/src/main/openapi/resources/internal/workflows/workflow-run.yaml",
+      "lines": [
+        17,
+        50
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/api/src/main/openapi/resources/internal/workflows/workflow-run.yaml#L17-L50",
+      "finding": "Workflow API permission and HTTP response contract.",
+      "sha256": "0e15e7d6f1877dcfb4d89414cd4a129dba130422cf92017b3230e02d163fa217"
+    },
+    {
+      "path": "apiserver/src/main/java/org/dependencytrack/resources/v2/WorkflowsResource.java",
+      "lines": [
+        111,
+        205
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/apiserver/src/main/java/org/dependencytrack/resources/v2/WorkflowsResource.java#L111-L205",
+      "finding": "Thin resource layer calls DexEngine and maps paginated read models.",
+      "sha256": "565be02741326f515bbbb7a8c2df85eeee4e148d95f00e17301e8c622c401c63"
+    },
+    {
+      "path": "apiserver/src/main/java/org/dependencytrack/resources/v2/exception/ProblemDetailsExceptionMapper.java",
+      "lines": [
+        29,
+        42
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/apiserver/src/main/java/org/dependencytrack/resources/v2/exception/ProblemDetailsExceptionMapper.java#L29-L42",
+      "finding": "Uniform application/problem+json error response.",
+      "sha256": "c5cc3da758fb69a4e09582083dc9845dd7c1bb4cc9d40c19c55862a61e766763"
+    },
+    {
+      "path": "apiserver/src/main/java/org/dependencytrack/resources/v2/exception/LoggingProblemDetailsExceptionMapper.java",
+      "lines": [
+        30,
+        54
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/apiserver/src/main/java/org/dependencytrack/resources/v2/exception/LoggingProblemDetailsExceptionMapper.java#L30-L54",
+      "finding": "Internal exception logged; generic client detail avoids raw stack trace.",
+      "sha256": "705c4b94983985e33f97279f085546661cc0e2e68bb1872069b18ce7ff3ac9f6"
+    },
+    {
+      "path": "apiserver/src/main/java/org/dependencytrack/resources/v2/exception/NoSuchElementExceptionMapper.java",
+      "lines": [
+        30,
+        41
+      ],
+      "url": "https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/apiserver/src/main/java/org/dependencytrack/resources/v2/exception/NoSuchElementExceptionMapper.java#L30-L41",
+      "finding": "Explicit 404 mapping.",
+      "sha256": "c4fe474ca8d00219dfa993e7714ebd55620cffedb4e7eb6fea216878c9e1adc0"
+    }
+  ],
+  "adaptations": [
+    {
+      "area": "ArtifactStore",
+      "borrow": "Separate file storage interface, metadata and local provider; stream I/O and contained paths.",
+      "change_for_TrustLedger": "Use immutable content-addressed artifacts keyed by original-byte SHA-256; preserve upload name separately; verify original bytes before evidence signing/anchoring and on verification read. Do not reuse same-name overwrite semantics or compressed-byte digest as upload digest."
+    },
+    {
+      "area": "PersistentTaskWorker",
+      "borrow": "Persist job state; bounded retries; lease expiry; heartbeat; lock version fencing.",
+      "change_for_TrustLedger": "Use MySQL transaction/conditional update for task claim and completion; check lease owner plus version for every transition; reconstruct pending tasks on restart. Do not paste PostgreSQL-specific unnest/advisory lock SQL into MySQL."
+    },
+    {
+      "area": "API and application boundary",
+      "borrow": "Contract-first API; thin resource/controller; pagination read models; RFC 9457 errors.",
+      "change_for_TrustLedger": "Define our own OpenAPI DTOs, Controller -> ApplicationService -> Repository/ArtifactStore/Scanner/ChainGateway boundaries; use one documented error format with trace ID. Preserve existing usable UI semantics."
+    },
+    {
+      "area": "Failure handling",
+      "borrow": "Retry terminal-vs-transient separation, capped exponential backoff, execution timeout and stale execution abandonment.",
+      "change_for_TrustLedger": "Invalid artifact and authorization failures terminal; transient scanner/chain connection errors retryable; timed-out on-chain submission must query receipt by known transaction hash/command ID before resubmitting."
+    }
+  ],
+  "limits": [
+    "Only the exact upstream LocalFileStorageTest and RetryPolicyTest were executed; the full Dependency-Track platform was not started.",
+    "Dex engine database claims/heartbeats and REST resources were source-reviewed, not integration-tested here.",
+    "No Docker or PostgreSQL service was required; no full-platform performance/security claim.",
+    "Spotless formatting check and JaCoCo coverage were explicitly skipped; compilation and selected tests ran.",
+    "Maven dependency/native-access warnings occurred but both test commands returned 0.",
+    "The locked main commit is a 5.3.0-SNAPSHOT development snapshot, not a tagged stable release.",
+    "No upstream application implementation code was copied into TrustLedger by this research subtask."
+  ]
+}

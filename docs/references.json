@@ -1,0 +1,82 @@
+[
+  [
+    "R1",
+    "第十六届中国大学生服务外包创新创业大赛官方赛题材料",
+    "https://www.fwwb.org.cn/news/show/534"
+  ],
+  [
+    "R2",
+    "上海工程技术大学公开参赛通知与设计说明书模板",
+    "https://www.sues.edu.cn/79/af/c271a293295/page.htm"
+  ],
+  [
+    "R3",
+    "Dependency-Track 实测源码提交",
+    "https://github.com/DependencyTrack/dependency-track/tree/a718bacae173dc68bf84f24ab88722e1a34652aa"
+  ],
+  [
+    "R4",
+    "GUAC 实测源码提交",
+    "https://github.com/guacsec/guac/tree/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f"
+  ],
+  [
+    "R5",
+    "FISCO BCOS Java SDK 3.7.0 源码",
+    "https://github.com/FISCO-BCOS/java-sdk/tree/78b4588f0eeac4a7128a36877ae8e94f14fa86ba"
+  ],
+  [
+    "R6",
+    "WeIdentity 实测发布分支源码",
+    "https://github.com/WeBankBlockchain/WeIdentity/tree/811c17706884e3496b00e78e349844cd3905e3d9"
+  ],
+  [
+    "R7",
+    "W3C DID Core",
+    "https://www.w3.org/TR/did/"
+  ],
+  [
+    "R8",
+    "Syft 1.57.2",
+    "https://github.com/anchore/syft/tree/v1.57.2"
+  ],
+  [
+    "R9",
+    "Grype 0.122.1",
+    "https://github.com/anchore/grype/tree/v0.122.1"
+  ],
+  [
+    "R10",
+    "Awesome DESIGN.md",
+    "https://github.com/VoltAgent/awesome-design-md"
+  ],
+  [
+    "R11",
+    "CycloneDX 1.7 官方 Schema",
+    "https://github.com/CycloneDX/specification/tree/4b3f59453366e27c8073fd24e98bf21ef8892c8e/schema"
+  ],
+  [
+    "R12",
+    "SPDX 2.3 官方 Schema",
+    "https://github.com/spdx/spdx-spec/blob/v2.3/schemas/spdx-schema.json"
+  ],
+  [
+    "R13",
+    "NetworkNT JSON Schema Validator 1.5.9",
+    "https://github.com/networknt/json-schema-validator/tree/1.5.9"
+  ],
+  [
+    "R14",
+    "Hyperledger Fabric native nano-bash sample",
+    "https://github.com/hyperledger/fabric-samples/tree/main/test-network-nano-bash"
+  ],
+  [
+    "R15",
+    "Fabric Go Gateway sample",
+    "https://github.com/hyperledger/fabric-samples/tree/main/asset-transfer-basic/application-gateway-go"
+  ],
+  [
+    "R16",
+    "W3C DID Core",
+    "https://www.w3.org/TR/did/"
+  ]
+]

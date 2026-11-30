@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-22T16:35:46.813008+00:00",
+  "result": "PASS",
+  "versions": {
+    "vue": "3.5.46",
+    "echarts": "6.1.0",
+    "vite": "7.3.8"
+  },
+  "checks": [
+    "Full reload and fresh administrator login",
+    "Overview statistics and ECharts chart rendered",
+    "Five nodes shown reachable, height 467",
+    "Original node-sample.zip verified with all eight checks passing",
+    "No browser console error recorded"
+  ],
+  "publicationId": "7b66c7a9-492f-4be7-97a1-8283e352db4b",
+  "screenshots": [
+    "docs/screenshots/交付总览.jpg",
+    "docs/screenshots/交付文件核验.jpg"
+  ]
+}

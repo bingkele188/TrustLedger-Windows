@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "status": "verified",
+  "scope": "Real upstream source inspection and native unit-test/fixture execution; no application code modified.",
+  "repository": "https://github.com/guacsec/guac",
+  "commit": "af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f",
+  "commit_date": "2026-11-17T15:48:43Z",
+  "checkout_path": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/upstream",
+  "platform": {
+    "os": "26.6.2",
+    "arch": "arm64"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "url": "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/LICENSE",
+    "evidence": "Repository LICENSE and source headers; do not confuse website footer license with code license."
+  },
+  "toolchain": {
+    "url": "https://go.dev/dl/go1.27.4.darwin-arm64.tar.gz",
+    "sha256": "91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4",
+    "expected_sha256": "91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4",
+    "checksum_source": "https://go.dev/dl/?mode=json",
+    "verified": true
+  },
+  "run": {
+    "repository": "https://github.com/guacsec/guac",
+    "commit": "af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f",
+    "commit_date": "2026-11-17T15:48:43Z",
+    "go_version": "go version go1.27.4 darwin/arm64",
+    "test_source": "unmodified upstream tests",
+    "started_at": "2026-11-22T14:08:55.317291+00:00",
+    "environment_overrides": {
+      "GOPATH": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/gopath",
+      "GOCACHE": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/gocache",
+      "GOMODCACHE": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/gomodcache",
+      "GOTMPDIR": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/tmp",
+      "TEST_TELEMETRY_DIR": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/telemetry",
+      "GOTOOLCHAIN": "local",
+      "GOENV": "off",
+      "GOMAXPROCS": "2",
+      "GOFLAGS": "-mod=readonly"
+    },
+    "command": [
+      "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/go/bin/go",
+      "test",
+      "-json",
+      "-count=1",
+      "-p",
+      "2",
+      "./pkg/assembler/helpers",
+      "./pkg/ingestor/parser/spdx",
+      "./pkg/ingestor/parser/cyclonedx"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 63.672,
+    "finished_at": "2026-11-22T14:09:58.990587+00:00",
+    "working_tree_status": "",
+    "test_counts": {
+      "pass": 287,
+      "fail": 0,
+      "skip": 0
+    },
+    "top_level_test_counts": {
+      "pass": 21,
+      "fail": 0,
+      "skip": 0
+    },
+    "packages": [
+      {
+        "Package": "github.com/guacsec/guac/pkg/assembler/helpers",
+        "Action": "pass",
+        "Elapsed": 0.93
+      },
+      {
+        "Package": "github.com/guacsec/guac/pkg/ingestor/parser/spdx",
+        "Action": "pass",
+        "Elapsed": 0.796
+      },
+      {
+        "Package": "github.com/guacsec/guac/pkg/ingestor/parser/cyclonedx",
+        "Action": "pass",
+        "Elapsed": 0.85
+      }
+    ]
+  },
+  "results_by_package": {
+    "github.com/guacsec/guac/pkg/assembler/helpers": {
+      "test_events_including_subtests": {
+        "pass": 220
+      },
+      "top_level_test_count": 17,
+      "top_level_tests": [
+        "TestArtifactKey",
+        "TestLicenseKey",
+        "TestUpdatePurlForNamespaces",
+        "Test_guacPkgId",
+        "TestPurlConvert",
+        "TestPurlConvertUnhandledTypes",
+        "TestPkgInputSpecToPurl",
+        "TestAllPkgTreeToPurl",
+        "TestPkgToPurl",
+        "TestGuacPkgPurl",
+        "TestGuacFilePurl",
+        "TestConcatenateSourceInput",
+        "TestSourceToSourceInput",
+        "TestGuacSrcIdToSourceInput",
+        "TestVcsUriToSrc",
+        "TestVulnInputToVURI",
+        "TestCreateVulnInput"
+      ]
+    },
+    "github.com/guacsec/guac/pkg/ingestor/parser/cyclonedx": {
+      "test_events_including_subtests": {
+        "pass": 46
+      },
+      "top_level_test_count": 3,
+      "top_level_tests": [
+        "Test_cyclonedxParser",
+        "Test_cyclonedxParser_addRootPackage",
+        "Test_cyclonedxParser_getComponentPackages"
+      ]
+    },
+    "github.com/guacsec/guac/pkg/ingestor/parser/spdx": {
+      "test_events_including_subtests": {
+        "pass": 21
+      },
+      "top_level_test_count": 1,
+      "top_level_tests": [
+        "Test_spdxParser"
+      ]
+    }
+  },
+  "source_references": [
+    {
+      "id": "purl",
+      "path": "pkg/assembler/helpers/purl.go",
+      "lines": [
+        35,
+        70,
+        100,
+        153
+      ],
+      "observed": "PURL is parsed with packageurl-go; identity retains type, namespace, name, version, qualifiers and subpath. Qualifier keys are sorted for serialization. OCI/Docker have explicit ecosystem mapping rules.",
+      "suggested_application": "Use a tested Java PURL library and a canonical_purl column. Store document-local BOMRef/SPDXID separately. Do not lowercase every PURL segment or merge by package name alone.",
+      "url": "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl.go",
+      "permanent_line_links": [
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl.go#L35",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl.go#L70",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl.go#L100",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl.go#L153"
+      ]
+    },
+    {
+      "id": "spdx",
+      "path": "pkg/ingestor/parser/spdx/parse_spdx.go",
+      "lines": [
+        69,
+        85,
+        124,
+        151,
+        262,
+        456
+      ],
+      "observed": "Parser resets all per-document maps; requires creation information and a valid timestamp; maps SPDXID to one or more package identities; resolves DESCRIBES/DESCRIBED_BY roots and relationship directions; tracks heuristic roots; GetIdentities returns nil.",
+      "suggested_application": "Make parsing stateless per upload and preserve document IDs. Validate references and retain warnings. A successful parse is not identity or signature verification.",
+      "url": "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/spdx/parse_spdx.go",
+      "permanent_line_links": [
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/spdx/parse_spdx.go#L69",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/spdx/parse_spdx.go#L85",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/spdx/parse_spdx.go#L124",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/spdx/parse_spdx.go#L151",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/spdx/parse_spdx.go#L262",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/spdx/parse_spdx.go#L456"
+      ]
+    },
+    {
+      "id": "cyclonedx",
+      "path": "pkg/ingestor/parser/cyclonedx/parser_cyclonedx.go",
+      "lines": [
+        87,
+        100,
+        123,
+        127,
+        217,
+        351,
+        386,
+        449,
+        549
+      ],
+      "observed": "BOMRef indexes components and artifact checksums; nested components are traversed; JSON/XML decoding precedes graph predicates; fallback dependency edges carry a heuristic justification; vulnerability observations are distinct predicates.",
+      "suggested_application": "Keep normalized components, declared dependency edges and findings in separate tables keyed by analysis_run_id. Mark inferred edges and unsupported document features explicitly.",
+      "url": "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx.go",
+      "permanent_line_links": [
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx.go#L87",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx.go#L100",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx.go#L123",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx.go#L127",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx.go#L217",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx.go#L351",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx.go#L386",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx.go#L449",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx.go#L549"
+      ]
+    },
+    {
+      "id": "parser-interface",
+      "path": "pkg/ingestor/parser/common/types.go",
+      "lines": [
+        25
+      ],
+      "observed": "DocumentParser separates Parse, GetPredicates, GetIdentities and GetIdentifiers.",
+      "suggested_application": "Define SbomParser adapters with a shared ParsedSbom result. Separate external tool execution, parsing, persistence and blockchain transaction submission.",
+      "url": "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/common/types.go",
+      "permanent_line_links": [
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/common/types.go#L25"
+      ]
+    },
+    {
+      "id": "raw-sbom-hash",
+      "path": "pkg/ingestor/parser/common/helpers.go",
+      "lines": [
+        96,
+        108
+      ],
+      "observed": "createTopLevelHasSBOM computes SHA-256 over the original document bytes and records URI, digest, download location and known-since timestamp.",
+      "suggested_application": "Store original SBOM/report bytes with a SHA-256 and an immutable blob reference. A UI-rendered or reserialized JSON hash must not silently replace the uploaded document hash.",
+      "url": "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/common/helpers.go",
+      "permanent_line_links": [
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/common/helpers.go#L96",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/common/helpers.go#L108"
+      ]
+    },
+    {
+      "id": "provenance",
+      "path": "pkg/ingestor/parser/common/graph_builder.go",
+      "lines": [
+        39,
+        61
+      ],
+      "observed": "GraphBuilder obtains predicates then enriches them with labels and Collector, Origin and DocumentRef on the relationships.",
+      "suggested_application": "Record collector/tool/parser version, source, document reference and time for each analysis result. Our implementation decision: bind approval and chain anchoring to one immutable analysis run.",
+      "url": "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/common/graph_builder.go",
+      "permanent_line_links": [
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/common/graph_builder.go#L39",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/common/graph_builder.go#L61"
+      ]
+    },
+    {
+      "id": "document-source",
+      "path": "pkg/handler/processor/processor.go",
+      "lines": [
+        35,
+        105
+      ],
+      "observed": "Document holds document bytes/type/format plus SourceInformation; SourceInformation includes collector, source and blob document reference.",
+      "suggested_application": "Store provenance alongside every result instead of a single global scanner-status field.",
+      "url": "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/handler/processor/processor.go",
+      "permanent_line_links": [
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/handler/processor/processor.go#L35",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/handler/processor/processor.go#L105"
+      ]
+    },
+    {
+      "id": "evidence-ontology",
+      "path": "pkg/assembler/assembler.go",
+      "lines": [
+        31,
+        59,
+        70,
+        86
+      ],
+      "observed": "Typed IngestPredicates distinguish IsDependency, IsOccurrence, HasSBOM, HasSlsa and CertifyVuln. CertifyVuln associates a package with a vulnerability or noVuln and scan metadata.",
+      "suggested_application": "Keep package identity, artifact digest and vulnerability observation distinct. Treat failed scans as failed/unknown, not zero vulnerabilities. Persist scan tool/database provenance.",
+      "url": "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/assembler.go",
+      "permanent_line_links": [
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/assembler.go#L31",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/assembler.go#L59",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/assembler.go#L70",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/assembler.go#L86"
+      ]
+    },
+    {
+      "id": "purl-tests",
+      "path": "pkg/assembler/helpers/purl_test.go",
+      "lines": [
+        32,
+        241,
+        273,
+        444,
+        648,
+        960,
+        989
+      ],
+      "observed": "Actual upstream PURL conversion, unsupported types and serialization tests were executed without changes.",
+      "url": "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl_test.go",
+      "permanent_line_links": [
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl_test.go#L32",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl_test.go#L241",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl_test.go#L273",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl_test.go#L444",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl_test.go#L648",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl_test.go#L960",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/assembler/helpers/purl_test.go#L989"
+      ]
+    },
+    {
+      "id": "spdx-tests",
+      "path": "pkg/ingestor/parser/spdx/parse_spdx_test.go",
+      "lines": [
+        43
+      ],
+      "observed": "Actual upstream table-driven parser tests compare produced predicates with expected structures, including PACKAGE_OF direction and licenses.",
+      "url": "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/spdx/parse_spdx_test.go",
+      "permanent_line_links": [
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/spdx/parse_spdx_test.go#L43"
+      ]
+    },
+    {
+      "id": "cyclonedx-tests",
+      "path": "pkg/ingestor/parser/cyclonedx/parser_cyclonedx_test.go",
+      "lines": [
+        34,
+        257,
+        434
+      ],
+      "observed": "Actual upstream parser/root/nested-component tests executed, including missing dependsOn, hashes, VEX/license data and a CycloneDX 1.7 fixture.",
+      "url": "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx_test.go",
+      "permanent_line_links": [
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx_test.go#L34",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx_test.go#L257",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/pkg/ingestor/parser/cyclonedx/parser_cyclonedx_test.go#L434"
+      ]
+    },
+    {
+      "id": "upstream-fixtures",
+      "path": "internal/testing/testdata/testdata.go",
+      "lines": [
+        47,
+        72,
+        78,
+        102
+      ],
+      "observed": "Upstream embedded fixture files include alpine-small-spdx.json, small-deps-cyclonedx.json, distroless-cyclonedx.json and npm-cyclonedx-dependencies-missing-depends-on.json.",
+      "url": "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/internal/testing/testdata/testdata.go",
+      "permanent_line_links": [
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/internal/testing/testdata/testdata.go#L47",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/internal/testing/testdata/testdata.go#L72",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/internal/testing/testdata/testdata.go#L78",
+        "https://github.com/guacsec/guac/blob/af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f/internal/testing/testdata/testdata.go#L102"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/run-metadata.json",
+      "sha256": "30245b97488dc69ff41c52f65684b341a3606d1010f80f5a1f9a18f91a6d4877",
+      "size_bytes": 2317
+    },
+    {
+      "path": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/go-test.jsonl",
+      "sha256": "0f863fc9f3d0ff89600795994f1516e9d506fbdec5ebd1391098cd5c47f25cc8",
+      "size_bytes": 329995
+    },
+    {
+      "path": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/go-test.stderr.log",
+      "sha256": "0d1c939658f087426b966a087cf00b5246609b9a3c8eeb4910c24ea64e70847f",
+      "size_bytes": 1612
+    },
+    {
+      "path": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/run_upstream_tests.py",
+      "sha256": "be2463c15ceb1654e15baef1b3825e11dab2ea2940667f60e2d4ca6551478a16",
+      "size_bytes": 2630
+    },
+    {
+      "path": "/Users/zky/Documents/Codex/2026-11-20/链证课程项目/工作文件/开源源码验证/guac/go-download.json",
+      "sha256": "4e2e7e835145ff73aab069939b5dbfcab8df8e76980a4be3dd23f2739e744de9",
+      "size_bytes": 303
+    }
+  ],
+  "not_verified": [
+    "GUAC full service deployment, GraphQL server, database, NATS and web UI were not started.",
+    "These tests do not demonstrate the course application implementation or FISCO BCOS integration.",
+    "Passing selected upstream tests does not imply complete support for every SPDX/CycloneDX version or feature.",
+    "Parser output does not authenticate publishers or verify document signatures."
+  ],
+  "provenance_boundary": "Upstream tests and fixtures are unchanged; run_upstream_tests.py only launches and records the real upstream command. Recommendations are our adaptation decisions, not features already implemented in the course app."
+}

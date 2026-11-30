@@ -1,0 +1,101 @@
+{
+  "checkedAt": "2026-11-23T20:37:37.579580+08:00",
+  "command": "JAVA_HOME=/opt/homebrew/opt/openjdk@21 mvn -q package",
+  "scope": "Default unit and architecture checks; opt-in integrations excluded",
+  "totals": {
+    "tests": 91,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "suites": [
+    {
+      "name": "cn.trustledger.ArchitectureTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.943
+    },
+    {
+      "name": "cn.trustledger.DidHttpBindingTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.4
+    },
+    {
+      "name": "cn.trustledger.DidKeysTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.005
+    },
+    {
+      "name": "cn.trustledger.DualBlockchainTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.044
+    },
+    {
+      "name": "cn.trustledger.FiscoRpcTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.408
+    },
+    {
+      "name": "cn.trustledger.IdentityProofTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.64
+    },
+    {
+      "name": "cn.trustledger.IdentityResolutionTest",
+      "tests": 31,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.033
+    },
+    {
+      "name": "cn.trustledger.OperationPayloadTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.002
+    },
+    {
+      "name": "cn.trustledger.SbomAndZipTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.013
+    },
+    {
+      "name": "cn.trustledger.SchemaValidationTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.275
+    },
+    {
+      "name": "cn.trustledger.SecurityAndStorageTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.272
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-24T18:05:46+0800",
+  "environment": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "powerShell": "7.4.7 on macOS; fake wsl.exe harness plus real Bash CRLF transport case",
+  "scope": "Installer preservation and launcher branches; not Windows host or PowerShell 5.1 acceptance",
+  "tests": 16,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0
+}

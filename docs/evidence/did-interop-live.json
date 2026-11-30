@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-11-23T12:36:12.425Z",
+  "baseUrl": "http://127.0.0.1:4192",
+  "dependencies": {
+    "did-resolver": "6.0.0",
+    "did-jwt": "9.0.3",
+    "jsonld": "9.0.0"
+  },
+  "checks": [
+    {
+      "case": "DIF did-resolver resolves a live dual-chain identity with JWK and string versionId",
+      "result": "PASS",
+      "details": {
+        "did": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:d5c3f4e9-72c7-4f96-a5e8-3942ff713712",
+        "sourceHash": "c827efb67ae64b9f8792d0c3e892bc844271fe078cb3e86b8400af777dc91cb2"
+      }
+    },
+    {
+      "case": "HTTP binding negotiates JSON representation, protects access, and rejects unsupported representations",
+      "result": "PASS"
+    },
+    {
+      "case": "Independent JSON-LD 1.1 safe expansion preserves identity, key relationships and extension fields",
+      "result": "PASS",
+      "details": {
+        "contexts": [
+          {
+            "url": "https://www.w3.org/ns/did/v1",
+            "file": "did-v1.json",
+            "sha256": "4f3eae5568c9c5f036a082088f9e192019ee06faa78973c87ff91d5421b88dad"
+          },
+          {
+            "url": "https://w3id.org/security/suites/jws-2020/v1",
+            "file": "jws-2020-v1.json",
+            "sha256": "d648e05ddc6577827ca2bfd5e931f53e9ebc6e52a57a8da81df4ec8c46ffcd1e"
+          }
+        ]
+      }
+    },
+    {
+      "case": "did-jwt verifies a real application ES256K signature using the resolved public JWK",
+      "result": "PASS"
+    },
+    {
+      "case": "Tampered payload/signature, wrong audience/challenge, alg none and unauthorized signing are rejected",
+      "result": "PASS"
+    },
+    {
+      "case": "Legacy raw key resolves as an equivalent standard JWK without changing its anchored source hash",
+      "result": "PASS",
+      "details": {
+        "did": "did:trustledger:c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7:identity:3f6c4a32-94a8-476b-ac26-88e525abdf28",
+        "sourceHash": "12114961161ca3cf97775f64e623b9915122f67ebee309120b25d23e71f2f602"
+      }
+    },
+    {
+      "case": "Updates and rotation resolve live; old keys are rejected even when the caller has cached a previous document",
+      "result": "PASS"
+    },
+    {
+      "case": "Historical version resolves against both ledgers and independently verifies the historical signature",
+      "result": "PASS"
+    },
+    {
+      "case": "Deactivation blocks new proofs and current proof acceptance while retaining historical resolution",
+      "result": "PASS"
+    },
+    {
+      "case": "Live resolution errors and invalid/missing historical versions return consistent error envelopes",
+      "result": "PASS"
+    }
+  ],
+  "completedAt": "2026-11-23T12:36:21.554Z",
+  "success": true
+}

@@ -1,0 +1,14 @@
+{
+  "Signature.abi": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "OrganizationRegistry.bin": "09a2859672c5398918b8daa4f7e196d680ca21ea17cb480ff5564a9791dd9415",
+  "ScanEvidenceRegistry.bin": "03cd379ab28dce2c20be7042ff39f578939c677c903037bccd4e037b03418b36",
+  "SoftwareIdentityRegistry.bin": "83eb145e516e73bea4f07a46a1d5d18b65dbc19aa508ef9b6cfcc8bf02dc9d42",
+  "OperationLedger.abi": "44c973c06c97cfc6fea85e7a69d2110c12d0ac37dceafcb0edbe55effdaa91fc",
+  "SoftwareReleaseRegistry.abi": "fcba766b0ad2dd6bae3de8205dede2029bbfa65ac8b4300a6bc4a65e13d0e418",
+  "OrganizationRegistry.abi": "56cf2e3328582125c413562c66ce4133a003f3c4a35ef98fae1f0028afef35ab",
+  "ScanEvidenceRegistry.abi": "222580047bbb689b590e4fd11bbac6c20d77706bd2eb26cd029b63576ec309c1",
+  "Signature.bin": "1177e84897e4a5c111c3aafd9606d3486b04d668c04fc27d71eb2fb6f12a470e",
+  "OperationLedger.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "SoftwareReleaseRegistry.bin": "8631f5abc3135a9d36fe71b0ada64e6d37a60c5dc93581768598fe8c2c9c6dcb",
+  "SoftwareIdentityRegistry.abi": "01006316984ca124cede356c2bf3816ff932360043efd915d3760571be03f230"
+}

@@ -1,0 +1,187 @@
+{
+  "checkedAt": "2026-11-23T20:26:53+0800",
+  "checks": [
+    {
+      "case": "Legacy DID preserved and verified against migrated Fabric and FISCO mirror",
+      "result": "PASS",
+      "details": {
+        "did": "did:trustledger:1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2:group0:eb0262fe-dd43-4e90-817e-be54931e55d7",
+        "ledger": {
+          "transactionId": "0da6719ab4a8d86f555b01dc761ff07d64e2438775bf023ccc2af22641ed7ad4",
+          "channel": "identity",
+          "network": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+          "importedFromFisco": true,
+          "authority": "Hyperledger Fabric"
+        },
+        "metadata": {
+          "versionId": "4",
+          "deactivated": true,
+          "chainVerification": "MATCH",
+          "sourceDocumentHash": "f9dbbbf9357f23492e41503106dd00131365e6617625d7125273e7176ecd8ea9",
+          "ledger": {
+            "transactionId": "0da6719ab4a8d86f555b01dc761ff07d64e2438775bf023ccc2af22641ed7ad4",
+            "channel": "identity",
+            "network": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+            "importedFromFisco": true,
+            "authority": "Hyperledger Fabric"
+          },
+          "legacyKeyRepresentationNormalized": true
+        }
+      }
+    },
+    {
+      "case": "Invalid unsupported and unknown DID return standard error envelopes",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "case": "New DID confirmed on both ledgers with string versionId",
+      "result": "PASS",
+      "details": {
+        "id": "e1b34910-8498-447f-9bf4-f49ceaf8aa17",
+        "seconds": 1.5832,
+        "metadata": {
+          "versionId": "1",
+          "deactivated": false,
+          "chainVerification": "MATCH",
+          "sourceDocumentHash": "f37ca59ae64eebd65b66e4353d28b142f20f472483b0a659dd2a7d6f9102e046",
+          "ledger": {
+            "transactionId": "03cc769780e8b109f5ffd76ab10bc29fa44cec395c29e4edbd8dfcf9e5779f30",
+            "channel": "identity",
+            "network": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+            "importedFromFisco": false,
+            "authority": "Hyperledger Fabric"
+          }
+        }
+      }
+    },
+    {
+      "case": "Independent Fabric Gateway read matches HTTP document and transaction",
+      "result": "PASS",
+      "details": {
+        "record": {
+          "controller": "0x5dfb72852b297f5a11588751757b3d644e6d35c0",
+          "org": 1,
+          "active": true,
+          "revision": 1,
+          "document": "f37ca59ae64eebd65b66e4353d28b142f20f472483b0a659dd2a7d6f9102e046",
+          "key": "0xad3619abdcf4cdaa6a6b53ff5f9024a85b600f31",
+          "keyRevision": 1,
+          "documents": {
+            "1": "f37ca59ae64eebd65b66e4353d28b142f20f472483b0a659dd2a7d6f9102e046"
+          },
+          "keys": {
+            "1": "0xad3619abdcf4cdaa6a6b53ff5f9024a85b600f31"
+          },
+          "legacy": false,
+          "lastTransactionId": "03cc769780e8b109f5ffd76ab10bc29fa44cec395c29e4edbd8dfcf9e5779f30"
+        }
+      }
+    },
+    {
+      "case": "Full scan review publication and original-file verification on FISCO",
+      "result": "PASS",
+      "details": {
+        "analysis": "68c9720b-0d99-4aba-824a-5763d9693bac",
+        "publication": "e34a4f2c-ec46-4b5c-bc32-4e37591a3f2b",
+        "verification": {
+          "meaning": "核验文件、签名、审核证据和链上状态的一致性；不等于软件无漏洞。",
+          "publication": "e34a4f2c-ec46-4b5c-bc32-4e37591a3f2b",
+          "checks": {
+            "artifact": "PASS",
+            "evidenceFiles": "PASS",
+            "signature": "PASS",
+            "releaseAnchor": "PASS",
+            "reviewedEvidence": "PASS",
+            "historicalIdentity": "PASS",
+            "currentIdentity": "ACTIVE",
+            "revocation": "ACTIVE"
+          },
+          "inputKind": "ZIP",
+          "result": "VERIFIED",
+          "checkedAt": "2026-11-23T12:26:47.607911Z"
+        }
+      }
+    },
+    {
+      "case": "Fabric and mirror document preserve history",
+      "result": "PASS",
+      "details": {
+        "revision": 2,
+        "keyRevision": 1,
+        "fabricTx": "13f8e91645e7e276f3d8198b36d024c54944a882697deec594d3052f14077089"
+      }
+    },
+    {
+      "case": "Fabric and mirror rotate preserve history",
+      "result": "PASS",
+      "details": {
+        "revision": 3,
+        "keyRevision": 2,
+        "fabricTx": "e52cbf0c7fd75c22cd26b5edccfb226aed3ec1068e1c9191efedae0814dce010"
+      }
+    },
+    {
+      "case": "Stale revision rejected",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "case": "Historical release verifies after Fabric key rotation",
+      "result": "PASS",
+      "details": {
+        "meaning": "核验文件、签名、审核证据和链上状态的一致性；不等于软件无漏洞。",
+        "publication": "e34a4f2c-ec46-4b5c-bc32-4e37591a3f2b",
+        "checks": {
+          "artifact": "PASS",
+          "evidenceFiles": "PASS",
+          "signature": "PASS",
+          "releaseAnchor": "PASS",
+          "reviewedEvidence": "PASS",
+          "historicalIdentity": "PASS",
+          "currentIdentity": "ACTIVE",
+          "revocation": "ACTIVE"
+        },
+        "inputKind": "ZIP",
+        "result": "VERIFIED",
+        "checkedAt": "2026-11-23T12:26:51.269115Z"
+      }
+    },
+    {
+      "case": "Deactivation confirmed on both chains and historical verification reports inactive identity",
+      "result": "PASS",
+      "details": {
+        "metadata": {
+          "versionId": "4",
+          "deactivated": true,
+          "chainVerification": "MATCH",
+          "sourceDocumentHash": "0f3b5db3712a3b8489a7a56b0dd717ec560b7e6fc9a0bf357ff873f14557c9ea",
+          "ledger": {
+            "transactionId": "9889978617f55c6015cc0cc74a51ef9601bc146a0a449825717e1571efe3d9d7",
+            "channel": "identity",
+            "network": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+            "importedFromFisco": false,
+            "authority": "Hyperledger Fabric"
+          }
+        },
+        "verification": {
+          "meaning": "核验文件、签名、审核证据和链上状态的一致性；不等于软件无漏洞。",
+          "publication": "e34a4f2c-ec46-4b5c-bc32-4e37591a3f2b",
+          "checks": {
+            "artifact": "PASS",
+            "evidenceFiles": "PASS",
+            "signature": "PASS",
+            "releaseAnchor": "PASS",
+            "reviewedEvidence": "PASS",
+            "historicalIdentity": "PASS",
+            "currentIdentity": "DEACTIVATED",
+            "revocation": "ACTIVE"
+          },
+          "inputKind": "ZIP",
+          "result": "IDENTITY_DEACTIVATED",
+          "checkedAt": "2026-11-23T12:26:53.234140Z"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "performanceJarSha256": "2d9988183d8c9fedbec23b0b81e5d1964db25bc2b199e4486d23af4541499c0b",
+  "finalJarSha256": "aa1ed7df4dd2401babb58a6c394c62cd0c63b3315040082fd53d0a8ffb3596b9",
+  "backendAndLibrariesUnchanged": true,
+  "verifiedEntries": 171,
+  "change": "Frontend scroll container positioning and dual-chain labels only; performance backend and libraries unchanged."
+}

@@ -1,0 +1,61 @@
+{
+  "suites": [
+    {
+      "name": "cn.trustledger.SecurityAndStorageTest",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "2.159"
+    },
+    {
+      "name": "cn.trustledger.SchemaValidationTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.324"
+    },
+    {
+      "name": "cn.trustledger.SbomAndZipTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.114"
+    },
+    {
+      "name": "cn.trustledger.OperationPayloadTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.003"
+    },
+    {
+      "name": "cn.trustledger.DualBlockchainTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.06"
+    },
+    {
+      "name": "cn.trustledger.ArchitectureTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.649"
+    },
+    {
+      "name": "cn.trustledger.IdentityResolutionTest",
+      "tests": "19",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.078"
+    }
+  ],
+  "scope": "Default unit and architecture tests, not historical integration counts"
+}

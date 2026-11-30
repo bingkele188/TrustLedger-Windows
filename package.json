@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "name": "trustledger-contracts",
+  "version": "2.0.0",
+  "scripts": {
+    "contracts": "node scripts/compile-contracts.cjs"
+  },
+  "devDependencies": {
+    "solc": "0.8.11"
+  },
+  "overrides": {
+    "tmp": "0.2.7"
+  }
+}

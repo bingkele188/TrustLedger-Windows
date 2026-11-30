@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-11-23T21:13:17.681219+08:00",
+  "change": "Center login proof cards with auto margins; enlarge cards, icons and labels while keeping bead links and float animation; remove the old narrative max-width to center against the whole blue panel",
+  "files": [
+    "frontend/src/console.css",
+    "frontend/src/pages/Login.vue"
+  ],
+  "frontendBuild": "PASS: vue-tsc --noEmit and vite build",
+  "packaging": "PASS: mvn -q -DskipTests clean package",
+  "previousJarSha256": "c5c26fd9cd8131b9ff32889a555a69ab270b9708ec71fb19365cdbf071832ceb",
+  "currentJarSha256": "012089808204aea1b70d51b28e875c952702aa22f38d047b8407fa3086a84378",
+  "unchangedBackendResourcesCompared": 112,
+  "backendByteIdentical": true,
+  "testScope": "UI-only update; backend tests from V2.2 remain historical results. No backend source changes or new test counts claimed."
+}

@@ -1,0 +1,784 @@
+{
+  "startedAt": "2026-11-23T12:28:06.951699+00:00",
+  "scope": "Four pinned real applications; local Mac; ordinary healthy dual-chain operation. No claim about arbitrary software or failed-node timing.",
+  "measurement": {
+    "identity": "HTTP create start to ACTIVE observed by HTTP, including Fabric confirmation and FISCO mirror; polling 0.2 s",
+    "sbom": "Full CLI process wall time including startup, ZIP validation/extraction, Syft, both official schema validations, output writing and process exit",
+    "analysis": "HTTP multipart upload start through queue, snapshot verification, extraction, generation, matching, schema validation, database writes, FISCO confirmation and downloading all three final JSON files",
+    "cache": "First and two subsequent measured invocations; no OS cache flush. Vulnerability database prepared before timing; download/import excluded as setup."
+  },
+  "environment": {
+    "system": "macOS-26.6.2-arm64-arm-64bit",
+    "processor": "Apple M5",
+    "memoryBytes": 17179869184,
+    "applicationJarSha256": "c5c26fd9cd8131b9ff32889a555a69ab270b9708ec71fb19365cdbf071832ceb",
+    "chain": {
+      "genesis": "0x1f30e13bd8d94f7aaf05bb8b32c6b7b51a9f5c48e755dadeb1619b6c4760e3d2",
+      "group": "group0",
+      "chain": "chain0",
+      "OrganizationRegistry": "0x6849f21d1e455e9f0712b1e99fa4fcd23758e8f1",
+      "SoftwareIdentityRegistry": "0x4721d1a77e0e76851d460073e64ea06d9c104194",
+      "ScanEvidenceRegistry": "0xc8ead4b26b2c6ac14c9fd90d9684c9bc2cc40085",
+      "SoftwareReleaseRegistry": "0xd24180cc0fef2f3e545de4f9aafc09345cd08903",
+      "engine": "Fabric 3.1.5 + FISCO BCOS 3.16.4",
+      "transport": "JDK HTTPS mTLS + pinned node certificates",
+      "height": 526,
+      "sealers": 5,
+      "connected": true,
+      "nodes": [
+        {
+          "reachable": true,
+          "port": 21200,
+          "name": "node0"
+        },
+        {
+          "reachable": true,
+          "port": 21201,
+          "name": "node1"
+        },
+        {
+          "reachable": true,
+          "port": 21202,
+          "name": "node2"
+        },
+        {
+          "reachable": true,
+          "port": 21203,
+          "name": "node3"
+        },
+        {
+          "reachable": true,
+          "port": 21204,
+          "name": "node4"
+        }
+      ],
+      "topology": "Fabric：5个排序节点、2个组织各1个记账节点；FISCO：5个PBFT共识节点。均在本机。",
+      "fabric": {
+        "chaincode": "trustledgeridentity",
+        "channel": "identity",
+        "configuredOrderers": 5,
+        "connected": true,
+        "genesis": "c01b2cdb8d5ae0635884ff3a8de706ea45a7473d68de35534a8e7756390100a7",
+        "height": 42,
+        "version": "3.1.5",
+        "orderers": [
+          {
+            "reachable": true,
+            "port": 27050,
+            "name": "orderer0"
+          },
+          {
+            "reachable": true,
+            "port": 27051,
+            "name": "orderer1"
+          },
+          {
+            "reachable": true,
+            "port": 27052,
+            "name": "orderer2"
+          },
+          {
+            "reachable": true,
+            "port": 27053,
+            "name": "orderer3"
+          },
+          {
+            "reachable": true,
+            "port": 27054,
+            "name": "orderer4"
+          }
+        ],
+        "role": "软件身份权威账本",
+        "consensus": "Raft",
+        "endorsement": "Org1 AND Org2"
+      },
+      "fiscoConnected": true
+    },
+    "vulnerabilitySnapshot": {
+      "digest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+      "built": "2026-11-20T06:21:00Z",
+      "record_count": 1096291,
+      "cve_count": 429815
+    },
+    "backgroundLoad": "Eight FISCO read RPC workers running the transport soak concurrently; all nodes healthy during timings."
+  },
+  "projects": [
+    {
+      "name": "Apache Maven",
+      "version": "3.10.2",
+      "ecosystem": "Java",
+      "file": "apache-maven-3.10.2-bin.zip",
+      "url": "https://dlcdn.apache.org/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip",
+      "sha512": "a24007fbf26eb885de8ba07c54fa05bb12e97082d16bfcd37283708b9db60232768435a0165ef0ed7c1309af843c11bf797f9959b9ca0a7343b055a165d8761c",
+      "kind": "official complete binary distribution",
+      "sha256": "7d69999d218e025cf1c14691ba748a09706e47999bd505009403cef9d757c2df",
+      "archiveBytes": 9389985,
+      "files": 90,
+      "unpackedBytes": 10660464,
+      "jarFiles": 51,
+      "lockfiles": [],
+      "iterations": [
+        {
+          "iteration": 0,
+          "fullSbomSeconds": 1.6749,
+          "sbomComponents": 50,
+          "under30Seconds": true,
+          "schemaValidation": "PASS",
+          "analysis": {
+            "runId": "e6b6632d-53b0-4195-9d50-5eeba77a1561",
+            "state": "RECORDED",
+            "uploadAcceptedSeconds": 0.0685,
+            "chainConfirmedSeconds": 6.2803,
+            "fullAnalysisSeconds": 6.2889,
+            "components": 100,
+            "vulnerabilityIds": 0,
+            "sbomEngineMillis": 731,
+            "scanEngineMillis": 1381,
+            "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+            "downloads": {
+              "spdx": {
+                "bytes": 146398,
+                "sha256": "411941e513efe7e353ebcaec83e6e6fb4a7aa222d24da5ab890e427364808b7e"
+              },
+              "cyclonedx": {
+                "bytes": 96344,
+                "sha256": "919224da28a7706365fe1123f9daa09a0b9ca869c2c059d6eee21ea9930ebd91"
+              },
+              "report": {
+                "bytes": 6037,
+                "sha256": "62b0157cba917e3debce3f50988ac17ee00c6270abe9da3eb4302b68908d81f2"
+              }
+            },
+            "under300Seconds": true
+          }
+        },
+        {
+          "iteration": 1,
+          "fullSbomSeconds": 1.6367,
+          "sbomComponents": 50,
+          "under30Seconds": true,
+          "schemaValidation": "PASS",
+          "analysis": {
+            "runId": "295e4e30-73aa-4e8d-beaa-f8578586ab94",
+            "state": "RECORDED",
+            "uploadAcceptedSeconds": 0.0697,
+            "chainConfirmedSeconds": 5.6711,
+            "fullAnalysisSeconds": 5.6785,
+            "components": 100,
+            "vulnerabilityIds": 0,
+            "sbomEngineMillis": 745,
+            "scanEngineMillis": 1251,
+            "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+            "downloads": {
+              "spdx": {
+                "bytes": 146398,
+                "sha256": "4b83a9bf370f7d5c43c3d17afdaf01d3af0f2288839a05682a9d40a4adfd8c2e"
+              },
+              "cyclonedx": {
+                "bytes": 96344,
+                "sha256": "57ff4f842923c2edbe3ffb8eb6e7f9b665e6278c2337fc0e69c8469feefe740b"
+              },
+              "report": {
+                "bytes": 6037,
+                "sha256": "1d968280347f4133b1f6c1ee25e81f996b35de51dc4a74d6fe88e27a06f9a236"
+              }
+            },
+            "under300Seconds": true
+          }
+        },
+        {
+          "iteration": 2,
+          "fullSbomSeconds": 1.4841,
+          "sbomComponents": 50,
+          "under30Seconds": true,
+          "schemaValidation": "PASS",
+          "analysis": {
+            "runId": "119d5298-43c6-4970-b6b4-06d11fcc0e4c",
+            "state": "RECORDED",
+            "uploadAcceptedSeconds": 0.0595,
+            "chainConfirmedSeconds": 5.6379,
+            "fullAnalysisSeconds": 5.6443,
+            "components": 100,
+            "vulnerabilityIds": 0,
+            "sbomEngineMillis": 743,
+            "scanEngineMillis": 1238,
+            "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+            "downloads": {
+              "spdx": {
+                "bytes": 146398,
+                "sha256": "ef86ea008ba2baaf16f451c5cf0da4f1232b1b0b8183bdddccc568fecc5e8894"
+              },
+              "cyclonedx": {
+                "bytes": 96344,
+                "sha256": "37ba9905d5f6e0b384fee3658a6b13024e26382c5a069334027434c85af9c0b8"
+              },
+              "report": {
+                "bytes": 6037,
+                "sha256": "0dde882fd7723a300fded4ee5a958dd2b8c6529e8c8959bbb8aacecf33088590"
+              }
+            },
+            "under300Seconds": true
+          }
+        }
+      ],
+      "identity": {
+        "id": "07aa4e76-bc85-42cb-b832-68b7bd96e752",
+        "seconds": 0.8442,
+        "under10Seconds": true
+      }
+    },
+    {
+      "name": "Apache Ant",
+      "version": "1.10.18",
+      "ecosystem": "Java",
+      "file": "apache-ant-1.10.18-bin.zip",
+      "url": "https://dlcdn.apache.org/ant/binaries/apache-ant-1.10.18-bin.zip",
+      "sha512": "f86d7b263bc7c6903a91532943f1c8ecccc17dd999851a796617e79795908d7a666cbe999b9ecf06735cc7e830f50dca9f49b37bb5f6f02a0a3803cd22b558b0",
+      "kind": "official complete binary distribution",
+      "sha256": "d3d2009bc815e8fe4808e3af2f2aa7019cd666a26d112a3d9ea5a45345edf236",
+      "archiveBytes": 10413759,
+      "files": 1725,
+      "unpackedBytes": 42937345,
+      "jarFiles": 27,
+      "lockfiles": [],
+      "iterations": [
+        {
+          "iteration": 0,
+          "fullSbomSeconds": 1.9011,
+          "sbomComponents": 27,
+          "under30Seconds": true,
+          "schemaValidation": "PASS",
+          "analysis": {
+            "runId": "8c5104df-cc8f-43db-8e9c-a13a246d8d0d",
+            "state": "RECORDED",
+            "uploadAcceptedSeconds": 0.0688,
+            "chainConfirmedSeconds": 6.0525,
+            "fullAnalysisSeconds": 6.0578,
+            "components": 54,
+            "vulnerabilityIds": 0,
+            "sbomEngineMillis": 818,
+            "scanEngineMillis": 1192,
+            "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+            "downloads": {
+              "spdx": {
+                "bytes": 62069,
+                "sha256": "e2a72735489f35ea33c0fb8dca4223deea244c96013c368b216c93681b0f27cc"
+              },
+              "cyclonedx": {
+                "bytes": 39213,
+                "sha256": "9896e2d1f9558dd4daf26a0f9098622e5ac50fcf2d06e1eebcc8d2cf7945c470"
+              },
+              "report": {
+                "bytes": 6037,
+                "sha256": "3aadb14fbede306383485f78fb9338ff90f6f0f881eede98858d48990d58df67"
+              }
+            },
+            "under300Seconds": true
+          }
+        },
+        {
+          "iteration": 1,
+          "fullSbomSeconds": 1.9814,
+          "sbomComponents": 27,
+          "under30Seconds": true,
+          "schemaValidation": "PASS",
+          "analysis": {
+            "runId": "9d5e051f-4430-4afd-90dc-362596134aec",
+            "state": "RECORDED",
+            "uploadAcceptedSeconds": 0.0697,
+            "chainConfirmedSeconds": 6.0723,
+            "fullAnalysisSeconds": 6.0785,
+            "components": 54,
+            "vulnerabilityIds": 0,
+            "sbomEngineMillis": 844,
+            "scanEngineMillis": 1211,
+            "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+            "downloads": {
+              "spdx": {
+                "bytes": 62069,
+                "sha256": "fbbe1c81e2265302bdfb2a4d233bd95f4abb25c571f6b341fd3a80ad1d31ac73"
+              },
+              "cyclonedx": {
+                "bytes": 39213,
+                "sha256": "b05b7b6f56436af168ab89eb4dea183b3cc856895cd3df6897ad8de1f74f51d0"
+              },
+              "report": {
+                "bytes": 6037,
+                "sha256": "2b03a96aa84fad1525d2eaf8af96ad672fc6599f245c7fef3ef28060a4be626c"
+              }
+            },
+            "under300Seconds": true
+          }
+        },
+        {
+          "iteration": 2,
+          "fullSbomSeconds": 1.9396,
+          "sbomComponents": 27,
+          "under30Seconds": true,
+          "schemaValidation": "PASS",
+          "analysis": {
+            "runId": "5c322b41-e636-4657-b47f-de8df0c8c44b",
+            "state": "RECORDED",
+            "uploadAcceptedSeconds": 0.0659,
+            "chainConfirmedSeconds": 6.0576,
+            "fullAnalysisSeconds": 6.067,
+            "components": 54,
+            "vulnerabilityIds": 0,
+            "sbomEngineMillis": 804,
+            "scanEngineMillis": 1211,
+            "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+            "downloads": {
+              "spdx": {
+                "bytes": 62069,
+                "sha256": "a12baf37e7bcc24713ada0eb12f2e4dbbd37a00f219e4c6f0469f1dcd6710405"
+              },
+              "cyclonedx": {
+                "bytes": 39213,
+                "sha256": "7ae5d8f959bb91beeff9fa6557ef037a9b086aecab52b45b8645e649c09c1843"
+              },
+              "report": {
+                "bytes": 6037,
+                "sha256": "257c63da0b0bd9d4e4df98caf1a10a60d6ee9f811cd30823ab334d9ccca862aa"
+              }
+            },
+            "under300Seconds": true
+          }
+        }
+      ],
+      "identity": {
+        "id": "493670b1-9dcf-4202-babf-3b2a12640935",
+        "seconds": 1.2476,
+        "under10Seconds": true
+      }
+    },
+    {
+      "name": "OWASP Juice Shop",
+      "version": "20.4.0",
+      "ecosystem": "Node.js",
+      "file": "juice-shop-20.4.0-locked.zip",
+      "url": "https://codeload.github.com/juice-shop/juice-shop/zip/refs/tags/v20.4.0",
+      "kind": "derived static-analysis input: original full source plus pinned dependency lockfile; no node_modules or application execution",
+      "sha256": "64a3e8ad5ed41463e5e03a1c18b9d9407ce84ff0bb18f5708a4864991a436126",
+      "archiveBytes": 21207534,
+      "files": 1499,
+      "unpackedBytes": 32819546,
+      "jarFiles": 0,
+      "lockfiles": [
+        "juice-shop-20.4.0/package-lock.json"
+      ],
+      "upstream": {
+        "file": "juice-shop-20.4.0.zip",
+        "url": "https://codeload.github.com/juice-shop/juice-shop/zip/refs/tags/v20.4.0",
+        "sha256": "d730d055b89d95056e8abbcee649b3468545234d6466b46ddd6f6f3aa937fcb3",
+        "archiveBytes": 21067103,
+        "files": 1498,
+        "unpackedBytes": 32238021
+      },
+      "overlays": [
+        {
+          "path": "overlays/OWASP-Juice-Shop/package-lock.json",
+          "destination": "juice-shop-20.4.0/package-lock.json",
+          "sha256": "e2ae02644ad7d154d81adfbc02e5b00fad6a67b105c9b311b1b3dada69d91820"
+        }
+      ],
+      "preparation": {
+        "description": "Official source plus dependency lockfile resolved from original package manifest. npm package-lock-only with ignore-scripts and legacy-peer-deps; uploaded application never executed. NodeBB root package.json copied unchanged from upstream install/package.json.",
+        "npm": "11.12.1",
+        "resolvedAt": "2026-11-23"
+      },
+      "iterations": [
+        {
+          "iteration": 0,
+          "fullSbomSeconds": 2.056,
+          "sbomComponents": 584,
+          "under30Seconds": true,
+          "schemaValidation": "PASS",
+          "analysis": {
+            "runId": "342c22d2-1c1a-4276-8d33-61027fbd4d3b",
+            "state": "RECORDED",
+            "uploadAcceptedSeconds": 0.1395,
+            "chainConfirmedSeconds": 8.0075,
+            "fullAnalysisSeconds": 8.0321,
+            "components": 601,
+            "vulnerabilityIds": 45,
+            "sbomEngineMillis": 1016,
+            "scanEngineMillis": 1715,
+            "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+            "downloads": {
+              "spdx": {
+                "bytes": 1180837,
+                "sha256": "070de9ab897ec7de1588556b999677ac4c3bb0c9ce111d0354dad253aee24048"
+              },
+              "cyclonedx": {
+                "bytes": 638631,
+                "sha256": "4dff92ada83ed1e47b486b7780d4f933aaeeac9397473090fed83aedd87886ae"
+              },
+              "report": {
+                "bytes": 178226,
+                "sha256": "16c67271350bee84c5e0dcffbce087d86ab5fe035a447d95acf5eb31e747e99a"
+              }
+            },
+            "under300Seconds": true
+          }
+        },
+        {
+          "iteration": 1,
+          "fullSbomSeconds": 2.0529,
+          "sbomComponents": 584,
+          "under30Seconds": true,
+          "schemaValidation": "PASS",
+          "analysis": {
+            "runId": "8f0c589c-bf39-4ba1-b1a1-37422fd74185",
+            "state": "RECORDED",
+            "uploadAcceptedSeconds": 0.1352,
+            "chainConfirmedSeconds": 7.3862,
+            "fullAnalysisSeconds": 7.408,
+            "components": 601,
+            "vulnerabilityIds": 45,
+            "sbomEngineMillis": 890,
+            "scanEngineMillis": 1719,
+            "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+            "downloads": {
+              "spdx": {
+                "bytes": 1180837,
+                "sha256": "cd064f5669db8f3f6407eeb6cb85bc286850c98a8d81e1990ab0e32b7ef87c16"
+              },
+              "cyclonedx": {
+                "bytes": 638631,
+                "sha256": "133f3fd418c394f0ab635f1e22894e946d130c57ac4aab391a66f37e0b7d936c"
+              },
+              "report": {
+                "bytes": 178226,
+                "sha256": "583fd1b00970cf2bbb932091a602e6d446838a0306a0125ee47a17d8974ebf79"
+              }
+            },
+            "under300Seconds": true
+          }
+        },
+        {
+          "iteration": 2,
+          "fullSbomSeconds": 2.0864,
+          "sbomComponents": 584,
+          "under30Seconds": true,
+          "schemaValidation": "PASS",
+          "analysis": {
+            "runId": "ab3b502d-92c9-4753-8dc0-a82e84bf81c7",
+            "state": "RECORDED",
+            "uploadAcceptedSeconds": 0.1278,
+            "chainConfirmedSeconds": 7.1597,
+            "fullAnalysisSeconds": 7.1804,
+            "components": 601,
+            "vulnerabilityIds": 45,
+            "sbomEngineMillis": 946,
+            "scanEngineMillis": 1744,
+            "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+            "downloads": {
+              "spdx": {
+                "bytes": 1180837,
+                "sha256": "81dd8340890cd77e0c449937f3d9aff41e473257b0ef3c5832d787b621f42a45"
+              },
+              "cyclonedx": {
+                "bytes": 638631,
+                "sha256": "c91047e527f1f788b510eb8439e9f24de037f727a33e3b999c5a8bf96cd70098"
+              },
+              "report": {
+                "bytes": 178226,
+                "sha256": "14885ebcd9ff6fdcaca76abc017506a5f7c8da2fdb1eedf7ba91479c4f534f02"
+              }
+            },
+            "under300Seconds": true
+          }
+        }
+      ],
+      "identity": {
+        "id": "d8b5077f-7a08-4c6e-ace5-5ab534d62a62",
+        "seconds": 1.2535,
+        "under10Seconds": true
+      }
+    },
+    {
+      "name": "NodeBB",
+      "version": "4.16.9",
+      "ecosystem": "Node.js",
+      "file": "nodebb-4.16.9-locked.zip",
+      "url": "https://codeload.github.com/NodeBB/NodeBB/zip/refs/tags/v4.16.9",
+      "kind": "derived static-analysis input: original full source plus pinned dependency lockfile; no node_modules or application execution",
+      "sha256": "c0cef0b60fe5dbddcdcee79369d8d360342f11e782855819cbfb6a08ccd3d8eb",
+      "archiveBytes": 8353430,
+      "files": 5805,
+      "unpackedBytes": 21468256,
+      "jarFiles": 0,
+      "lockfiles": [
+        "NodeBB-4.16.9/package-lock.json"
+      ],
+      "upstream": {
+        "file": "nodebb-4.16.9.zip",
+        "url": "https://codeload.github.com/NodeBB/NodeBB/zip/refs/tags/v4.16.9",
+        "sha256": "3289cf653ffec64ab596642ba3632f13b395eb4eed0a5a7b6f67faada3b4a5e8",
+        "archiveBytes": 8212873,
+        "files": 5803,
+        "unpackedBytes": 20904779
+      },
+      "overlays": [
+        {
+          "path": "overlays/NodeBB/package-lock.json",
+          "destination": "NodeBB-4.16.9/package-lock.json",
+          "sha256": "e9d572cacb82e8391eecb1c2afe28da2e91f00e8c66f70c2514326d174f7003d"
+        },
+        {
+          "path": "overlays/NodeBB/package.json",
+          "destination": "NodeBB-4.16.9/package.json",
+          "sha256": "ccd876aa6fb34cb973f59fb50d655ec0e792ce4dd14adbff7107a3e373387a2e"
+        }
+      ],
+      "preparation": {
+        "description": "Official source plus dependency lockfile resolved from original package manifest. npm package-lock-only with ignore-scripts and legacy-peer-deps; uploaded application never executed. NodeBB root package.json copied unchanged from upstream install/package.json.",
+        "npm": "11.12.1",
+        "resolvedAt": "2026-11-23"
+      },
+      "iterations": [
+        {
+          "iteration": 0,
+          "fullSbomSeconds": 3.5002,
+          "sbomComponents": 835,
+          "under30Seconds": true,
+          "schemaValidation": "PASS",
+          "analysis": {
+            "runId": "00c3fab4-40b4-4e3b-9502-4102d4119819",
+            "state": "RECORDED",
+            "uploadAcceptedSeconds": 0.0546,
+            "chainConfirmedSeconds": 7.897,
+            "fullAnalysisSeconds": 7.9261,
+            "components": 838,
+            "vulnerabilityIds": 3,
+            "sbomEngineMillis": 1174,
+            "scanEngineMillis": 1630,
+            "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+            "downloads": {
+              "spdx": {
+                "bytes": 1717203,
+                "sha256": "76ad7e94e58cfd29ce5f7ae5d6ff9fa2e0598ab777c18614a333d610df5d5a02"
+              },
+              "cyclonedx": {
+                "bytes": 946846,
+                "sha256": "e0ceba0718395fadb8fa7b96f2a7cec1c8a4b5030ec2603b944817ffb3fa0e1e"
+              },
+              "report": {
+                "bytes": 24221,
+                "sha256": "2f2f0e5c11631a104bd1a99f0cf50e6993683b4198ed87d786e063d153a9390d"
+              }
+            },
+            "under300Seconds": true
+          }
+        },
+        {
+          "iteration": 1,
+          "fullSbomSeconds": 4.0969,
+          "sbomComponents": 835,
+          "under30Seconds": true,
+          "schemaValidation": "PASS",
+          "analysis": {
+            "runId": "b67eec57-b1ba-4ff9-9461-701bb742e925",
+            "state": "RECORDED",
+            "uploadAcceptedSeconds": 0.0534,
+            "chainConfirmedSeconds": 8.1146,
+            "fullAnalysisSeconds": 8.1402,
+            "components": 838,
+            "vulnerabilityIds": 3,
+            "sbomEngineMillis": 1176,
+            "scanEngineMillis": 1641,
+            "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+            "downloads": {
+              "spdx": {
+                "bytes": 1717203,
+                "sha256": "cb5def46ef5e426d30fc56c5429a899d46fedd16c569dc01c843a28ffa817d20"
+              },
+              "cyclonedx": {
+                "bytes": 946846,
+                "sha256": "caeeb7d7e00cdb1d306ac9fa203224f33a58dbd87b721b7d115f22f50d4a12c6"
+              },
+              "report": {
+                "bytes": 24221,
+                "sha256": "2c5e26efd6961315a19a4789a50b017d5d1ed4a0fa4971be46859c8546295968"
+              }
+            },
+            "under300Seconds": true
+          }
+        },
+        {
+          "iteration": 2,
+          "fullSbomSeconds": 3.8661,
+          "sbomComponents": 835,
+          "under30Seconds": true,
+          "schemaValidation": "PASS",
+          "analysis": {
+            "runId": "273a0946-51fe-45eb-9908-38a7d7526ee4",
+            "state": "RECORDED",
+            "uploadAcceptedSeconds": 0.0577,
+            "chainConfirmedSeconds": 8.3319,
+            "fullAnalysisSeconds": 8.3594,
+            "components": 838,
+            "vulnerabilityIds": 3,
+            "sbomEngineMillis": 1249,
+            "scanEngineMillis": 1899,
+            "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+            "downloads": {
+              "spdx": {
+                "bytes": 1717203,
+                "sha256": "b03f6d4f4c63fadecd76f47e9a9db03025cf91d521868e27c8318c4e6708e914"
+              },
+              "cyclonedx": {
+                "bytes": 946846,
+                "sha256": "c50d219741929615091d2416663d618e6889a41962ec81a47dc68dc601387137"
+              },
+              "report": {
+                "bytes": 24221,
+                "sha256": "90066ef0ce4b8bd4846214c20a8709caa7d6d05d538177e5cf57f590097b21a5"
+              }
+            },
+            "under300Seconds": true
+          }
+        }
+      ],
+      "identity": {
+        "id": "3c68f7c7-ac8d-47df-ba72-fd6fb4830406",
+        "seconds": 1.243,
+        "under10Seconds": true
+      }
+    }
+  ],
+  "concurrent": [
+    {
+      "project": "Apache Maven",
+      "identitySeconds": 3.5104,
+      "under10Seconds": true,
+      "analysis": {
+        "runId": "cca1ab68-cbb7-4821-a40b-a2b9155afe9b",
+        "state": "RECORDED",
+        "uploadAcceptedSeconds": 0.0604,
+        "chainConfirmedSeconds": 13.54,
+        "fullAnalysisSeconds": 13.5476,
+        "components": 100,
+        "vulnerabilityIds": 0,
+        "sbomEngineMillis": 827,
+        "scanEngineMillis": 1849,
+        "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+        "downloads": {
+          "spdx": {
+            "bytes": 146398,
+            "sha256": "ecefc1e99089dc89d69424fb234127d9130c46b5797bfb9167a9c784f478e6b3"
+          },
+          "cyclonedx": {
+            "bytes": 96344,
+            "sha256": "68857a233f593e6b1168d13f60c8990dcd5893fd789f1bccf5adaf0cf00412ec"
+          },
+          "report": {
+            "bytes": 6037,
+            "sha256": "7df2d4f589a314fef97342f629312d706e6b4e399bb8908e43995419c8d02769"
+          }
+        },
+        "under300Seconds": true
+      }
+    },
+    {
+      "project": "Apache Ant",
+      "identitySeconds": 4.9825,
+      "under10Seconds": true,
+      "analysis": {
+        "runId": "418ee9bb-c891-4140-9446-e557ea26ec9c",
+        "state": "RECORDED",
+        "uploadAcceptedSeconds": 0.1255,
+        "chainConfirmedSeconds": 13.7809,
+        "fullAnalysisSeconds": 13.7856,
+        "components": 54,
+        "vulnerabilityIds": 0,
+        "sbomEngineMillis": 928,
+        "scanEngineMillis": 1543,
+        "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+        "downloads": {
+          "spdx": {
+            "bytes": 62069,
+            "sha256": "cd3c260ae085d4ea4339869e530337a354761c5c1597d6cf2929505d7b62dc7f"
+          },
+          "cyclonedx": {
+            "bytes": 39213,
+            "sha256": "29bfed2efeb26b422cc4100db42331f8532d598c661a62cff8409d3cbe66b027"
+          },
+          "report": {
+            "bytes": 6037,
+            "sha256": "afc1f8aa45b0805d634a4a494b278c80bac32a73afae1f998757efeec1f9c73f"
+          }
+        },
+        "under300Seconds": true
+      }
+    },
+    {
+      "project": "OWASP Juice Shop",
+      "identitySeconds": 0.8315,
+      "under10Seconds": true,
+      "analysis": {
+        "runId": "fdad3fbe-8021-4cce-9d9a-42de07cc8102",
+        "state": "RECORDED",
+        "uploadAcceptedSeconds": 0.1418,
+        "chainConfirmedSeconds": 9.2598,
+        "fullAnalysisSeconds": 9.2815,
+        "components": 601,
+        "vulnerabilityIds": 45,
+        "sbomEngineMillis": 1072,
+        "scanEngineMillis": 2466,
+        "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+        "downloads": {
+          "spdx": {
+            "bytes": 1180837,
+            "sha256": "b9e54fd1463b3f70b6ab2d33a1948c85efb5a62b856213e720e6e9eff17d2462"
+          },
+          "cyclonedx": {
+            "bytes": 638631,
+            "sha256": "6489dcb1d77dbc6e4a7fd736ba8ba7ea8f39e974451ae5e99e666de62ca79658"
+          },
+          "report": {
+            "bytes": 178226,
+            "sha256": "24b3b8b882bb7f46e2d09d58640cf5cdcfa0b362095abaecc46c27826dc51d40"
+          }
+        },
+        "under300Seconds": true
+      }
+    },
+    {
+      "project": "NodeBB",
+      "identitySeconds": 2.2745,
+      "under10Seconds": true,
+      "analysis": {
+        "runId": "13b5a231-9983-4127-afdc-7a23750bef76",
+        "state": "RECORDED",
+        "uploadAcceptedSeconds": 0.06,
+        "chainConfirmedSeconds": 10.2509,
+        "fullAnalysisSeconds": 10.2774,
+        "components": 838,
+        "vulnerabilityIds": 3,
+        "sbomEngineMillis": 1868,
+        "scanEngineMillis": 1745,
+        "snapshotDigest": "1b6708e58b0e8b687d3a2e6b701192fd6241c8e3e7d1462819b118e860133fe2",
+        "downloads": {
+          "spdx": {
+            "bytes": 1717203,
+            "sha256": "3fcee2ccc97715a924d5403ae0d591c3bfc2889ccd0b00e3dc5724021e4e1837"
+          },
+          "cyclonedx": {
+            "bytes": 946846,
+            "sha256": "f0c03c1a2d747f6730a17f418fd39a157ffd394881bc5607c32187b5d2643018"
+          },
+          "report": {
+            "bytes": 24221,
+            "sha256": "340bd47ddac3900dc8ea11451c232f7300f2ba2b3d0293075941fb8ce59bfa38"
+          }
+        },
+        "under300Seconds": true
+      }
+    }
+  ],
+  "finishedAt": "2026-11-23T12:30:22.605211+00:00",
+  "sequentialPass": true,
+  "concurrentAnalysisPass": true,
+  "concurrentIdentityPass": true
+}

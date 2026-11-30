@@ -1,0 +1,1 @@
+{"checkedAt":"2026-11-23T12:36:37.096492Z","transport":"JDK HTTPS mTLS and per-node certificate pinning","durationSeconds":600.05983675,"workers":8,"success":55147,"failures":0,"maxMillis":364.229,"errors":[],"minimumSuccess":6000,"result":"PASS","scope":"Local five-node FISCO network; read RPC concurrency, no claim of unbounded stability"}

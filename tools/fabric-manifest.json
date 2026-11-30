@@ -1,0 +1,22 @@
+{
+  "version": "3.1.5",
+  "url": "https://github.com/hyperledger/fabric/releases/download/v3.1.5/hyperledger-fabric-linux-amd64-3.1.5.tar.gz",
+  "archiveSha256": "b9c31fd490991e76f8acb1835dee09fc19fee5428cb13e190ee6e0bdd2c37858",
+  "files": {
+    "bin/osnadmin": "9195a708b6f03d966705dcbd3b17dff24b3fe850b917c09079e0be48ca8f935a",
+    "bin/configtxlator": "1b79e4739d53395a4bb93e964053010688a419e6b4e9a8ae3c766494bea62b8c",
+    "bin/peer": "46a760292a0622bebd8e593b391485f1aa281cb505b2488968ecc4d9e1d5cf89",
+    "bin/cryptogen": "8247a924f160a73713c5176e2dc85d8c8f4be902a47f9d1ead83aca0826d82db",
+    "bin/configtxgen": "946ae0604a10f707794e01ff81e1bbbef5cf6678f1b49056ff1d827d2352ede2",
+    "bin/orderer": "276b60a703e6187dfcdde7a0d16751a1986ca8ee12e9dd8065b307438cff8f69",
+    "bin/ledgerutil": "d959b42bfca92701c1b5393da09466cf751f7be197d06394d994b6293cda119f",
+    "bin/discover": "f6c664a5ce8ff1ee3d3531b6e401716dbd9e4560271a486e39616e85553e647b",
+    "config/core.yaml": "ec6b65f5ac155c1f977a66b64772488977ca03bb89cf6e7cb5bd6e3777144107",
+    "config/orderer.yaml": "b8b78b0770f43b1653cd7a294bc657aaa1e94857919e4a0048221f372cff82a4",
+    "config/configtx.yaml": "840fa932f23b51b03e54f7a6677d997e95689006b90b887dfd247c45285a6347",
+    "builders/ccaas/bin/release": "eba47db6077e9f3c5a003e0207b45ed0f2e8042ef61a27e119d826aa97fed7bb",
+    "builders/ccaas/bin/build": "4359c428dbaf1ba7ea99d08a736184a2ed637665640013c1e78c38dee23a68d0",
+    "builders/ccaas/bin/detect": "a9c23da0baa301199453f7e0e704774053071438008b3126e21b6564e8b53e33"
+  },
+  "bytes": 124679935
+}

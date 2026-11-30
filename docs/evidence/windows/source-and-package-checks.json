@@ -1,0 +1,17 @@
+{
+  "pythonFilesChecked": 38,
+  "pythonSyntax": "PASS",
+  "manifestFilesChecked": 392,
+  "fullManifestInstall": "PASS",
+  "linuxGoElfArchitecture": "x86_64",
+  "windowsCmdLineEndings": "CRLF",
+  "powerShellEncoding": "UTF-8 with BOM",
+  "knownOriginalRuntimePasswordsChecked": 4,
+  "knownPasswordMatches": 0,
+  "originalMacFilesChecked": 372,
+  "originalMacFilesChanged": 0,
+  "javaApplicationSameAsMac": true,
+  "scope": "File/source checks on macOS; not full application or Windows host acceptance",
+  "stage": "Source-manifest check before final evidence files were added; final ZIP verification is recorded separately.",
+  "passwordScanFiles": 387
+}

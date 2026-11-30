@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-11-22T23:40:19+0800",
+  "method": "SIGSTOP/SIGCONT pauses, not host destruction or a Byzantine attack. One Mac, five validator processes.",
+  "cases": [
+    {
+      "case": "one node paused; remaining four commit identity",
+      "result": "PASS",
+      "seconds": 11.369
+    },
+    {
+      "case": "two nodes paused; three nodes do not confirm during 15-second observation",
+      "result": "PASS",
+      "observedState": "PENDING"
+    },
+    {
+      "case": "same pending identity confirms after nodes resume",
+      "result": "PASS"
+    },
+    {
+      "case": "all nodes paused; verification reports UNKNOWN",
+      "result": "PASS",
+      "seconds": 8.011,
+      "checks": {
+        "artifact": "NOT_PROVIDED",
+        "evidenceFiles": "PASS",
+        "signature": "PASS",
+        "releaseAnchor": "UNKNOWN",
+        "reviewedEvidence": "UNKNOWN",
+        "historicalIdentity": "UNKNOWN",
+        "currentIdentity": "UNKNOWN",
+        "revocation": "UNKNOWN"
+      }
+    },
+    {
+      "case": "verification recovers after all nodes resume",
+      "result": "PASS"
+    }
+  ]
+}

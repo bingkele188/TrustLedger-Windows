@@ -1,0 +1,30 @@
+{
+  "at": "2026-11-24T18:13:14+0800",
+  "closedPorts": [
+    4192,
+    13316,
+    21200,
+    21201,
+    21202,
+    21203,
+    21204,
+    31300,
+    31301,
+    31302,
+    31303,
+    31304,
+    27050,
+    27051,
+    27052,
+    27053,
+    27054,
+    27151,
+    27161,
+    27999
+  ],
+  "portsStillOpen": [],
+  "remainingAnalysisProcesses": [],
+  "runtimeDataPreserved": true,
+  "scope": "Stop current isolated Linux test stack while vulnerability download was running; not business-data restart acceptance",
+  "result": "PASS"
+}

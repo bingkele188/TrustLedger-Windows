@@ -1,0 +1,109 @@
+[
+  {
+    "name": "Apache Maven",
+    "version": "3.10.2",
+    "ecosystem": "Java",
+    "file": "apache-maven-3.10.2-bin.zip",
+    "url": "https://dlcdn.apache.org/maven/maven-3/3.10.2/binaries/apache-maven-3.10.2-bin.zip",
+    "sha512": "a24007fbf26eb885de8ba07c54fa05bb12e97082d16bfcd37283708b9db60232768435a0165ef0ed7c1309af843c11bf797f9959b9ca0a7343b055a165d8761c",
+    "kind": "official complete binary distribution",
+    "sha256": "7d69999d218e025cf1c14691ba748a09706e47999bd505009403cef9d757c2df",
+    "archiveBytes": 9389985,
+    "files": 90,
+    "unpackedBytes": 10660464,
+    "jarFiles": 51,
+    "lockfiles": []
+  },
+  {
+    "name": "Apache Ant",
+    "version": "1.10.18",
+    "ecosystem": "Java",
+    "file": "apache-ant-1.10.18-bin.zip",
+    "url": "https://dlcdn.apache.org/ant/binaries/apache-ant-1.10.18-bin.zip",
+    "sha512": "f86d7b263bc7c6903a91532943f1c8ecccc17dd999851a796617e79795908d7a666cbe999b9ecf06735cc7e830f50dca9f49b37bb5f6f02a0a3803cd22b558b0",
+    "kind": "official complete binary distribution",
+    "sha256": "d3d2009bc815e8fe4808e3af2f2aa7019cd666a26d112a3d9ea5a45345edf236",
+    "archiveBytes": 10413759,
+    "files": 1725,
+    "unpackedBytes": 42937345,
+    "jarFiles": 27,
+    "lockfiles": []
+  },
+  {
+    "name": "OWASP Juice Shop",
+    "version": "20.4.0",
+    "ecosystem": "Node.js",
+    "file": "juice-shop-20.4.0-locked.zip",
+    "url": "https://codeload.github.com/juice-shop/juice-shop/zip/refs/tags/v20.4.0",
+    "kind": "derived static-analysis input: original full source plus pinned dependency lockfile; no node_modules or application execution",
+    "sha256": "64a3e8ad5ed41463e5e03a1c18b9d9407ce84ff0bb18f5708a4864991a436126",
+    "archiveBytes": 21207534,
+    "files": 1499,
+    "unpackedBytes": 32819546,
+    "jarFiles": 0,
+    "lockfiles": [
+      "juice-shop-20.4.0/package-lock.json"
+    ],
+    "upstream": {
+      "file": "juice-shop-20.4.0.zip",
+      "url": "https://codeload.github.com/juice-shop/juice-shop/zip/refs/tags/v20.4.0",
+      "sha256": "d730d055b89d95056e8abbcee649b3468545234d6466b46ddd6f6f3aa937fcb3",
+      "archiveBytes": 21067103,
+      "files": 1498,
+      "unpackedBytes": 32238021
+    },
+    "overlays": [
+      {
+        "path": "overlays/OWASP-Juice-Shop/package-lock.json",
+        "destination": "juice-shop-20.4.0/package-lock.json",
+        "sha256": "e2ae02644ad7d154d81adfbc02e5b00fad6a67b105c9b311b1b3dada69d91820"
+      }
+    ],
+    "preparation": {
+      "description": "Official source plus dependency lockfile resolved from original package manifest. npm package-lock-only with ignore-scripts and legacy-peer-deps; uploaded application never executed. NodeBB root package.json copied unchanged from upstream install/package.json.",
+      "npm": "11.12.1",
+      "resolvedAt": "2026-11-23"
+    }
+  },
+  {
+    "name": "NodeBB",
+    "version": "4.16.9",
+    "ecosystem": "Node.js",
+    "file": "nodebb-4.16.9-locked.zip",
+    "url": "https://codeload.github.com/NodeBB/NodeBB/zip/refs/tags/v4.16.9",
+    "kind": "derived static-analysis input: original full source plus pinned dependency lockfile; no node_modules or application execution",
+    "sha256": "c0cef0b60fe5dbddcdcee79369d8d360342f11e782855819cbfb6a08ccd3d8eb",
+    "archiveBytes": 8353430,
+    "files": 5805,
+    "unpackedBytes": 21468256,
+    "jarFiles": 0,
+    "lockfiles": [
+      "NodeBB-4.16.9/package-lock.json"
+    ],
+    "upstream": {
+      "file": "nodebb-4.16.9.zip",
+      "url": "https://codeload.github.com/NodeBB/NodeBB/zip/refs/tags/v4.16.9",
+      "sha256": "3289cf653ffec64ab596642ba3632f13b395eb4eed0a5a7b6f67faada3b4a5e8",
+      "archiveBytes": 8212873,
+      "files": 5803,
+      "unpackedBytes": 20904779
+    },
+    "overlays": [
+      {
+        "path": "overlays/NodeBB/package-lock.json",
+        "destination": "NodeBB-4.16.9/package-lock.json",
+        "sha256": "e9d572cacb82e8391eecb1c2afe28da2e91f00e8c66f70c2514326d174f7003d"
+      },
+      {
+        "path": "overlays/NodeBB/package.json",
+        "destination": "NodeBB-4.16.9/package.json",
+        "sha256": "ccd876aa6fb34cb973f59fb50d655ec0e792ce4dd14adbff7107a3e373387a2e"
+      }
+    ],
+    "preparation": {
+      "description": "Official source plus dependency lockfile resolved from original package manifest. npm package-lock-only with ignore-scripts and legacy-peer-deps; uploaded application never executed. NodeBB root package.json copied unchanged from upstream install/package.json.",
+      "npm": "11.12.1",
+      "resolvedAt": "2026-11-23"
+    }
+  }
+]

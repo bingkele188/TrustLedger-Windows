@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-11-23T00:16:12.490953+08:00",
+  "tool": "Browser UI inspection, screenshots and read-only DOM measurements",
+  "viewports": [
+    1045,
+    768,
+    390
+  ],
+  "publication": "7b66c7a9-492f-4be7-97a1-8283e352db4b",
+  "cases": [
+    {
+      "case": "桌面1045像素总览图表及真实统计显示",
+      "result": "PASS"
+    },
+    {
+      "case": "平台显示5个节点可达和4份已部署合约",
+      "result": "PASS"
+    },
+    {
+      "case": "登记弹窗Shift+Tab与Tab焦点循环",
+      "result": "PASS"
+    },
+    {
+      "case": "Escape关闭登记弹窗",
+      "result": "PASS"
+    },
+    {
+      "case": "768像素核验页面无全页横向溢出",
+      "result": "PASS"
+    },
+    {
+      "case": "390像素核验页面无全页横向溢出",
+      "result": "PASS"
+    },
+    {
+      "case": "窄屏导航可展开并可切换页面",
+      "result": "PASS"
+    },
+    {
+      "case": "通过页面上传原件后逐项核验通过",
+      "result": "PASS"
+    },
+    {
+      "case": "最终浏览器控制台未记录error",
+      "result": "PASS"
+    }
+  ],
+  "scope": "Current in-app browser only; not a full cross-browser or accessibility certification."
+}

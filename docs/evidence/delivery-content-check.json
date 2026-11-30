@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-22T16:37:50.474212+00:00",
+  "result": "PASS",
+  "applicationJarEntriesChecked": 131,
+  "docxPackagesChecked": 4,
+  "scope": "Compared exact current local passwords against uncompressed application resources and DOCX members; runtime/key/password directories also excluded by package.py. This is not a generic secret discovery audit.",
+  "staleAssetFix": "scripts/setup.py now runs Maven clean package; application entries equal fresh extracted-source build.",
+  "finalJarSha256": "684a8fa8ee4d9eb7269aec4ed19b98404ee1ba8c309c3c8104864a0ab150ab3e"
+}

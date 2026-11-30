@@ -1,0 +1,156 @@
+{
+  "checkedAt": "2026-11-23T20:37:37.582130+08:00",
+  "result": "PASS within recorded scope",
+  "applicationJarSha256": "c5c26fd9cd8131b9ff32889a555a69ab270b9708ec71fb19365cdbf071832ceb",
+  "historicalNativeCrashes": [
+    {
+      "file": "hs_err_pid85387.log",
+      "sha256": "eb131a6c741a8403dd0afb90e21906dc43a58afab30bb25a630a6a245c5dd055",
+      "fatalFrame": "# C  [libbcos-sdk-jni-aarch64.dylib+0x70ce58]  BIO_write+0x5c",
+      "uptimeSeconds": 73.395723
+    },
+    {
+      "file": "hs_err_pid89547.log",
+      "sha256": "9281de648af2fec0e16a28b9dac0257f59b164a6dc5b54da0ed21dd582a8b5a4",
+      "fatalFrame": "# C  [libbcos-sdk-jni-aarch64.dylib+0x70ce58]  BIO_write+0x5c",
+      "uptimeSeconds": 194.529043
+    },
+    {
+      "file": "hs_err_pid90208.log",
+      "sha256": "31bd60757023d5df0445dcee043a6123797a2e16da6ddd68b1daab9d9add16ea",
+      "fatalFrame": "# C  [libbcos-sdk-jni-aarch64.dylib+0x70ce58]  BIO_write+0x5c",
+      "uptimeSeconds": 93.912697
+    }
+  ],
+  "nativeBaseline": {
+    "exitCode": 0,
+    "durationSeconds": 243.323,
+    "nativeSdk": "3.7.0",
+    "isolatedReadOnlyProcess": true,
+    "fatalErrors": [],
+    "scope": "Old native RPC baseline using prior one-thread SDK configuration; application unaffected"
+  },
+  "fix": "Remove BcosSDK native RPC/WebSocket/TLS lifecycle; use JDK HTTPS mTLS with trusted CA and pinned leaf certificate. SDK retained for offline encoding and signing.",
+  "upstreamCppPatched": false,
+  "exactNativeMemoryCorruptionLineIdentified": false,
+  "firstHttpsSoak": {
+    "checkedAt": "2026-11-23T12:18:58.800643Z",
+    "transport": "JDK HTTPS mTLS and per-node certificate pinning",
+    "durationSeconds": 1800.082727959,
+    "workers": 8,
+    "success": 164969,
+    "failures": 2897,
+    "maxMillis": 487.398,
+    "errors": [
+      "IllegalStateException",
+      "IllegalStateException",
+      "IllegalStateException",
+      "IllegalStateException",
+      "IllegalStateException",
+      "IllegalStateException",
+      "IllegalStateException",
+      "IllegalStateException",
+      "IllegalStateException",
+      "IllegalStateException"
+    ],
+    "result": "FAIL",
+    "scope": "Local five-node FISCO network; read RPC concurrency, no claim of unbounded stability"
+  },
+  "tlsResumptionDiagnosis": {
+    "checkedAt": "2026-11-23T20:21:00.754604+08:00",
+    "cause": "Server rejects TLS session resumption with client authentication; client sees TLS internal_error",
+    "nodeEvidence": [
+      {
+        "node": 0,
+        "observed": true,
+        "example": "info|2026-11-23 20:21:00.452230|ioService-0x000000016f3cf000|[HTTP][SERVER][async_handshake]ssl handshake failed,local=127.0.0.1:21200,remote=127.0.0.1:55119,message=session id context uninitialized (SSL routines, ssl_get_prev_session)"
+      },
+      {
+        "node": 1,
+        "observed": true,
+        "example": "info|2026-11-23 20:21:00.453050|ioService-0x000000016f6a3000|[HTTP][SERVER][async_handshake]ssl handshake failed,local=127.0.0.1:21201,remote=127.0.0.1:55120,message=session id context uninitialized (SSL routines, ssl_get_prev_session)"
+      },
+      {
+        "node": 2,
+        "observed": true,
+        "example": "info|2026-11-23 20:21:00.453828|ioService-0x000000016fb6f000|[HTTP][SERVER][async_handshake]ssl handshake failed,local=127.0.0.1:21202,remote=127.0.0.1:55121,message=session id context uninitialized (SSL routines, ssl_get_prev_session)"
+      },
+      {
+        "node": 3,
+        "observed": true,
+        "example": "info|2026-11-23 20:21:00.454516|ioService-0x0000000170753000|[HTTP][SERVER][async_handshake]ssl handshake failed,local=127.0.0.1:21203,remote=127.0.0.1:55122,message=session id context uninitialized (SSL routines, ssl_get_prev_session)"
+      },
+      {
+        "node": 4,
+        "observed": true,
+        "example": "info|2026-11-23 20:21:00.455300|ioService-0x000000016faeb000|[HTTP][SERVER][async_handshake]ssl handshake failed,local=127.0.0.1:21204,remote=127.0.0.1:55123,message=session id context uninitialized (SSL routines, ssl_get_prev_session)"
+      }
+    ],
+    "fix": "Fresh JDK SSLContext per connection; full mTLS each request; certificate pinning unchanged"
+  },
+  "fullHandshakeFix": "Each connection uses a fresh SSLContext; no TLS session reuse, no global insecure TLS settings. Concurrent test asserts 32 distinct authenticated TLS sessions.",
+  "finalSoak": {
+    "checkedAt": "2026-11-23T12:36:37.096492Z",
+    "transport": "JDK HTTPS mTLS and per-node certificate pinning",
+    "durationSeconds": 600.05983675,
+    "workers": 8,
+    "success": 55147,
+    "failures": 0,
+    "maxMillis": 364.229,
+    "errors": [],
+    "minimumSuccess": 6000,
+    "result": "PASS",
+    "scope": "Local five-node FISCO network; read RPC concurrency, no claim of unbounded stability"
+  },
+  "java": {
+    "tests": 91,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "dualChainFlowCases": 10,
+  "recovery": {
+    "scope": "Local crash-stop simulation; pause two of five FISCO validators while Fabric remains available. Does not measure distributed host recovery or normal latency.",
+    "identity": "afe59f47-aa78-4464-9181-4a31dcc5863e",
+    "fabricBeforeRecovery": {
+      "controller": "0x5dfb72852b297f5a11588751757b3d644e6d35c0",
+      "org": 1,
+      "active": true,
+      "revision": 1,
+      "document": "68da68b5c9afbd795f265d7a1db0b1b0b5a25270945ed2d6c1d1a1b8cace066d",
+      "key": "0x45026f15757988c043567d86c69d3560b2d339fc",
+      "keyRevision": 1,
+      "documents": {
+        "1": "68da68b5c9afbd795f265d7a1db0b1b0b5a25270945ed2d6c1d1a1b8cace066d"
+      },
+      "keys": {
+        "1": "0x45026f15757988c043567d86c69d3560b2d339fc"
+      },
+      "legacy": false,
+      "lastTransactionId": "4b7565830d00513a75c3f5696c3ec5c457d75bec4b746be19bee44fb85c55fbc"
+    },
+    "unconfirmedHttpState": "PENDING",
+    "result": "PASS",
+    "recoverySeconds": 0.7629,
+    "fabricAfterRecovery": {
+      "controller": "0x5dfb72852b297f5a11588751757b3d644e6d35c0",
+      "org": 1,
+      "active": true,
+      "revision": 1,
+      "document": "68da68b5c9afbd795f265d7a1db0b1b0b5a25270945ed2d6c1d1a1b8cace066d",
+      "key": "0x45026f15757988c043567d86c69d3560b2d339fc",
+      "keyRevision": 1,
+      "documents": {
+        "1": "68da68b5c9afbd795f265d7a1db0b1b0b5a25270945ed2d6c1d1a1b8cace066d"
+      },
+      "keys": {
+        "1": "0x45026f15757988c043567d86c69d3560b2d339fc"
+      },
+      "legacy": false,
+      "lastTransactionId": "4b7565830d00513a75c3f5696c3ec5c457d75bec4b746be19bee44fb85c55fbc"
+    },
+    "checkedAt": "2026-11-23T20:26:01+0800"
+  },
+  "performanceEvidence": "real-project-performance.json",
+  "limits": "Local Mac and fixed five-node network; bounded concurrent reads and business tests. No guarantee of indefinite uptime, no upstream C++ patch, no production audit."
+}

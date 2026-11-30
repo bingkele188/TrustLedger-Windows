@@ -1,0 +1,8 @@
+{
+  "exitCode": 0,
+  "durationSeconds": 243.323,
+  "nativeSdk": "3.7.0",
+  "isolatedReadOnlyProcess": true,
+  "fatalErrors": [],
+  "scope": "Old native RPC baseline using prior one-thread SDK configuration; application unaffected"
+}

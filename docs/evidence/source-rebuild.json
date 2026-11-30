@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "candidateSha256": "904b2ac75184304c920c2c610b2e6b391aebef34e331d3bc1f5aabb8727a67ad",
+  "filesVerified": 265,
+  "exitCode": 0,
+  "seconds": 31.442,
+  "applicationEntriesCompared": 131,
+  "applicationClassesAndResourcesIdentical": true,
+  "method": "Extracted candidate archive; verified every member and executable modes; reused verified public tools; ran delivered scripts/build.sh including Solidity, TypeScript/Vue, Maven clean package and 25 default Java tests. npm and Maven caches available; no live runtime copied.",
+  "scope": "Same Apple Silicon Mac, not an empty-machine or cross-platform installation test.",
+  "at": "2026-11-22T16:42:41.101261+00:00"
+}

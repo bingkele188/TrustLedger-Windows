@@ -1,0 +1,55 @@
+Dependency-Track 源码与本机运行核验
+
+官方仓库：https://github.com/DependencyTrack/dependency-track
+固定提交：a718bacae173dc68bf84f24ab88722e1a34652aa
+版本：5.3.0-SNAPSHOT（开发快照，不宣称稳定发行版）
+许可证：Apache-2.0；原文 UPSTREAM-LICENSE.txt；源码文件注明 OWASP Foundation。
+
+本机实测结果：28 项通过，0 失败 / 0 错误 / 0 跳过。
+1. LocalFileStorageTest：15 项；包含存取删除、非法路径和 URI、空目录清理、同名覆盖、8 线程 × 50 次并发存储/删除、Windows 路径模拟。
+2. RetryPolicyTest：13 项（含参数化展开）；默认重试策略以及无效时延、系数、次数的校验。
+两次均为原仓库 Maven 模块、原始未改测试；不是另写的模拟示例。
+环境：macOS 26.6.2 / Apple Silicon；OpenJDK 26.0.1；Maven 3.9.9；编译目标 Java 25。
+格式检查和覆盖率工具被跳过；实际编译及上述测试没有跳过。
+完整命令、用例名、日志和报告 SHA-256：见 evidence.json。重放入口 reproduce-tests.sh。
+
+对项目架构的具体修正：
+A. 借鉴 FileStorage 接口与本地实现分离、流式 I/O、元数据、路径约束。该实现的摘要是压缩存储字节摘要，get() 本身只解压，不检查摘要；官方测试允许同名覆盖。本项目需要独立的原始文件摘要、不可变内容寻址、读取核验，不能照搬其覆盖语义。
+B. 借鉴持久化任务领取、租约、心跳、lock_version 递增与条件写回。MySQL 需要重新实现相同并发语义，不能直接使用其 PostgreSQL unnest / advisory lock SQL。
+C. 借鉴 OpenAPI 合同、薄 Controller/Resource、应用服务、分页读模型和统一 application/problem+json 错误。内部异常写日志，对客户端返回可追踪但不泄露堆栈的提示。
+D. 借鉴终止性与暂时性错误分类、最大次数、带扰动指数退避和超时。链上提交超时先查回执，避免盲目重发。
+
+已核对源码永久链接：
+- FileStorage boundary and metadata; stream-based store/get/delete.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/file-storage/api/src/main/java/org/dependencytrack/filestorage/api/FileStorage.java#L34-L105
+- Stored SHA-256 covers Zstd-compressed bytes; get only decompresses in this method.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/file-storage/provider-local/src/main/java/org/dependencytrack/filestorage/local/LocalFileStorage.java#L70-L117
+- Directory-race backoff, interrupt handling, path/URI containment checks.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/file-storage/provider-local/src/main/java/org/dependencytrack/filestorage/local/LocalFileStorage.java#L133-L211
+- Upstream tests executed unchanged; same-name overwrite is expected behavior.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/file-storage/provider-local/src/test/java/org/dependencytrack/filestorage/local/LocalFileStorageTest.java#L53-L266
+- Task claim with skip locked, lock expiry and monotonically increasing lock_version; retry CAS.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/dex/engine/src/main/java/org/dependencytrack/dex/engine/persistence/ActivityDao.java#L222-L312
+- Heartbeat, execution timeout, lost-lock cancellation and completion event.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/dex/engine/src/main/java/org/dependencytrack/dex/engine/ActivityTaskWorker.java#L133-L181
+- Terminal errors and attempt cap; retry-after bounded by maxDelay; exponential randomized backoff.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/dex/engine/src/main/java/org/dependencytrack/dex/engine/ActivityTaskWorker.java#L221-L258
+- Upstream RetryPolicyTest executed unchanged: defaults and invalid configuration.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/dex/api/src/test/java/org/dependencytrack/dex/api/RetryPolicyTest.java#L30-L87
+- OpenAPI as API v2 source of truth; generated JAX-RS interfaces and DTOs.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/api/README.md#L1-L56
+- RFC 9457 problem details schema.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/api/src/main/openapi/shared/schemas/problem-details.yaml#L17-L52
+- Workflow API permission and HTTP response contract.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/api/src/main/openapi/resources/internal/workflows/workflow-run.yaml#L17-L50
+- Thin resource layer calls DexEngine and maps paginated read models.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/apiserver/src/main/java/org/dependencytrack/resources/v2/WorkflowsResource.java#L111-L205
+- Uniform application/problem+json error response.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/apiserver/src/main/java/org/dependencytrack/resources/v2/exception/ProblemDetailsExceptionMapper.java#L29-L42
+- Internal exception logged; generic client detail avoids raw stack trace.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/apiserver/src/main/java/org/dependencytrack/resources/v2/exception/LoggingProblemDetailsExceptionMapper.java#L30-L54
+- Explicit 404 mapping.
+  https://github.com/DependencyTrack/dependency-track/blob/a718bacae173dc68bf84f24ab88722e1a34652aa/apiserver/src/main/java/org/dependencytrack/resources/v2/exception/NoSuchElementExceptionMapper.java#L30-L41
+
+核验边界：
+本次没有启动完整 Dependency-Track 平台，也没有运行依赖 PostgreSQL 的 DEX 引擎集成测试或 REST 服务测试。工作流与 API 结论来自锁定提交的实际源码；本机实测覆盖文件存储及重试策略模块。没有改当前应用，没有把上游实现代码复制入 TrustLedger。后续若复制实质代码，应在对应文件标注来源、变更并保留许可证通知。

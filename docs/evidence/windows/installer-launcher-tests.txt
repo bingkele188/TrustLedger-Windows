@@ -1,0 +1,25 @@
+test_clean_install_preserves_content_and_modes (test_windows_install.InstallerTests.test_clean_install_preserves_content_and_modes) ... 已安装到：/var/folders/pq/889zn_6n4bz5qxj463yr786h0000gn/T/tmpa8hi18t7/linux-home/app
+ok
+test_corrupt_source_rejected_before_install (test_windows_install.InstallerTests.test_corrupt_source_rejected_before_install) ... ok
+test_different_version_cannot_overwrite (test_windows_install.InstallerTests.test_different_version_cannot_overwrite) ... 已安装到：/var/folders/pq/889zn_6n4bz5qxj463yr786h0000gn/T/tmpxygjhm3o/linux-home/app
+ok
+test_runtime_and_wrong_platform_rejected (test_windows_install.InstallerTests.test_runtime_and_wrong_platform_rejected) ... ok
+test_same_package_keeps_runtime_and_local_edits (test_windows_install.InstallerTests.test_same_package_keeps_runtime_and_local_edits) ... 已安装到：/var/folders/pq/889zn_6n4bz5qxj463yr786h0000gn/T/tmpn18wydl_/linux-home/app
+已安装相同版本，保留现有源码、账号和账本。
+ok
+test_source_symlink_rejected (test_windows_install.InstallerTests.test_source_symlink_rejected) ... ok
+test_traversal_rejected (test_windows_install.InstallerTests.test_traversal_rejected) ... ok
+test_unrelated_existing_directory_preserved (test_windows_install.InstallerTests.test_unrelated_existing_directory_preserved) ... ok
+test_install_keeps_unicode_and_spaces_as_one_argument (test_windows_launchers.LauncherTests.test_install_keeps_unicode_and_spaces_as_one_argument) ... ok
+test_installer_failure_is_propagated (test_windows_launchers.LauncherTests.test_installer_failure_is_propagated) ... ok
+test_linux_failure_is_not_reported_as_success (test_windows_launchers.LauncherTests.test_linux_failure_is_not_reported_as_success) ... ok
+test_missing_distro_is_actionable_failure (test_windows_launchers.LauncherTests.test_missing_distro_is_actionable_failure) ... ok
+test_nul_padded_windows_listing_is_parsed (test_windows_launchers.LauncherTests.test_nul_padded_windows_listing_is_parsed) ... ok
+test_start_stop_status_and_diagnose_arguments (test_windows_launchers.LauncherTests.test_start_stop_status_and_diagnose_arguments) ... ok
+test_windows_pipeline_crlf_does_not_change_the_action (test_windows_launchers.LauncherTests.test_windows_pipeline_crlf_does_not_change_the_action) ... ok
+test_wsl1_is_rejected (test_windows_launchers.LauncherTests.test_wsl1_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 21.382s
+
+OK

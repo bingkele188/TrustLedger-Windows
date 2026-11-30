@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-11-23T20:21:00.754604+08:00",
+  "cause": "Server rejects TLS session resumption with client authentication; client sees TLS internal_error",
+  "nodeEvidence": [
+    {
+      "node": 0,
+      "observed": true,
+      "example": "info|2026-11-23 20:21:00.452230|ioService-0x000000016f3cf000|[HTTP][SERVER][async_handshake]ssl handshake failed,local=127.0.0.1:21200,remote=127.0.0.1:55119,message=session id context uninitialized (SSL routines, ssl_get_prev_session)"
+    },
+    {
+      "node": 1,
+      "observed": true,
+      "example": "info|2026-11-23 20:21:00.453050|ioService-0x000000016f6a3000|[HTTP][SERVER][async_handshake]ssl handshake failed,local=127.0.0.1:21201,remote=127.0.0.1:55120,message=session id context uninitialized (SSL routines, ssl_get_prev_session)"
+    },
+    {
+      "node": 2,
+      "observed": true,
+      "example": "info|2026-11-23 20:21:00.453828|ioService-0x000000016fb6f000|[HTTP][SERVER][async_handshake]ssl handshake failed,local=127.0.0.1:21202,remote=127.0.0.1:55121,message=session id context uninitialized (SSL routines, ssl_get_prev_session)"
+    },
+    {
+      "node": 3,
+      "observed": true,
+      "example": "info|2026-11-23 20:21:00.454516|ioService-0x0000000170753000|[HTTP][SERVER][async_handshake]ssl handshake failed,local=127.0.0.1:21203,remote=127.0.0.1:55122,message=session id context uninitialized (SSL routines, ssl_get_prev_session)"
+    },
+    {
+      "node": 4,
+      "observed": true,
+      "example": "info|2026-11-23 20:21:00.455300|ioService-0x000000016faeb000|[HTTP][SERVER][async_handshake]ssl handshake failed,local=127.0.0.1:21204,remote=127.0.0.1:55123,message=session id context uninitialized (SSL routines, ssl_get_prev_session)"
+    }
+  ],
+  "fix": "Fresh JDK SSLContext per connection; full mTLS each request; certificate pinning unchanged"
+}

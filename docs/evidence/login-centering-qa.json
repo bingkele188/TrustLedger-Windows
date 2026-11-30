@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-11-23T21:14:43.345610+08:00",
+  "result": "PASS",
+  "desktop1440": {
+    "leftMarginPx": 88.7734375,
+    "rightMarginPx": 88.78125,
+    "cardWidthPx": 154,
+    "horizontalOverflow": false
+  },
+  "default1045": {
+    "cardWidthPx": 128,
+    "horizontalOverflow": false
+  },
+  "mobile390": {
+    "horizontalOverflow": false,
+    "decorativeCards": "hidden, original responsive behavior preserved"
+  },
+  "browserViewportRestored": true,
+  "screenshot": "docs/evidence/ui/login-centered.jpg",
+  "screenshotSha256": "d5f8535d46aadce09e7b3cfa6dc8a71d61c5ba736f8fa633ad6de437e0ded212",
+  "adminLogin": "verified after restart",
+  "fabricConnected": true,
+  "fiscoConnected": true
+}

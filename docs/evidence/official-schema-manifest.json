@@ -1,0 +1,26 @@
+[
+  {
+    "file": "bom-1.6.schema.json",
+    "sha256": "b09a5108e1cfbbc1eafea87f8f8521937e7ffd221a8a9f28f1dbcb8be7907d87"
+  },
+  {
+    "file": "bom-1.7.schema.json",
+    "sha256": "8cdc881e204515b46124ca2d19c8487f7b5c4a4c5b50a1d053b34c5dc5b6f847"
+  },
+  {
+    "file": "cryptography-defs.schema.json",
+    "sha256": "9f7bdac04dc965aaa2f15076d693d98178625544d9ea81bb5c644e5ac17cc089"
+  },
+  {
+    "file": "jsf-0.82.schema.json",
+    "sha256": "28990ad6f0f6f2211a96414966d25edd84de1c260c399f821715626dc9bd4393"
+  },
+  {
+    "file": "spdx-2.3.schema.json",
+    "sha256": "3ec6cd5b8ba0c9a3e821da48536fa1b814567dc7e4376efe98d3e7b2a7a8d230"
+  },
+  {
+    "file": "spdx.schema.json",
+    "sha256": "24b78380a4f98a5a6f0586964128c297e1dc958edba75ff19105e9ed080ef76b"
+  }
+]

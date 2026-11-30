@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-11-23T10:45:47.836159+00:00",
+  "application": "http://127.0.0.1:4192/",
+  "method": "CUA browser interactions and rendered screenshots; development preview followed by final packaged application verification",
+  "pagesVisited": [
+    "overview",
+    "software",
+    "identity",
+    "analyses",
+    "vulnerabilities",
+    "publications",
+    "verification",
+    "platform",
+    "members"
+  ],
+  "checks": {
+    "softwareJavaFilterRows": 9,
+    "softwareApacheMavenSearchRows": 2,
+    "analysisRecordedFilterRows": 23,
+    "analysisRecordedAndNodeBBSearchRows": 4,
+    "softwareDetailOpens": true,
+    "analysisComponentTabOpens": true,
+    "identityFabricTransactionVisible": true,
+    "identityLedgerVerification": "MATCH",
+    "quickNavigationSearchAndEnter": true,
+    "quickNavigationInputAutofocused": true,
+    "quickNavigationEscapeCloses": true,
+    "passwordVisibilityToggle": true,
+    "loginAndLogout": true,
+    "finalPackagedLogin": true,
+    "bothChainsConnectedOnFinalPage": true,
+    "browserErrorsOnFinalPage": []
+  },
+  "responsive": {
+    "width": 390,
+    "overviewDocumentOverflow": false,
+    "identityDialogWidth": 370,
+    "identityDocumentOverflow": false,
+    "loginDocumentOverflow": false,
+    "mobileMenuOpensAndCloses": true,
+    "viewportOverrideReset": true
+  },
+  "evidence": [
+    {
+      "file": "docs/evidence/ui/overview.jpg",
+      "sha256": "c88fc6ba5a3ef279d5b2c13ec2dc563b6bf4e8b51823699f8adb4df32087a8c0"
+    },
+    {
+      "file": "docs/evidence/ui/login.jpg",
+      "sha256": "c11d26e6002fa6b844ad23dfed4ac471d7a73263e7d60c3d006ad87a417dded6"
+    },
+    {
+      "file": "docs/evidence/ui/overview-mobile.jpg",
+      "sha256": "c15fb4d08fffb45865f263965467e17772bc943534c374e2688102144186eef9"
+    },
+    {
+      "file": "docs/evidence/ui/login-mobile.jpg",
+      "sha256": "77c18d767df9133a11a66c4d5489ea40f3541c8ca18cfd2720a3f6410e279244"
+    }
+  ],
+  "scope": "Frontend UI acceptance only; no new performance, security audit, or ledger failure-recovery claim. Existing records were inspected; no software releases were submitted during UI review.",
+  "subsequentRuntimeFinding": "Native FISCO SDK SIGSEGV recurred after UI checks; see ui-session-native-crash.json. UI pass is not evidence of runtime stability."
+}
